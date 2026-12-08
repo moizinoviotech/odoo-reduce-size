@@ -18,3 +18,5 @@ vendor/*/.git/
 # local restored PostgreSQL cluster (machine-specific)
 pgdata/
 pgdata_salvage/
+odoo-reduce-size/
+.venv/ venv/ __pycache__/ *.pyc .env node_modules/
