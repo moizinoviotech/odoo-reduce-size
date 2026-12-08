@@ -386,3 +386,4 @@ odoopc.conf       optional third site (db: odoopc, 8081)
 ---
 
 *Project: Odoo for Your PC — Local odoo.com Replica (Odoo 20).*
+"# odoo-reduce-size" 
