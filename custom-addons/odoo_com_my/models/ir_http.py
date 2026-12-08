@@ -8,6 +8,14 @@ _logger = logging.getLogger(__name__)
 
 _LOCAL_ADDRS = {"127.0.0.1", "::1"}
 _DEFAULT_LOGIN = "moiz@inoviotech.com"
+# These pages must keep showing their forms so a real sign-in (or sign-up)
+# is possible: never auto-login on them.
+_FORM_PAGES = (
+    "/web/login",
+    "/web/signup",
+    "/web/reset_password",
+    "/web/forgot_password",
+)
 
 
 class IrHttp(models.AbstractModel):
@@ -23,10 +31,12 @@ class IrHttp(models.AbstractModel):
     @classmethod
     def _authenticate(cls, endpoint):
         try:
+            path = request.httprequest.path or ""
             if (
                 request.session.uid is None
                 and request.db
                 and request.httprequest.remote_addr in _LOCAL_ADDRS
+                and not path.startswith(_FORM_PAGES)
             ):
                 cls._local_auto_login()
         except Exception:
