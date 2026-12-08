@@ -2,7 +2,7 @@ import logging
 
 from odoo import models
 from odoo.http import request
-from odoo.http.session import save_session
+from odoo.http.session import logout, save_session
 
 _logger = logging.getLogger(__name__)
 
@@ -32,7 +32,11 @@ class IrHttp(models.AbstractModel):
     def _authenticate(cls, endpoint):
         try:
             path = request.httprequest.path or ""
-            if (
+            if path == "/web/login" and request.session.uid is not None:
+                # Opening the sign-in page must always show the id/password
+                # form (e.g. to switch user), never bounce straight inside.
+                logout(request.session, keep_db=True)
+            elif (
                 request.session.uid is None
                 and request.db
                 and request.httprequest.remote_addr in _LOCAL_ADDRS
