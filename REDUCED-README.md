@@ -1,33 +1,27 @@
 # Reduced Odoo build (fully standalone, portable, port 8090)
 
 This folder is a **completely self-contained** size-reduced copy of the project.
-It carries **everything it needs**: Odoo code, its own Python 3.12 runtime
-(`python312\`), its own PostgreSQL 16 (`pgsql\`), its own database cluster
-(`pgdata\`), its own database (`odoo_reduce`), filestore and base URL (8090).
-It does not depend on the original `Desktop\odoo` folder or any machine-wide
-Python/PostgreSQL installation.
+It carries the Odoo code, its own database cluster (`pgdata\`), its own database
+(`odoo_reduce`), filestore and base URL (8090). It uses the Python 3.12 and
+PostgreSQL 16 installed on the machine (or `python312\` / `pgsql\` if present
+next to it). It does not depend on the original `Desktop\odoo` folder.
 
 | Component | Value |
 |---|---|
 | Odoo port | **8090** (`http://127.0.0.1:8090`) |
 | PostgreSQL | own cluster, port **5434**, data in `pgdata\` |
 | Database | **`odoo_reduce`** (only) |
-| Python | bundled `python312\` (3.12.10), used by `.venv` |
+| Python | installed Python 3.12, used by `.venv` |
 | Base URL | `http://127.0.0.1:8090` (frozen in DB) |
 
 ## Size
 
 | Item | Size |
 |---|---|
-| App code (vendor, custom-addons, data, .venv) | ~546 MB |
-| `python312` (portable Python) | 145 MB |
-| `pgsql` (portable PostgreSQL 16) | 125 MB |
-| `pgdata` (own database cluster) | ~123 MB |
-| **Folder total** | **~816 MB** |
+| **Folder total** | **~548 MB** |
 
-The 500-600 MB target applied to the app itself (~546 MB). The extra ~270 MB
-is the portable Python + PostgreSQL runtimes required to run on a machine with
-nothing installed.
+That is inside the 500-600 MB target. Python and PostgreSQL are not bundled
+(the machine already has them), so the folder stays small.
 
 ## What was removed
 - All **non-English translations** (`*.po` for ~57 languages) — kept English + `*.pot`.

@@ -13,16 +13,17 @@ cd C:\odoo-reduce-size
 
 `--depth 1` keeps the download small (skips old history).
 
-## 2. One-time setup
+## 2. Run
+
+Double-click **`run.bat`** (or in a terminal):
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File setup-remote.ps1
+powershell -ExecutionPolicy Bypass -File deploy-run.ps1
 ```
 
-What it does:
-1. Points `.venv` at the bundled `python312\`.
-2. Starts the bundled PostgreSQL on port **5434** (data in `pgdata\`).
-3. Starts Odoo on port **8090**.
+It finds the installed Python 3.12 and PostgreSQL 16, re-points `.venv` at that
+Python, starts the database cluster in `pgdata\` on port **5434** and runs
+Odoo on port **8090**.
 
 > Run it as a **normal user**, not as Administrator - PostgreSQL refuses to
 > run with administrative privileges on Windows.
