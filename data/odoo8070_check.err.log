@@ -538,3 +538,39 @@ ValueError: AttributeError("'crm.lead' object has no attribute '_iap_enrich_lead
 2026-12-08 16:35:05,097 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
 2026-12-08 16:35:05,114 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
 2026-12-08 16:35:05,142 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 16:40:05,617 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 16:40:05,628 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.00s)
+2026-12-08 16:45:00,546 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 16:45:00,546 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.00s)
+2026-12-08 16:45:00,560 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 16:45:00,579 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.01s)
+2026-12-08 16:50:06,120 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 16:50:06,135 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 16:51:06,445 16132 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) starting
+2026-12-08 16:51:06,478 16132 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) fully done (#loop 1; done 0; remaining 0; duration 0.08s)
+2026-12-08 16:51:06,493 16132 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) starting
+2026-12-08 16:51:06,508 16132 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000'
+2026-12-08 16:51:06,512 16132 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 16:52:06,612 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) starting
+2026-12-08 16:52:06,794 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) fully done (#loop 1; done 0; remaining 0; duration 0.19s)
+2026-12-08 16:52:06,803 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) starting
+2026-12-08 16:52:06,819 16132 INFO odoopc odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000'
+2026-12-08 16:52:06,824 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 16:55:07,238 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 16:55:07,246 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 16:55:07,256 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 16:55:07,268 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 16:58:07,585 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Send invoices automatically' (24) starting
+2026-12-08 16:58:07,838 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Send invoices automatically' (24) fully done (#loop 1; done 0; remaining 0; duration 0.27s)
+2026-12-08 16:58:08,030 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Account: Inventory Valuation Closing' (25) starting
+2026-12-08 16:58:08,113 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Account: Inventory Valuation Closing' (25) fully done (#loop 1; done 0; remaining 0; duration 0.08s)
+2026-12-08 16:58:08,130 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'eCommerce: send order rating request emails' (30) starting
+2026-12-08 16:58:08,170 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'eCommerce: send order rating request emails' (30) fully done (#loop 1; done 0; remaining 0; duration 0.05s)
+2026-12-08 16:58:08,179 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (32) starting
+2026-12-08 16:58:08,200 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (32) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 17:00:08,410 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 17:00:08,426 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 17:05:08,688 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 17:05:08,723 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 17:05:08,746 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 17:05:08,770 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
