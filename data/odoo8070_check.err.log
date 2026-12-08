@@ -1,0 +1,512 @@
+2026-12-07 23:48:48,755 16132 INFO ? odoo: Odoo version 20.0
+2026-12-07 23:48:48,844 16132 INFO ? odoo: Using configuration file at c:\users\moiz ahmed\desktop\odoo\odoo-demo.conf
+2026-12-07 23:48:48,844 16132 INFO ? odoo: addons paths: _NamespacePath(['C:\\Users\\Moiz Ahmed\\Desktop\\odoo\\vendor\\odoo\\odoo\\addons', 'c:\\users\\moiz ahmed\\desktop\\odoo\\data\\addons\\20.0', 'c:\\users\\moiz ahmed\\desktop\\odoo\\vendor\\odoo\\addons', 'c:\\users\\moiz ahmed\\desktop\\odoo\\vendor\\design-themes', 'c:\\users\\moiz ahmed\\desktop\\odoo\\custom-addons'])
+2026-12-07 23:48:48,844 16132 INFO ? odoo: database: odoo@127.0.0.1:5433
+2026-12-07 23:48:50,669 16132 WARNING ? odoo.addons.mail.controllers.attachment: markdown2 is not installed, markdown will not be rendered
+2026-12-07 23:48:50,972 16132 WARNING ? odoo.modules.module: Missing `author` key in manifest for 'local_demo', defaulting to ''
+2026-12-07 23:48:51,003 16132 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:8070
+2026-12-07 23:48:51,003 16132 INFO ? odoo.service.server.ThreadedServer.cron0: Alive
+2026-12-07 23:48:51,004 16132 INFO ? odoo.service.server.ThreadedServer.cron1: Alive
+2026-12-07 23:50:51,310 16132 INFO trial_template odoo.modules.loading: loading 1 modules...
+2026-12-07 23:50:51,367 16132 INFO trial_template odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra)
+2026-12-07 23:50:51,381 16132 WARNING trial_template odoo.modules.module_graph: module hr_fleet: not installable, skipped
+2026-12-07 23:50:51,381 16132 WARNING trial_template odoo.modules.module_graph: module hr_skills_slides: not installable, skipped
+2026-12-07 23:50:51,381 16132 WARNING trial_template odoo.modules.module_graph: module hr_skills: not installable, skipped
+2026-12-07 23:50:51,386 16132 WARNING trial_template odoo.modules.module_graph: module crm_mail_plugin: not installable, skipped
+2026-12-07 23:50:51,389 16132 WARNING trial_template odoo.modules.module_graph: module iap_crm: not installable, skipped
+2026-12-07 23:50:51,389 16132 WARNING trial_template odoo.modules.module_graph: module mail_bot_hr: not installable, skipped
+2026-12-07 23:50:51,389 16132 WARNING trial_template odoo.modules.module_graph: module mass_mailing_crm: not installable, skipped
+2026-12-07 23:50:51,389 16132 WARNING trial_template odoo.modules.module_graph: module mass_mailing_event: not installable, skipped
+2026-12-07 23:50:51,395 16132 WARNING trial_template odoo.modules.module_graph: module mass_mailing_slides: not installable, skipped
+2026-12-07 23:50:51,397 16132 WARNING trial_template odoo.modules.module_graph: module mrp_account: not installable, skipped
+2026-12-07 23:50:51,397 16132 WARNING trial_template odoo.modules.module_graph: module printer: not installable, skipped
+2026-12-07 23:50:51,397 16132 WARNING trial_template odoo.modules.module_graph: module pos_online_payment_self_order: not installable, skipped
+2026-12-07 23:50:51,397 16132 WARNING trial_template odoo.modules.module_graph: module pos_event: not installable, skipped
+2026-12-07 23:50:51,397 16132 WARNING trial_template odoo.modules.module_graph: module project_hr_expense: not installable, skipped
+2026-12-07 23:50:51,407 16132 WARNING trial_template odoo.modules.module_graph: module stock_sms: not installable, skipped
+2026-12-07 23:50:51,407 16132 WARNING trial_template odoo.modules.module_graph: module survey_crm: not installable, skipped
+2026-12-07 23:50:51,407 16132 WARNING trial_template odoo.modules.module_graph: module purchase_stock: not installable, skipped
+2026-12-07 23:50:51,407 16132 WARNING trial_template odoo.modules.module_graph: module sale_purchase: not installable, skipped
+2026-12-07 23:50:51,411 16132 WARNING trial_template odoo.modules.module_graph: module sale_margin: not installable, skipped
+2026-12-07 23:50:51,411 16132 WARNING trial_template odoo.modules.module_graph: module sale_mrp: not installable, skipped
+2026-12-07 23:50:51,411 16132 WARNING trial_template odoo.modules.module_graph: module sale_pdf_quote_builder: not installable, skipped
+2026-12-07 23:50:51,415 16132 WARNING trial_template odoo.modules.module_graph: module website_address_autocomplete: not installable, skipped
+2026-12-07 23:50:51,416 16132 WARNING trial_template odoo.modules.module_graph: module website_crm: not installable, skipped
+2026-12-07 23:50:51,417 16132 WARNING trial_template odoo.modules.module_graph: module website_project: not installable, skipped
+2026-12-07 23:50:51,417 16132 WARNING trial_template odoo.modules.module_graph: module website_hr_recruitment: not installable, skipped
+2026-12-07 23:50:51,417 16132 WARNING trial_template odoo.modules.module_graph: module website_mass_mailing_sms: not installable, skipped
+2026-12-07 23:50:51,422 16132 WARNING trial_template odoo.modules.module_graph: module website_mass_mailing_event: not installable, skipped
+2026-12-07 23:50:51,422 16132 WARNING trial_template odoo.modules.module_graph: module website_event_sale: not installable, skipped
+2026-12-07 23:50:51,427 16132 WARNING trial_template odoo.modules.module_graph: module event_sale: not installable, skipped
+2026-12-07 23:50:51,427 16132 WARNING trial_template odoo.modules.module_graph: module gamification_sale_crm: not installable, skipped
+2026-12-07 23:50:51,427 16132 WARNING trial_template odoo.modules.module_graph: module mass_mailing_sale_sms: not installable, skipped
+2026-12-07 23:50:51,427 16132 WARNING trial_template odoo.modules.module_graph: module project_account: not installable, skipped
+2026-12-07 23:50:51,427 16132 WARNING trial_template odoo.modules.module_graph: module project_mail_plugin: not installable, skipped
+2026-12-07 23:50:51,427 16132 WARNING trial_template odoo.modules.module_graph: module project_sms: not installable, skipped
+2026-12-07 23:50:51,427 16132 WARNING trial_template odoo.modules.module_graph: module project_stock: not installable, skipped
+2026-12-07 23:50:51,435 16132 WARNING trial_template odoo.modules.module_graph: module project_todo: not installable, skipped
+2026-12-07 23:50:51,437 16132 WARNING trial_template odoo.modules.module_graph: module stock_maintenance: not installable, skipped
+2026-12-07 23:50:51,437 16132 WARNING trial_template odoo.modules.module_graph: module account_payment_custom: not installable, skipped
+2026-12-07 23:50:51,437 16132 WARNING trial_template odoo.modules.module_graph: module crm_iap_enrich: not installable, skipped
+2026-12-07 23:50:51,437 16132 WARNING trial_template odoo.modules.module_graph: module crm_iap_mine: not installable, skipped
+2026-12-07 23:50:51,437 16132 WARNING trial_template odoo.modules.module_graph: module hr_recruitment_skills: not installable, skipped
+2026-12-07 23:50:51,441 16132 WARNING trial_template odoo.modules.module_graph: module hr_recruitment_sms: not installable, skipped
+2026-12-07 23:50:51,441 16132 WARNING trial_template odoo.modules.module_graph: module hr_skills_event: not installable, skipped
+2026-12-07 23:50:51,441 16132 WARNING trial_template odoo.modules.module_graph: module hr_skills_survey: not installable, skipped
+2026-12-07 23:50:51,441 16132 WARNING trial_template odoo.modules.module_graph: module mass_mailing_crm_sms: not installable, skipped
+2026-12-07 23:50:51,441 16132 WARNING trial_template odoo.modules.module_graph: module mass_mailing_event_sms: not installable, skipped
+2026-12-07 23:50:51,445 16132 WARNING trial_template odoo.modules.module_graph: module pos_hr: not installable, skipped
+2026-12-07 23:50:51,446 16132 WARNING trial_template odoo.modules.module_graph: module pos_online_payment: not installable, skipped
+2026-12-07 23:50:51,446 16132 WARNING trial_template odoo.modules.module_graph: module pos_partner_autocomplete: not installable, skipped
+2026-12-07 23:50:51,447 16132 WARNING trial_template odoo.modules.module_graph: module pos_stock: not installable, skipped
+2026-12-07 23:50:51,447 16132 WARNING trial_template odoo.modules.module_graph: module website_links: not installable, skipped
+2026-12-07 23:50:51,447 16132 WARNING trial_template odoo.modules.module_graph: module website_mass_mailing: not installable, skipped
+2026-12-07 23:50:51,447 16132 WARNING trial_template odoo.modules.module_graph: module project_hr_skills: not installable, skipped
+2026-12-07 23:50:51,447 16132 WARNING trial_template odoo.modules.module_graph: module project_mrp: not installable, skipped
+2026-12-07 23:50:51,447 16132 WARNING trial_template odoo.modules.module_graph: module project_purchase: not installable, skipped
+2026-12-07 23:50:51,447 16132 WARNING trial_template odoo.modules.module_graph: module project_stock_account: not installable, skipped
+2026-12-07 23:50:51,447 16132 WARNING trial_template odoo.modules.module_graph: module purchase_edi_ubl_bis3: not installable, skipped
+2026-12-07 23:50:51,447 16132 WARNING trial_template odoo.modules.module_graph: module website_slides_forum: not installable, skipped
+2026-12-07 23:50:51,455 16132 WARNING trial_template odoo.modules.module_graph: module spreadsheet_dashboard_hr_timesheet: not installable, skipped
+2026-12-07 23:50:51,455 16132 WARNING trial_template odoo.modules.module_graph: module spreadsheet_dashboard_stock_account: not installable, skipped
+2026-12-07 23:50:51,457 16132 WARNING trial_template odoo.modules.module_graph: module website_crm_sms: not installable, skipped
+2026-12-07 23:50:51,457 16132 WARNING trial_template odoo.modules.module_graph: module website_slides_survey: not installable, skipped
+2026-12-07 23:50:51,457 16132 WARNING trial_template odoo.modules.module_graph: module website_sms: not installable, skipped
+2026-12-07 23:50:51,457 16132 WARNING trial_template odoo.modules.module_graph: module website_timesheet: not installable, skipped
+2026-12-07 23:50:51,457 16132 WARNING trial_template odoo.modules.module_graph: module hr_holidays_attendance: not installable, skipped
+2026-12-07 23:50:51,457 16132 WARNING trial_template odoo.modules.module_graph: module hr_timesheet_attendance: not installable, skipped
+2026-12-07 23:50:51,457 16132 WARNING trial_template odoo.modules.module_graph: module pos_hr_restaurant: not installable, skipped
+2026-12-07 23:50:51,457 16132 WARNING trial_template odoo.modules.module_graph: module pos_mrp: not installable, skipped
+2026-12-07 23:50:51,462 16132 WARNING trial_template odoo.modules.module_graph: module pos_self_order: not installable, skipped
+2026-12-07 23:50:51,462 16132 WARNING trial_template odoo.modules.module_graph: module project_mrp_account: not installable, skipped
+2026-12-07 23:50:51,462 16132 WARNING trial_template odoo.modules.module_graph: module project_purchase_stock: not installable, skipped
+2026-12-07 23:50:51,462 16132 WARNING trial_template odoo.modules.module_graph: module project_timesheet_holidays: not installable, skipped
+2026-12-07 23:50:51,462 16132 WARNING trial_template odoo.modules.module_graph: module purchase_mrp: not installable, skipped
+2026-12-07 23:50:51,462 16132 WARNING trial_template odoo.modules.module_graph: module sale_crm: not installable, skipped
+2026-12-07 23:50:51,465 16132 WARNING trial_template odoo.modules.module_graph: module sale_edi_ubl: not installable, skipped
+2026-12-07 23:50:51,465 16132 WARNING trial_template odoo.modules.module_graph: module sale_sms: not installable, skipped
+2026-12-07 23:50:51,465 16132 WARNING trial_template odoo.modules.module_graph: module pos_sale: not installable, skipped
+2026-12-07 23:50:51,467 16132 WARNING trial_template odoo.modules.module_graph: module spreadsheet_dashboard_pos_hr: not installable, skipped
+2026-12-07 23:50:51,467 16132 WARNING trial_template odoo.modules.module_graph: module spreadsheet_dashboard_pos_restaurant: not installable, skipped
+2026-12-07 23:50:51,467 16132 WARNING trial_template odoo.modules.module_graph: module spreadsheet_dashboard_sale: not installable, skipped
+2026-12-07 23:50:51,467 16132 WARNING trial_template odoo.modules.module_graph: module website_event_crm: not installable, skipped
+2026-12-07 23:50:51,467 16132 WARNING trial_template odoo.modules.module_graph: module pos_self_order_event: not installable, skipped
+2026-12-07 23:50:51,467 16132 WARNING trial_template odoo.modules.module_graph: module sale_expense: not installable, skipped
+2026-12-07 23:50:51,569 16132 WARNING trial_template odoo.modules.module_graph: module sale_purchase_stock: not installable, skipped
+2026-12-07 23:50:51,577 16132 WARNING trial_template odoo.modules.module_graph: module sale_service: not installable, skipped
+2026-12-07 23:50:51,577 16132 WARNING trial_template odoo.modules.module_graph: module stock_delivery: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module event_crm_sale: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module mrp_delivery: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module mrp_repair: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module pos_event_sale: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module pos_repair: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module pos_sale_delivery: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module pos_sale_margin: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module pos_sale_stock: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module pos_self_order_sale: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module purchase_repair: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module sale_expense_margin: not installable, skipped
+2026-12-07 23:50:51,579 16132 WARNING trial_template odoo.modules.module_graph: module sale_project: not installable, skipped
+2026-12-07 23:50:51,587 16132 WARNING trial_template odoo.modules.module_graph: module sale_stock_margin: not installable, skipped
+2026-12-07 23:50:51,588 16132 WARNING trial_template odoo.modules.module_graph: module spreadsheet_dashboard_event_sale: not installable, skipped
+2026-12-07 23:50:51,588 16132 WARNING trial_template odoo.modules.module_graph: module spreadsheet_dashboard_hr_expense: not installable, skipped
+2026-12-07 23:50:51,588 16132 WARNING trial_template odoo.modules.module_graph: module spreadsheet_dashboard_website_sale: not installable, skipped
+2026-12-07 23:50:51,588 16132 WARNING trial_template odoo.modules.module_graph: module website_sale_mass_mailing: not installable, skipped
+2026-12-07 23:50:51,588 16132 WARNING trial_template odoo.modules.module_graph: module crm_sale_project: not installable, skipped
+2026-12-07 23:50:51,588 16132 WARNING trial_template odoo.modules.module_graph: module project_mrp_sale: not installable, skipped
+2026-12-07 23:50:51,593 16132 WARNING trial_template odoo.modules.module_graph: module project_sale_expense: not installable, skipped
+2026-12-07 23:50:51,593 16132 WARNING trial_template odoo.modules.module_graph: module sale_project_margin: not installable, skipped
+2026-12-07 23:50:51,593 16132 WARNING trial_template odoo.modules.module_graph: module sale_project_stock: not installable, skipped
+2026-12-07 23:50:51,593 16132 WARNING trial_template odoo.modules.module_graph: module sale_project_stock_account: not installable, skipped
+2026-12-07 23:50:51,593 16132 WARNING trial_template odoo.modules.module_graph: module sale_purchase_project: not installable, skipped
+2026-12-07 23:50:51,593 16132 WARNING trial_template odoo.modules.module_graph: module website_sale_project: not installable, skipped
+2026-12-07 23:50:51,597 16132 WARNING trial_template odoo.modules.module_graph: module website_sale_stock: not installable, skipped
+2026-12-07 23:50:51,598 16132 WARNING trial_template odoo.modules.module_graph: module sale_timesheet: not installable, skipped
+2026-12-07 23:50:51,598 16132 WARNING trial_template odoo.modules.module_graph: module sale_timesheet_margin: not installable, skipped
+2026-12-07 23:50:51,598 16132 WARNING trial_template odoo.modules.module_graph: module spreadsheet_dashboard_sale_timesheet: not installable, skipped
+2026-12-07 23:50:51,598 16132 WARNING trial_template odoo.modules.module_graph: module website_sale_mrp: not installable, skipped
+2026-12-07 23:50:51,598 16132 WARNING trial_template odoo.modules.module_graph: module fleet_maintenance: not installable, skipped
+2026-12-07 23:50:51,613 16132 WARNING trial_template odoo.modules.module_graph: module calendar_sms: not installable, skipped
+2026-12-07 23:50:51,623 16132 WARNING trial_template odoo.modules.module_graph: module account_fleet: not installable, skipped
+2026-12-07 23:50:51,623 16132 WARNING trial_template odoo.modules.module_graph: module crm_sms: not installable, skipped
+2026-12-07 23:50:51,628 16132 WARNING trial_template odoo.modules.module_graph: module event_crm: not installable, skipped
+2026-12-07 23:50:51,628 16132 WARNING trial_template odoo.modules.module_graph: module event_product: not installable, skipped
+2026-12-07 23:50:51,628 16132 WARNING trial_template odoo.modules.module_graph: module event_sms: not installable, skipped
+2026-12-07 23:50:51,628 16132 WARNING trial_template odoo.modules.module_graph: module hr_gamification: not installable, skipped
+2026-12-07 23:50:51,628 16132 WARNING trial_template odoo.modules.module_graph: module hr_maintenance: not installable, skipped
+2026-12-07 23:50:51,628 16132 INFO trial_template odoo.modules.loading: loading 110 modules...
+2026-12-07 23:50:51,664 16132 WARNING trial_template odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer.six' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`)
+2026-12-07 23:50:53,673 16132 INFO trial_template odoo.modules.loading: 110 modules loaded in 2.05s, 0 queries (+15 extra)
+2026-12-07 23:50:54,133 16132 ERROR trial_template odoo.modules.loading: Some modules are not loaded, some dependencies or manifest may be missing: ['account_fleet', 'account_payment_custom', 'calendar_sms', 'crm_iap_enrich', 'crm_iap_mine', 'crm_mail_plugin', 'crm_sale_project', 'crm_sms', 'event_crm', 'event_crm_sale', 'event_product', 'event_sale', 'event_sms', 'fleet_maintenance', 'gamification_sale_crm', 'hr_fleet', 'hr_gamification', 'hr_holidays_attendance', 'hr_maintenance', 'hr_recruitment_skills', 'hr_recruitment_sms', 'hr_skills', 'hr_skills_event', 'hr_skills_slides', 'hr_skills_survey', 'hr_timesheet_attendance', 'iap_crm', 'mail_bot_hr', 'mass_mailing_crm', 'mass_mailing_crm_sms', 'mass_mailing_event', 'mass_mailing_event_sms', 'mass_mailing_sale_sms', 'mass_mailing_slides', 'mrp_account', 'mrp_delivery', 'mrp_repair', 'pos_event', 'pos_event_sale', 'pos_hr', 'pos_hr_restaurant', 'pos_mrp', 'pos_online_payment', 'pos_online_payment_self_order', 'pos_partner_autocomplete', 'pos_repair', 'pos_sale', 'pos_sale_delivery', 'pos_sale_margin', 'pos_sale_stock', 'pos_self_order', 'pos_self_order_event', 'pos_self_order_sale', 'pos_stock', 'printer', 'project_account', 'project_hr_expense', 'project_hr_skills', 'project_mail_plugin', 'project_mrp', 'project_mrp_account', 'project_mrp_sale', 'project_purchase', 'project_purchase_stock', 'project_sale_expense', 'project_sms', 'project_stock', 'project_stock_account', 'project_timesheet_holidays', 'project_todo', 'purchase_edi_ubl_bis3', 'purchase_mrp', 'purchase_repair', 'purchase_stock', 'sale_crm', 'sale_edi_ubl', 'sale_expense', 'sale_expense_margin', 'sale_margin', 'sale_mrp', 'sale_pdf_quote_builder', 'sale_project', 'sale_project_margin', 'sale_project_stock', 'sale_project_stock_account', 'sale_purchase', 'sale_purchase_project', 'sale_purchase_stock', 'sale_service', 'sale_sms', 'sale_stock_margin', 'sale_timesheet', 'sale_timesheet_margin', 'spreadsheet_dashboard_event_sale', 'spreadsheet_dashboard_hr_expense', 'spreadsheet_dashboard_hr_timesheet', 'spreadsheet_dashboard_pos_hr', 'spreadsheet_dashboard_pos_restaurant', 'spreadsheet_dashboard_sale', 'spreadsheet_dashboard_sale_timesheet', 'spreadsheet_dashboard_stock_account', 'spreadsheet_dashboard_website_sale', 'stock_delivery', 'stock_maintenance', 'stock_sms', 'survey_crm', 'website_address_autocomplete', 'website_crm', 'website_crm_sms', 'website_event_crm', 'website_event_sale', 'website_hr_recruitment', 'website_links', 'website_mass_mailing', 'website_mass_mailing_event', 'website_mass_mailing_sms', 'website_project', 'website_sale_mass_mailing', 'website_sale_mrp', 'website_sale_project', 'website_sale_stock', 'website_slides_forum', 'website_slides_survey', 'website_sms', 'website_timesheet']
+2026-12-07 23:50:54,133 16132 INFO trial_template odoo.modules.loading: Modules loaded.
+2026-12-07 23:50:54,205 16132 INFO trial_template odoo.registry: Registry loaded in 2.941s
+2026-12-07 23:50:54,215 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-07 23:50:54,324 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.11s)
+2026-12-07 23:51:54,367 16132 INFO odoopc odoo.modules.loading: loading 1 modules...
+2026-12-07 23:51:54,382 16132 INFO odoopc odoo.modules.loading: 1 modules loaded in 0.02s, 0 queries (+0 extra)
+2026-12-07 23:51:54,382 16132 WARNING odoopc odoo.modules.module_graph: module mass_mailing_sale_sms: not installable, skipped
+2026-12-07 23:51:54,382 16132 WARNING odoopc odoo.modules.module: Missing `author` key in manifest for 'odoo_com_my', defaulting to ''
+2026-12-07 23:51:54,397 16132 WARNING odoopc odoo.modules.module_graph: module spreadsheet_dashboard_sale: not installable, skipped
+2026-12-07 23:51:54,397 16132 WARNING odoopc odoo.modules.module_graph: module sale_edi_ubl: not installable, skipped
+2026-12-07 23:51:54,397 16132 WARNING odoopc odoo.modules.module_graph: module sale_sms: not installable, skipped
+2026-12-07 23:51:54,397 16132 WARNING odoopc odoo.modules.module_graph: module website_mass_mailing_sms: not installable, skipped
+2026-12-07 23:51:54,399 16132 WARNING odoopc odoo.modules.module_graph: module website_links: not installable, skipped
+2026-12-07 23:51:54,399 16132 WARNING odoopc odoo.modules.module_graph: module website_mass_mailing: not installable, skipped
+2026-12-07 23:51:54,401 16132 WARNING odoopc odoo.modules.module_graph: module website_sms: not installable, skipped
+2026-12-07 23:51:54,401 16132 WARNING odoopc odoo.modules.module_graph: module odoo_com_my: some depends are not loaded (im_livechat, website_livechat), skipped
+2026-12-07 23:51:54,402 16132 INFO odoopc odoo.modules.loading: loading 68 modules...
+2026-12-07 23:51:54,482 16132 INFO odoopc odoo.modules.loading: 68 modules loaded in 0.08s, 0 queries (+1 extra)
+2026-12-07 23:51:54,748 16132 ERROR odoopc odoo.modules.loading: Some modules are not loaded, some dependencies or manifest may be missing: ['mass_mailing_sale_sms', 'odoo_com_my', 'sale_edi_ubl', 'sale_sms', 'spreadsheet_dashboard_sale', 'website_links', 'website_mass_mailing', 'website_mass_mailing_sms', 'website_sms']
+2026-12-07 23:51:54,748 16132 INFO odoopc odoo.modules.loading: Modules loaded.
+2026-12-07 23:51:54,781 16132 INFO odoopc odoo.registry: Registry loaded in 0.499s
+2026-12-07 23:51:54,799 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) starting
+2026-12-07 23:51:55,010 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) fully done (#loop 1; done 0; remaining 0; duration 0.20s)
+2026-12-07 23:51:55,010 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) starting
+2026-12-07 23:51:55,065 16132 INFO odoopc odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000'
+2026-12-07 23:51:55,085 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) fully done (#loop 1; done 0; remaining 0; duration 0.09s)
+2026-12-07 23:54:58,309 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-07 23:54:58,406 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.09s)
+2026-12-07 23:54:58,409 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-07 23:54:58,442 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-07 23:57:55,751 16132 INFO odoo_demo odoo.modules.loading: loading 1 modules...
+2026-12-07 23:57:55,822 16132 INFO odoo_demo odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra)
+2026-12-07 23:57:55,831 16132 WARNING odoo_demo odoo.modules.module_graph: module website_sms: not installable, skipped
+2026-12-07 23:57:55,831 16132 WARNING odoo_demo odoo.modules.module_graph: module sale_edi_ubl: not installable, skipped
+2026-12-07 23:57:55,831 16132 WARNING odoo_demo odoo.modules.module_graph: module sale_sms: not installable, skipped
+2026-12-07 23:57:55,833 16132 WARNING odoo_demo odoo.modules.module_graph: module spreadsheet_dashboard_sale: not installable, skipped
+2026-12-07 23:57:55,833 16132 WARNING odoo_demo odoo.modules.module_graph: module spreadsheet_dashboard_website_sale: not installable, skipped
+2026-12-07 23:57:55,834 16132 WARNING odoo_demo odoo.modules.module_graph: module account_payment_custom: not installable, skipped
+2026-12-07 23:57:55,834 16132 INFO odoo_demo odoo.modules.loading: loading 66 modules...
+2026-12-07 23:57:55,898 16132 INFO odoo_demo odoo.modules.loading: 66 modules loaded in 0.06s, 0 queries (+0 extra)
+2026-12-07 23:57:56,141 16132 ERROR odoo_demo odoo.modules.loading: Some modules are not loaded, some dependencies or manifest may be missing: ['account_payment_custom', 'sale_edi_ubl', 'sale_sms', 'spreadsheet_dashboard_sale', 'spreadsheet_dashboard_website_sale', 'website_sms']
+2026-12-07 23:57:56,148 16132 INFO odoo_demo odoo.modules.loading: Modules loaded.
+2026-12-07 23:57:56,179 16132 INFO odoo_demo odoo.registry: Registry loaded in 0.518s
+2026-12-07 23:57:56,197 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (32) starting
+2026-12-07 23:57:56,304 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (32) fully done (#loop 1; done 0; remaining 0; duration 0.11s)
+2026-12-07 23:59:56,522 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-07 23:59:56,541 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:04:57,061 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:04:57,091 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:04:57,094 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 00:04:57,121 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:09:57,559 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:09:57,596 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.05s)
+2026-12-08 00:14:58,054 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:14:58,074 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.01s)
+2026-12-08 00:14:58,105 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 00:14:58,139 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:19:58,614 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:19:58,623 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 00:21:26,915 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) starting
+2026-12-08 00:21:26,964 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) fully done (#loop 1; done 0; remaining 0; duration 0.06s)
+2026-12-08 00:21:26,974 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) starting
+2026-12-08 00:21:27,000 16132 INFO odoo_demo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000'
+2026-12-08 00:21:27,000 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:23:58,923 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (10) starting
+2026-12-08 00:23:58,948 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (10) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:23:58,967 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (5) starting
+2026-12-08 00:23:58,982 16132 INFO trial_template odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000'
+2026-12-08 00:23:58,999 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (5) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:24:59,061 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:24:59,087 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:24:59,102 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 00:24:59,113 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 00:26:32,427 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (63) starting
+2026-12-08 00:26:32,498 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (63) fully done (#loop 1; done 0; remaining 0; duration 0.08s)
+2026-12-08 00:29:59,581 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:29:59,589 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 00:35:00,065 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:35:00,091 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:35:00,109 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 00:35:00,131 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 00:40:00,457 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:40:00,489 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:45:00,835 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:45:00,856 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:45:00,874 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 00:45:00,892 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:49:58,185 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:49:58,199 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.01s)
+2026-12-08 00:52:00,420 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) starting
+2026-12-08 00:52:00,465 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) fully done (#loop 1; done 0; remaining 0; duration 0.06s)
+2026-12-08 00:52:00,476 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) starting
+2026-12-08 00:52:00,498 16132 INFO odoopc odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000'
+2026-12-08 00:52:00,498 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:55:01,594 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 00:55:01,619 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:55:01,624 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 00:55:01,648 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 00:58:01,937 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (32) starting
+2026-12-08 00:58:02,013 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (32) fully done (#loop 1; done 0; remaining 0; duration 0.09s)
+2026-12-08 01:00:02,266 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 01:00:02,283 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 01:01:02,358 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Product Snooze cleanup' (42) starting
+2026-12-08 01:01:02,386 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Product Snooze cleanup' (42) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 01:05:02,794 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 01:05:02,815 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 01:05:02,828 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 01:05:02,845 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:49:43,712 16132 INFO odoo odoo.modules.loading: loading 1 modules...
+2026-12-08 15:49:43,731 16132 INFO odoo odoo.modules.loading: 1 modules loaded in 0.02s, 0 queries (+0 extra)
+2026-12-08 15:49:43,903 16132 WARNING odoo odoo.modules.module_graph: module website_links: not installable, skipped
+2026-12-08 15:49:43,914 16132 WARNING odoo odoo.modules.module_graph: module spreadsheet_dashboard_im_livechat: not installable, skipped
+2026-12-08 15:49:43,999 16132 WARNING odoo odoo.modules.module_graph: module website_mass_mailing: not installable, skipped
+2026-12-08 15:49:43,999 16132 WARNING odoo odoo.modules.module_graph: module website_sms: not installable, skipped
+2026-12-08 15:49:44,008 16132 INFO odoo odoo.modules.loading: loading 70 modules...
+2026-12-08 15:49:46,868 16132 WARNING odoo py.warnings: c:\users\moiz ahmed\desktop\odoo\custom-addons\odoo_com_my\controllers\mirror_compat.py:14: DeprecationWarning: Since 19.0, @route(type='json') is a deprecated alias to @route(type='jsonrpc')
+  File "C:\Users\Moiz Ahmed\AppData\Local\Programs\Python\Python312\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\Moiz Ahmed\AppData\Local\Programs\Python\Python312\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "C:\Users\Moiz Ahmed\AppData\Local\Programs\Python\Python312\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\service\server.py", line 417, in cron_thread
+    _run_cron(cr)
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\service\server.py", line 410, in _run_cron
+    IrCron._process_jobs(db_name)
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_cron.py", line 201, in _process_jobs
+    cls._process_jobs_loop(cron_cr, job_ids=[job['id'] for job in jobs])
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_cron.py", line 236, in _process_jobs_loop
+    registry = api.Environment(cron_cr, api.SUPERUSER_ID, {}).registry
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\orm\environments.py", line 74, in __new__
+    transaction = Transaction(Registry(cr.dbname))
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\orm\registry.py", line 111, in __new__
+    return cls.new(db_name)
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\tools\func.py", line 67, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\orm\registry.py", line 239, in new
+    contextvars.Context().run(
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\modules\loading.py", line 449, in load_modules
+    load_module_graph(
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\modules\loading.py", line 173, in load_module_graph
+    load_openerp_module(package.name)
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\modules\module.py", line 541, in load_openerp_module
+    __import__(qualname)
+  File "c:\users\moiz ahmed\desktop\odoo\custom-addons\odoo_com_my\__init__.py", line 1, in <module>
+    from . import controllers
+  File "c:\users\moiz ahmed\desktop\odoo\custom-addons\odoo_com_my\controllers\__init__.py", line 8, in <module>
+    from . import mirror_compat
+  File "c:\users\moiz ahmed\desktop\odoo\custom-addons\odoo_com_my\controllers\mirror_compat.py", line 14, in <module>
+    class MirrorCompat(http.Controller):
+
+2026-12-08 15:49:47,003 16132 INFO odoo odoo.modules.loading: 70 modules loaded in 2.99s, 0 queries (+0 extra)
+2026-12-08 15:49:48,135 16132 ERROR odoo odoo.modules.loading: Some modules are not loaded, some dependencies or manifest may be missing: ['spreadsheet_dashboard_im_livechat', 'website_links', 'website_mass_mailing', 'website_sms']
+2026-12-08 15:49:48,135 16132 INFO odoo odoo.modules.loading: Modules loaded.
+2026-12-08 15:49:48,262 16132 INFO odoo odoo.registry: Registry loaded in 4.994s
+2026-12-08 15:49:48,293 16132 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) starting
+2026-12-08 15:49:48,755 16132 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) fully done (#loop 1; done 0; remaining 0; duration 0.45s)
+2026-12-08 15:49:49,758 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) starting
+2026-12-08 15:49:50,044 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) fully done (#loop 1; done 0; remaining 0; duration 0.33s)
+2026-12-08 15:49:50,171 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Account: Post draft entries with auto_post enabled and accounting date up to today' (23) starting
+2026-12-08 15:49:51,088 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Account: Post draft entries with auto_post enabled and accounting date up to today' (23) fully done (#loop 1; done 0; remaining 0; duration 0.92s)
+2026-12-08 15:49:51,104 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (32) starting
+2026-12-08 15:49:51,183 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (32) fully done (#loop 1; done 0; remaining 0; duration 0.08s)
+2026-12-08 15:49:51,493 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) starting
+2026-12-08 15:49:51,527 16132 INFO odoo_demo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000'
+2026-12-08 15:49:51,558 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) fully done (#loop 1; done 0; remaining 0; duration 0.06s)
+2026-12-08 15:49:51,858 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) starting
+2026-12-08 15:49:52,041 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) fully done (#loop 1; done 0; remaining 0; duration 0.20s)
+2026-12-08 15:49:52,155 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Account: Post draft entries with auto_post enabled and accounting date up to today' (24) starting
+2026-12-08 15:49:53,314 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Account: Post draft entries with auto_post enabled and accounting date up to today' (24) fully done (#loop 1; done 0; remaining 0; duration 1.16s)
+2026-12-08 15:49:53,328 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) starting
+2026-12-08 15:49:53,354 16132 INFO odoopc odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000'
+2026-12-08 15:49:53,481 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) fully done (#loop 1; done 0; remaining 0; duration 0.16s)
+2026-12-08 15:49:53,622 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) starting
+2026-12-08 15:49:55,881 16132 INFO trial_template odoo.addons.base.models.res_users: GC 'res.users.apikeys' delete 0 entries
+2026-12-08 15:49:56,684 16132 INFO trial_template odoo.addons.base.models.res_users: GC 'auth_totp.device' delete 0 entries
+2026-12-08 15:49:56,939 16132 INFO trial_template odoo.addons.api_doc.models.ir_attachment: GC'd 0 /doc cached index
+2026-12-08 15:49:57,318 16132 INFO trial_template odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed
+2026-12-08 15:49:57,935 16132 INFO trial_template odoo.addons.sms.models.sms_sms: GC'd 0 sms marked for deletion
+2026-12-08 15:49:58,049 16132 INFO trial_template odoo.addons.base.models.res_device: GC device logs delete 0 entries
+2026-12-08 15:49:58,522 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail: Post scheduled messages' (9) starting
+2026-12-08 15:49:58,585 16132 INFO trial_template odoo.addons.base.models.res_users: GC'd 0 user log entries
+2026-12-08 15:49:58,619 16132 INFO trial_template odoo.addons.mail.models.mail_scheduled_message: Posting 0 scheduled messages
+2026-12-08 15:49:58,628 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail: Post scheduled messages' (9) fully done (#loop 1; done 0; remaining 0; duration 0.11s)
+2026-12-08 15:49:58,628 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) fully done (#loop 1; done 0; remaining 0; duration 5.00s)
+2026-12-08 15:49:58,674 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (10) starting
+2026-12-08 15:49:58,674 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail: send web push notification' (11) starting
+2026-12-08 15:49:58,695 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail: send web push notification' (11) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:49:58,695 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (10) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:49:58,704 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail: End polls' (12) starting
+2026-12-08 15:49:58,704 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Discuss: channel member unmute' (13) starting
+2026-12-08 15:49:58,734 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Discuss: channel member unmute' (13) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 15:49:58,749 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Discuss: sync channel last interest' (14) starting
+2026-12-08 15:49:58,764 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail: End polls' (12) fully done (#loop 1; done 0; remaining 0; duration 0.06s)
+2026-12-08 15:49:58,778 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Discuss: sync channel last interest' (14) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 15:49:58,778 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Calendar: Event Reminder' (16) starting
+2026-12-08 15:49:58,786 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Fleet: Generate contracts costs based on costs frequency' (17) starting
+2026-12-08 15:49:58,827 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Calendar: Event Reminder' (16) fully done (#loop 1; done 0; remaining 0; duration 0.05s)
+2026-12-08 15:49:58,948 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Fleet: Generate contracts costs based on costs frequency' (17) fully done (#loop 1; done 0; remaining 0; duration 0.17s)
+2026-12-08 15:49:58,948 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Gamification: Goal Challenge Check' (18) starting
+2026-12-08 15:49:58,960 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'SMS: SMS Queue Manager' (20) starting
+2026-12-08 15:49:58,993 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'SMS: SMS Queue Manager' (20) fully done (#loop 1; done 0; remaining 0; duration 0.05s)
+2026-12-08 15:49:59,007 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Payment: Run Processing' (22) starting
+2026-12-08 15:49:59,026 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Payment: Run Processing' (22) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:49:59,047 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Payment: Run Post-processing' (23) starting
+2026-12-08 15:49:59,092 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Payment: Run Post-processing' (23) fully done (#loop 1; done 0; remaining 0; duration 0.05s)
+2026-12-08 15:49:59,099 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Account: Post draft entries with auto_post enabled and accounting date up to today' (24) starting
+2026-12-08 15:49:59,381 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Account: Post draft entries with auto_post enabled and accounting date up to today' (24) fully done (#loop 1; done 0; remaining 0; duration 0.28s)
+2026-12-08 15:49:59,391 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Send invoices automatically' (25) starting
+2026-12-08 15:49:59,413 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Send invoices automatically' (25) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:49:59,431 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Account: Inventory Valuation Closing' (26) starting
+2026-12-08 15:49:59,564 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Account: Inventory Valuation Closing' (26) fully done (#loop 1; done 0; remaining 0; duration 0.12s)
+2026-12-08 15:49:59,588 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Gamification: Goal Challenge Check' (18) fully done (#loop 1; done 0; remaining 0; duration 0.64s)
+2026-12-08 15:49:59,588 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Event: Mail Scheduler' (29) starting
+2026-12-08 15:49:59,614 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'HR Employee: Notify Expiring Contract or Work Permit' (30) starting
+2026-12-08 15:49:59,630 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Event: Mail Scheduler' (29) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 15:49:59,643 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'HR Employee: Update Current Version' (31) starting
+2026-12-08 15:49:59,705 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'HR Employee: Update Current Version' (31) fully done (#loop 1; done 0; remaining 0; duration 0.06s)
+2026-12-08 15:49:59,714 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'HR: Apply employee departures' (32) starting
+2026-12-08 15:49:59,737 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'HR Employee: Notify Expiring Contract or Work Permit' (30) fully done (#loop 1; done 0; remaining 0; duration 0.12s)
+2026-12-08 15:49:59,755 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'HR: Apply employee departures' (32) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 15:49:59,755 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Project Stage: Send rating' (35) starting
+2026-12-08 15:49:59,866 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Procurement: run scheduler' (36) starting
+2026-12-08 15:49:59,891 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Project Stage: Send rating' (35) fully done (#loop 1; done 0; remaining 0; duration 0.14s)
+2026-12-08 15:49:59,897 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Website Visitor : clean inactive visitors' (39) starting
+2026-12-08 15:50:00,057 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Website Visitor : clean inactive visitors' (39) fully done (#loop 1; done 0; remaining 0; duration 0.17s)
+2026-12-08 15:50:00,097 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Event CRM: Generate Leads based on Rules' (40) starting
+2026-12-08 15:50:00,128 16132 ERROR trial_template odoo.addons.base.models.ir_cron: Job 'Event CRM: Generate Leads based on Rules' (40) server action #691 failed
+Traceback (most recent call last):
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_cron.py", line 508, in _run_job
+    cron._callback(job['cron_name'], job['ir_actions_server_id'])
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_cron.py", line 705, in _callback
+    self.env['ir.actions.server'].browse(server_action_id).run()
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_actions.py", line 1198, in run
+    eval_context = self._get_eval_context(action.sudo())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\users\moiz ahmed\desktop\odoo\vendor\odoo\addons\website\models\ir_actions_server.py", line 47, in _get_eval_context
+    eval_context = super()._get_eval_context(action)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\users\moiz ahmed\desktop\odoo\vendor\odoo\addons\mail\models\ir_actions_server.py", line 470, in _get_eval_context
+    return super(IrActionsServer, self.with_context(mail_notify_force_send=False))._get_eval_context(action=action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_actions.py", line 1149, in _get_eval_context
+    model = self.env[model_name]
+            ~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\orm\environments.py", line 109, in __getitem__
+    return self.registry[model_name](self, (), ())
+           ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\orm\registry.py", line 404, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'event.lead.request'
+2026-12-08 15:50:00,200 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Event CRM: Generate Leads based on Rules' (40) failed (#loop 1; done 0; remaining 0; duration 0.11s)
+2026-12-08 15:50:00,213 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Skills: Add an activity to employees with missing or expiring certifications' (41) starting
+2026-12-08 15:50:00,223 16132 ERROR trial_template odoo.addons.base.models.ir_cron: Job 'Skills: Add an activity to employees with missing or expiring certifications' (41) server action #751 failed
+Traceback (most recent call last):
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\tools\safe_eval\evaluation.py", line 431, in safe_eval
+    return unsafe_eval(c, globals_dict, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ir.actions.server(751,)", line 1, in <module>
+AttributeError: 'hr.employee' object has no attribute '_add_certification_activity_to_employees'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_cron.py", line 508, in _run_job
+    cron._callback(job['cron_name'], job['ir_actions_server_id'])
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_cron.py", line 705, in _callback
+    self.env['ir.actions.server'].browse(server_action_id).run()
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_actions.py", line 1214, in run
+    res = action_sudo._run(records, eval_context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_actions.py", line 1227, in _run
+    res = runner(run_self, eval_context=eval_context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\users\moiz ahmed\desktop\odoo\vendor\odoo\addons\website\models\ir_actions_server.py", line 59, in _run_action_code_multi
+    res = super()._run_action_code_multi(eval_context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_actions.py", line 1018, in _run_action_code_multi
+    safe_eval(self.code.strip(), eval_context, mode="exec", filename=str(self))
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\tools\safe_eval\evaluation.py", line 437, in safe_eval
+    raise ValueError('%r while evaluating\n%r' % (e, expr))
+ValueError: AttributeError("'hr.employee' object has no attribute '_add_certification_activity_to_employees'") while evaluating
+'model._add_certification_activity_to_employees()'
+2026-12-08 15:50:00,352 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Skills: Add an activity to employees with missing or expiring certifications' (41) failed (#loop 1; done 0; remaining 0; duration 0.14s)
+2026-12-08 15:50:00,362 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 15:50:00,382 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:50:00,391 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 15:50:00,413 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:50:00,431 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Purchase reminder' (45) starting
+2026-12-08 15:50:00,464 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Procurement: run scheduler' (36) fully done (#loop 1; done 3; remaining 0; duration 0.61s)
+2026-12-08 15:50:00,480 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'CRM: enrich leads (IAP)' (47) starting
+2026-12-08 15:50:00,480 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Purchase reminder' (45) fully done (#loop 1; done 0; remaining 0; duration 0.05s)
+2026-12-08 15:50:00,492 16132 ERROR trial_template odoo.addons.base.models.ir_cron: Job 'CRM: enrich leads (IAP)' (47) server action #924 failed
+Traceback (most recent call last):
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\tools\safe_eval\evaluation.py", line 431, in safe_eval
+    return unsafe_eval(c, globals_dict, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ir.actions.server(924,)", line 1, in <module>
+AttributeError: 'crm.lead' object has no attribute '_iap_enrich_leads_cron'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_cron.py", line 508, in _run_job
+    cron._callback(job['cron_name'], job['ir_actions_server_id'])
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_cron.py", line 705, in _callback
+    self.env['ir.actions.server'].browse(server_action_id).run()
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_actions.py", line 1214, in run
+    res = action_sudo._run(records, eval_context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_actions.py", line 1227, in _run
+    res = runner(run_self, eval_context=eval_context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\users\moiz ahmed\desktop\odoo\vendor\odoo\addons\website\models\ir_actions_server.py", line 59, in _run_action_code_multi
+    res = super()._run_action_code_multi(eval_context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\addons\base\models\ir_actions.py", line 1018, in _run_action_code_multi
+    safe_eval(self.code.strip(), eval_context, mode="exec", filename=str(self))
+  File "C:\Users\Moiz Ahmed\Desktop\odoo\vendor\odoo\odoo\tools\safe_eval\evaluation.py", line 437, in safe_eval
+    raise ValueError('%r while evaluating\n%r' % (e, expr))
+ValueError: AttributeError("'crm.lead' object has no attribute '_iap_enrich_leads_cron'") while evaluating
+'model._iap_enrich_leads_cron()'
+2026-12-08 15:50:00,492 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Attendance: Process daily time rules' (50) starting
+2026-12-08 15:50:00,611 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'CRM: enrich leads (IAP)' (47) failed (#loop 1; done 0; remaining 0; duration 0.12s)
+2026-12-08 15:50:00,626 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Attendance: Process weekly time rules' (51) starting
+2026-12-08 15:50:00,647 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Attendance: Process daily time rules' (50) fully done (#loop 1; done 0; remaining 0; duration 0.14s)
+2026-12-08 15:50:00,656 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Attendance: Process weekly time rules' (51) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 15:50:00,659 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Accrual Time Off: Updates the number of time off' (52) starting
+2026-12-08 15:50:00,667 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Time Off: Cancel invalid leaves' (53) starting
+2026-12-08 15:50:00,692 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Accrual Time Off: Updates the number of time off' (52) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 15:50:00,705 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Time Off: Process daily time rules' (55) starting
+2026-12-08 15:50:00,718 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Time Off: Cancel invalid leaves' (53) fully done (#loop 1; done 0; remaining 0; duration 0.05s)
+2026-12-08 15:50:00,725 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Time Off: Process weekly time rules' (56) starting
+2026-12-08 15:50:00,725 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Time Off: Process daily time rules' (55) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 15:50:00,743 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'eCommerce: send order rating request emails' (61) starting
+2026-12-08 15:50:00,848 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Time Off: Process weekly time rules' (56) fully done (#loop 1; done 0; remaining 0; duration 0.12s)
+2026-12-08 15:50:00,859 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (63) starting
+2026-12-08 15:50:00,871 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'eCommerce: send order rating request emails' (61) fully done (#loop 1; done 0; remaining 0; duration 0.12s)
+2026-12-08 15:50:00,888 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (5) starting
+2026-12-08 15:50:00,888 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (63) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 15:50:00,901 16132 INFO trial_template odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000'
+2026-12-08 15:50:00,901 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Users: Notify About Unregistered Users' (15) starting
+2026-12-08 15:50:00,901 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (5) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:50:00,925 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail Marketing: Process queue' (33) starting
+2026-12-08 15:50:00,931 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Users: Notify About Unregistered Users' (15) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 15:50:00,948 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Base: Portal Users Deletion' (2) starting
+2026-12-08 15:50:00,959 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Mail Marketing: Process queue' (33) fully done (#loop 1; done 0; remaining 0; duration 0.03s)
+2026-12-08 15:50:00,971 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Attendance: Automatically check-out employees' (48) starting
+2026-12-08 15:50:01,082 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Base: Portal Users Deletion' (2) fully done (#loop 1; done 0; remaining 0; duration 0.12s)
+2026-12-08 15:50:01,101 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Attendance: Detect Absences for employees' (49) starting
+2026-12-08 15:50:01,114 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Attendance: Detect Absences for employees' (49) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:50:01,131 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'Attendance: Automatically check-out employees' (48) fully done (#loop 1; done 0; remaining 0; duration 0.16s)
+2026-12-08 15:52:01,464 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) starting
+2026-12-08 15:52:01,479 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (9) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:52:01,488 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) starting
+2026-12-08 15:52:01,493 16132 INFO odoopc odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000'
+2026-12-08 15:52:01,493 16132 INFO odoopc odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (4) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 15:55:01,665 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 15:55:01,678 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.00s)
+2026-12-08 15:55:01,691 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 15:55:01,707 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.01s)
+2026-12-08 15:58:01,897 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (32) starting
+2026-12-08 15:58:01,948 16132 INFO odoo_demo odoo.addons.base.models.ir_cron: Job 'Product: send email regarding products availability' (32) fully done (#loop 1; done 0; remaining 0; duration 0.06s)
+2026-12-08 16:00:02,139 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 16:00:02,283 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.14s)
+2026-12-08 16:05:02,603 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 16:05:02,621 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 16:05:02,636 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) starting
+2026-12-08 16:05:02,663 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Auto Order Invoicing' (44) fully done (#loop 1; done 0; remaining 0; duration 0.02s)
+2026-12-08 16:10:02,935 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) starting
+2026-12-08 16:10:02,935 16132 INFO trial_template odoo.addons.base.models.ir_cron: Job 'POS: Process Order Tasks' (43) fully done (#loop 1; done 0; remaining 0; duration 0.00s)

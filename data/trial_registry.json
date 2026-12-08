@@ -1,0 +1,30 @@
+{
+    "odoo":  {
+                 "created":  "2026-12-01T00:00:00",
+                 "email":  "moiz@inoviotech.com",
+                 "apps":  "",
+                 "enter_key":  "",
+                 "kind":  "odoo"
+             },
+    "odoo_demo":  {
+                      "created":  "2026-12-01T00:00:00",
+                      "email":  "moiz@inoviotech.com",
+                      "apps":  "",
+                      "enter_key":  "",
+                      "kind":  "odoo"
+                  },
+    "odoopc":  {
+                   "created":  "2026-12-01T00:00:00",
+                   "email":  "moiz@inoviotech.com",
+                   "apps":  "",
+                   "enter_key":  "",
+                   "kind":  "odoo"
+               },
+    "trial_template":  {
+                           "created":  "2026-12-01T00:00:00",
+                           "email":  "moiz@inoviotech.com",
+                           "apps":  "",
+                           "enter_key":  "",
+                           "kind":  "odoo"
+                       }
+}

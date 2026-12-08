@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="en-US" data-website-id="1" data-main-object="ir.ui.view(11758,)" dir="ltr">
+
+
+<!--
+        ___  ___   ___   ___           
+       / _ \|   \ / _ \ / _ \          
+      | (_) | |) | (_) | (_) |         
+       \___/|___/ \___/ \___/          
+   ___ _         _ _                   
+  / __| |_  __ _| | |___ _ _  __ _ ___ 
+ | (__| ' \/ _` | | / -_| ' \/ _` / -_)
+  \___|_||_\__,_|_|_\___|_||_\__, \___|
+                             |___/     
+                             
+  If you're the kind of person who reads source code, you should try our challenge:
+  https://www.odoo.com/jobs/challenge
+-->
+
+
+    <head>
+        <meta charset="utf-8"/>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+      <meta name="mobile-web-app-capable" content="yes"/>
+        <meta name="generator" content="Odoo"/>
+      <meta name="google-site-verification" content="pgjyH0qvN69B0m_HrTKV6h8TVnbRXp5etEHo19unPy4"/>
+        <meta name="description" content="Odoo Partnership Benefits and conditions explained"/>
+        <meta name="keywords" content="odoo partners, odoo partnership, open source partnership"/>
+            
+        <meta property="og:type" content="website"/>
+        <meta property="og:title" content="Odoo Partnership: Benefits, Conditions &amp; Pricing"/>
+        <meta property="og:site_name" content="Odoo"/>
+        <meta property="og:url" content="https://www.odoo.com/become-a-partner"/>
+        <meta property="og:image" content="https://www.odoo.com/web/image/website/1/social_default_image?unique=ffdde0a"/>
+        <meta property="og:description" content="Odoo Partnership Benefits and conditions explained"/>
+            
+        <meta name="twitter:card" content="summary_large_image"/>
+        <meta name="twitter:image" content="https://www.odoo.com/web/image/website/1/social_default_image?unique=ffdde0a"/>
+        
+        <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8069/ar/become-a-partner"/>
+        <link rel="alternate" hreflang="ca" href="http://127.0.0.1:8069/ca_ES/become-a-partner"/>
+        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8069/zh_CN/become-a-partner"/>
+        <link rel="alternate" hreflang="zh-tw" href="http://127.0.0.1:8069/zh_TW/become-a-partner"/>
+        <link rel="alternate" hreflang="cs" href="http://127.0.0.1:8069/cs_CZ/become-a-partner"/>
+        <link rel="alternate" hreflang="da" href="http://127.0.0.1:8069/da_DK/become-a-partner"/>
+        <link rel="alternate" hreflang="nl" href="http://127.0.0.1:8069/nl_NL/become-a-partner"/>
+        <link rel="alternate" hreflang="en" href="http://127.0.0.1:8069/become-a-partner"/>
+        <link rel="alternate" hreflang="fi" href="http://127.0.0.1:8069/fi_FI/become-a-partner"/>
+        <link rel="alternate" hreflang="fr" href="http://127.0.0.1:8069/fr_FR/become-a-partner"/>
+        <link rel="alternate" hreflang="de" href="http://127.0.0.1:8069/de_DE/become-a-partner"/>
+        <link rel="alternate" hreflang="hi" href="http://127.0.0.1:8069/hi_IN/become-a-partner"/>
+        <link rel="alternate" hreflang="id" href="http://127.0.0.1:8069/id_ID/become-a-partner"/>
+        <link rel="alternate" hreflang="it" href="http://127.0.0.1:8069/it_IT/become-a-partner"/>
+        <link rel="alternate" hreflang="ja" href="http://127.0.0.1:8069/ja_JP/become-a-partner"/>
+        <link rel="alternate" hreflang="ko" href="http://127.0.0.1:8069/ko_KR/become-a-partner"/>
+        <link rel="alternate" hreflang="lt" href="http://127.0.0.1:8069/lt_LT/become-a-partner"/>
+        <link rel="alternate" hreflang="pl" href="http://127.0.0.1:8069/pl_PL/become-a-partner"/>
+        <link rel="alternate" hreflang="pt" href="http://127.0.0.1:8069/pt_BR/become-a-partner"/>
+        <link rel="alternate" hreflang="pt-pt" href="http://127.0.0.1:8069/pt_PT/become-a-partner"/>
+        <link rel="alternate" hreflang="ro" href="http://127.0.0.1:8069/ro_RO/become-a-partner"/>
+        <link rel="alternate" hreflang="ru" href="http://127.0.0.1:8069/ru_RU/become-a-partner"/>
+        <link rel="alternate" hreflang="sk" href="http://127.0.0.1:8069/sk_SK/become-a-partner"/>
+        <link rel="alternate" hreflang="sl" href="http://127.0.0.1:8069/sl_SI/become-a-partner"/>
+        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8069/es/become-a-partner"/>
+        <link rel="alternate" hreflang="es-es" href="http://127.0.0.1:8069/es_ES/become-a-partner"/>
+        <link rel="alternate" hreflang="sv" href="http://127.0.0.1:8069/sv_SE/become-a-partner"/>
+        <link rel="alternate" hreflang="th" href="http://127.0.0.1:8069/th_TH/become-a-partner"/>
+        <link rel="alternate" hreflang="tr" href="http://127.0.0.1:8069/tr_TR/become-a-partner"/>
+        <link rel="alternate" hreflang="uk" href="http://127.0.0.1:8069/uk_UA/become-a-partner"/>
+        <link rel="alternate" hreflang="vi" href="http://127.0.0.1:8069/vi_VN/become-a-partner"/>
+        <link rel="alternate" hreflang="x-default" href="http://127.0.0.1:8069/become-a-partner"/>
+        <link rel="canonical" href="http://127.0.0.1:8069/become-a-partner"/>
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com"/>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,400,500,600&amp;display=swap&amp;subset=latin,latin-ext,vietnamese"/>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat:700&amp;display=swap&amp;subset=latin,latin-ext,vietnamese"/>
+        <link rel="apple-touch-icon" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3Ddd95875"/>
+        
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.odoo.com/#organization", "name": "Odoo", "url": "https://www.odoo.com", "logo": "https://www.odoo.com/web/image/website/1/logo"}]}</script>
+        <title>Odoo Partnership: Benefits, Conditions &amp; Pricing</title>
+        <link type="image/x-icon" rel="shortcut icon" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3Ddd95875"/>
+                <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F3306e96%2Fsocial_push_notifications.assets_push_notifications.min.css"/>
+        <link rel="preload" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2Fd57a7bc%2Fweb.material_symbols_outlined.min.woff2" as="font" crossorigin=""/>
+    <link rel="preload" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F422a5b4%2Fweb.odoo_ui_icons.min.woff2" as="font" crossorigin=""/>
+        <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2Ff130e87%2Fweb.assets_frontend.min.css"/>
+        <script type="text/javascript" src="http://127.0.0.1:8069/odoo_com_my/static/src/js/livechat_cors_shim.js"></script>
+        <script id="web.layout.odooscript" type="text/javascript">
+            var odoo = {
+                csrf_token: "4223909059537a4ef015fc8f3755f0604b00a793o1828222050",
+                debug: "",
+            };
+        </script>
+        <script type="text/javascript">
+            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_internal_user": false, "is_website_user": true, "uid": null, "registry_hash": "566633af736249967441f1ec77eb266b1a922903f1adaf7830d705556247ab9a", "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"1": {"name": "EUR", "symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "2": {"name": "USD", "symbol": "US$", "position": "before", "digits": [69, 2]}, "4": {"name": "CAD", "symbol": "CAD", "position": "after", "digits": [69, 2]}, "5": {"name": "CHF", "symbol": "CHF", "position": "after", "digits": [69, 2]}, "6": {"name": "BRL", "symbol": "R$", "position": "before", "digits": [69, 2]}, "7": {"name": "CNY", "symbol": "CNY", "position": "after", "digits": [69, 2]}, "10": {"name": "DKK", "symbol": "kr", "position": "after", "digits": [69, 2]}, "11": {"name": "HUF", "symbol": "HUF", "position": "after", "digits": [69, 2]}, "16": {"name": "PLN", "symbol": "z\u0142", "position": "after", "digits": [69, 2]}, "18": {"name": "GBP", "symbol": "GBP", "position": "after", "digits": [69, 2]}, "19": {"name": "ARS", "symbol": "ARS", "position": "after", "digits": [69, 2]}, "20": {"name": "INR", "symbol": "Rs", "position": "after", "digits": [69, 2]}, "21": {"name": "AUD", "symbol": "AUD", "position": "after", "digits": [69, 2]}, "24": {"name": "VND", "symbol": "\u20ab", "position": "after", "digits": [69, 2]}, "25": {"name": "HKD", "symbol": "HK$", "position": "after", "digits": [69, 2]}, "26": {"name": "JPY", "symbol": "\u00a5", "position": "after", "digits": [69, 2]}, "27": {"name": "BGN", "symbol": "\u043b\u0432", "position": "after", "digits": [69, 2]}, "30": {"name": "RON", "symbol": "kr", "position": "after", "digits": [69, 2]}, "34": {"name": "KRW", "symbol": "\u20a9", "position": "after", "digits": [69, 2]}, "35": {"name": "MXN", "symbol": "Mex$", "position": "before", "digits": [69, 2]}, "36": {"name": "MYR", "symbol": "RM", "position": "after", "digits": [69, 2]}, "37": {"name": "NZD", "symbol": "$", "position": "after", "digits": [69, 2]}, "38": {"name": "PHP", "symbol": "Php", "position": "before", "digits": [69, 2]}, "39": {"name": "SGD", "symbol": "$", "position": "after", "digits": [69, 2]}, "40": {"name": "THB", "symbol": "\u0e3f", "position": "after", "digits": [69, 2]}, "41": {"name": "ZAR", "symbol": "R", "position": "after", "digits": [69, 2]}, "44": {"name": "MUR", "symbol": "Rs", "position": "after", "digits": [69, 2]}, "45": {"name": "XOF", "symbol": "CFA", "position": "after", "digits": [69, 0]}, "59": {"name": "BDT", "symbol": "\u09f3", "position": "after", "digits": [69, 2]}, "80": {"name": "EGP", "symbol": "E\u00a3", "position": "after", "digits": [69, 2]}, "93": {"name": "ISK", "symbol": "kr", "position": "after", "digits": [69, 2]}, "100": {"name": "KES", "symbol": "KSh", "position": "after", "digits": [69, 2]}, "115": {"name": "MNT", "symbol": "\u20ae", "position": "after", "digits": [69, 2]}, "116": {"name": "MAD", "symbol": " \u062f.\u0645", "position": "after", "digits": [69, 2]}, "122": {"name": "MZN", "symbol": "MT", "position": "after", "digits": [69, 2]}, "137": {"name": "AED", "symbol": "AED", "position": "after", "digits": [69, 2]}, "141": {"name": "TND", "symbol": "DT", "position": "after", "digits": [69, 2]}, "146": {"name": "TWD", "symbol": "NT$", "position": "after", "digits": [69, 2]}, "151": {"name": "LKR", "symbol": "Rs", "position": "after", "digits": [69, 2]}, "158": {"name": "SAR", "symbol": "SR", "position": "after", "digits": [69, 2]}, "166": {"name": "QAR", "symbol": "QR", "position": "after", "digits": [69, 2]}, "171": {"name": "PKR", "symbol": "Rs.", "position": "after", "digits": [69, 2]}, "178": {"name": "SEK", "symbol": "kr", "position": "after", "digits": [69, 2]}, "183": {"name": "NOK", "symbol": "kr", "position": "before", "digits": [69, 2]}, "193": {"name": "IDR", "symbol": "Rp", "position": "before", "digits": [69, 2]}, "194": {"name": "CZK", "symbol": "K\u010d", "position": "after", "digits": [69, 2]}}, "quick_login": true, "bundle_params": {"lang": "en_US", "website_id": 1}, "server_version": "20.0+e", "server_version_info": [20, 0, 0, "final", 0, "e"], "test_mode": false, "bus_info": {"last_id": null, "worker_version": "saas-19.5-2"}, "translationURL": "/website/translations", "translation_hash": "e0dc06bc25b545e8cdd2f3af694a0eec622916d4", "geoip_country_code": "PK", "geoip_phone_code": 92, "lang_url_code": "en_US", "turnstile_site_key": "0x4AAAAAAADwqVOUIWCeR_H8", "public_partner_id": null};
+            if (!/(^|;\s)tz=/.test(document.cookie)) {
+                const userTZ = Intl.DateTimeFormat().resolvedOptions().timeZone;
+                document.cookie = `tz=${userTZ}; path=/`;
+            }
+        </script>
+        <script type="text/javascript" defer="defer" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F3ab0045%2Fweb.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" data-src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F8ec5509%2Fweb.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
+                <script type="text/javascript" data-src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F3aaa7f7%2Fsocial_push_notifications.assets_push_notifications.min.js" onerror="__odooAssetError=1"></script>
+        
+                    <script>
+            
+                if (!window.odoo) {
+                    window.odoo = {};
+                }
+                odoo.__session_info__ = Object.assign(odoo.__session_info__ || {}, {
+                    ...{"bus_info": {"last_id": 1686930034, "worker_version": "saas-19.5-2"}, "server_version": "20.0+e", "server_version_info": [20, 0, 0, "final", 0, "e"]},
+                    livechatData: {
+                        can_load_livechat: false,
+                        serverUrl: "http://127.0.0.1:8069",
+                        options: {"header_background_color": "#714b67", "button_background_color": "#714b67", "title_color": "#FFFFFF", "button_text_color": "#FFFFFF", "button_text": "Chat with a human!", "default_message": "Welcome to Odoo. How can I help you today?", "channel_name": "Odoo Website ALL", "channel_id": 1, "review_link": false, "default_username": "Visitor"},
+                    },
+                    test_mode: false,
+                });
+            
+                    </script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+
+        </script>
+            <noscript>
+                <style>
+                    /* Prevent animated elements hiding */
+                    .o_animate_in_children > * {
+                        opacity: 1!important;
+                        -webkit-transform: scale(1)!important;
+                        -ms-transform: scale(1)!important;
+                        transform: scale(1)!important;
+                    }
+                </style>
+            </noscript>
+        
+    <style data-odoo-align>@font-face{font-family:'FontAwesome';src:url('/mirror-asset?u=https%3A//odoocdn.com/web/assets/1/0f8a7f3/web.fontawesome.min.woff2') format('woff2'),url('/mirror-asset?u=https%3A//odoocdn.com/web/assets/1/01be684/web.fontawesome.min.woff') format('woff');font-weight:normal;font-style:normal;font-display:block}.o_header_buttons>.nav-item.dropdown>a.dropdown-toggle.nav-link i.fa{display:inline-block!important;font-style:normal!important;font-variant:normal!important;text-transform:none!important;font-family:'FontAwesome'!important;font-size:14px!important;line-height:1!important;-webkit-font-smoothing:antialiased}.o_header_buttons>.nav-item.dropdown>a.dropdown-toggle.nav-link i.fa-user-circle-o::before{content:'\f2be'}.o_header_buttons>.nav-item.dropdown>a.dropdown-toggle.nav-link{display:flex!important;align-items:center!important;justify-content:center!important;width:44px!important;height:60px!important;padding:0!important;margin:0!important}.o_main_header .o_header_buttons>.nav-item:not(.d-none),.o_main_header .o_header_buttons .nav-item:not(.d-none){display:flex!important;align-items:center!important;height:60px!important;}.o_main_header .o_header_buttons .trial_link{margin:0!important;}.o_main_header .o_wsale_my_cart{display:none!important;}</style></head>
+    <body class=" o_openerp_portal_become_a_partner">
+        
+
+
+
+
+
+        <div id="wrapwrap" class="    o_partner_dashboard___become_a_partner ">
+            <a class="o_skip_to_content btn btn-primary rounded-0 visually-hidden-focusable position-absolute start-0" href="#wrap">Skip to Content</a>
+                <header id="top" data-anchor="true" data-name="Header" data-extra-items-toggle-aria-label="Extra items button" class="   o_no_autohide_menu o_affix_enabled o_header_fixed o_header_fade_out o_main_header o_not_editable" style=" ">
+    <span id="o_fake_header_disclaimer"></span><div class="o_main_header_main top_menu" id="top_menu">
+                <a class="float-start o_logo" href="http://127.0.0.1:8069/"><span class="visually-hidden">Odoo</span></a>
+                <a href="#" role="button" class="o_mobile_menu_toggle d-inline-block d-lg-none">
+                    <i class="oi" focusable="false" data-icon="menu"></i><span class="visually-hidden">Menu</span>
+                </a>
+                <ul class="o_header_buttons list-unstyled">
+            <li class="o_wsale_my_cart nav-item me-lg-0 d-none">
+                <a href="http://127.0.0.1:8069/shop/cart" class="nav-link px-1" aria-label="Shopping Cart">
+                    <i class="oi" data-icon="shopping_cart"></i><sup class="my_cart_quantity rounded-pill bg-o-color-1 ms-1 py-1 px-2"></sup>
+                </a>
+            </li>
+            <li class="nav-item o_no_autohide_item">
+                <a href="http://127.0.0.1:8069/web/login" class="nav-link">Sign in</a>
+            </li>
+        <li class="nav-item o_no_autohide_item"><a class="btn btn-primary btn-sm text-nowrap trial_link" href="http://127.0.0.1:8069/trial">Try it free</a>
+        </li>
+                </ul>
+                <ul class="o_primary_nav">
+                    <li class="dropdown">
+                            <a href="#" aria-label="Apps: use the dropdown menu to switch apps" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false" class="dropdown-toggle x_wd_no_caret">Apps</a>
+                        <div class="start-0 dropdown-menu o_secondary_nav" data-bs-parent="o_primary_nav">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-lg-3 o_finance_apps ">
+                                        <div class="o_nav_app_family">Finance</div>
+                                        <ul>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/accounting">Accounting</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/invoicing">Invoicing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/expenses">Expenses</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sign">Sign</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/spreadsheet">Spreadsheet</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/esg">ESG</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-3 o_sale_apps ">
+                                        <div class="o_nav_app_family">Sales</div>
+                                        <ul>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/crm">CRM</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sales">Sales</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/subscriptions">Subscriptions</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/point-of-sale-shop">POS Shop</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/point-of-sale-restaurant">POS Restaurant</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/rental">Rental</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-3 o_website_apps ">
+                                        <div class="o_nav_app_family">Websites</div>
+                                        <ul>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/website">Website Builder</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/ecommerce">eCommerce</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/events">Events</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/blog">Blog</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/elearning">eLearning</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/forum">Forum</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-3 o_inventory_apps ">
+                                        <div class="o_nav_app_family">Supply Chain</div>
+                                        <ul>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/inventory">Inventory</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/manufacturing">Manufacturing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/maintenance">Maintenance</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/plm">PLM</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/quality">Quality</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/purchase">Purchase</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-3 o_hr_apps ">
+                                        <div class="o_nav_app_family">Human Resources</div>
+                                        <ul>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/employees">Employees</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/payroll">Payroll</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/recruitment">Recruitment</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/time-off">Time Off</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/appraisals">Appraisals</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/fleet">Fleet</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-3 o_marketing_apps ">
+                                        <div class="o_nav_app_family">Marketing</div>
+                                        <ul>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/social-marketing">Social Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/email-marketing">Email Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sms-marketing">SMS Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/marketing-automation">Marketing Automation</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/whatsapp">WhatsApp</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/surveys">Surveys</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-3 o_services_apps ">
+                                        <div class="o_nav_app_family">Services</div>
+                                        <ul>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/project">Project</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/timesheet">Timesheets</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/planning">Planning</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/appointments">Appointments</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/live-chat">Live Chat</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/helpdesk">Helpdesk</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-3 o_productivity_apps ">
+                                        <div class="o_nav_app_family">Productivity</div>
+                                        <ul>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/artificial-intelligence">Artificial Intelligence</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/discuss">Discuss</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/voip">Phone</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/iot">IoT</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/documents">Documents</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/knowledge">Knowledge</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="o_store_link d-md-flex justify-content-md-center">
+                                <a class="mx-md-3 px-3 dropdown-item" href="https://apps.odoo.com/apps/modules"><i class="oi oi-fw me-2" data-icon="deployed_code"></i>Third party apps</a>
+                                <a class="mx-md-3 px-3 dropdown-item" href="http://127.0.0.1:8069/app/studio"><i class="oi oi-fw oi-filled me-2" data-icon="edit"></i>Odoo Studio</a>
+                                <a href="https://www.odoo.sh" class="mx-md-3 px-3"><i class="oi oi-fw me-2" data-icon="cloud"></i>Odoo Cloud Platform</a>
+                            </span>
+                        </div>
+                    </li>
+
+
+                        <span class="border-end border-default me-lg-2 d-none d-lg-inline"></span>
+
+    <li role="presentation" class="nav-item ">
+                    <a role="menuitem" href="http://127.0.0.1:8069/become-a-partner" class="nav-link active">
+                    <span>Become a partner</span>
+                    </a>
+            </li>
+
+    <li role="presentation" class="nav-item ">
+                    <a role="menuitem" href="http://127.0.0.1:8069/my/partner" class="nav-link ">
+                    <span>Partner Dashboard</span>
+                    </a>
+            </li>
+                </ul>
+            </div>
+    </header>
+                <main class="">
+                    
+        <div id="wrap" class="oe_structure x_wd x_wd_become_partner">
+
+            
+            <section class="x_wd_become_partner_banner pt-5">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-7 pt-lg-5 pb-5">
+                            <h1 class="display-1 mb-4">
+                                An amazing <span class="x_wd_yellow_highlight_bold_04">software</span> deserves amazing partners
+                            </h1>
+                            <p class="lead mb-5">
+                                <strong>As Odoo's official partner</strong>, you will implement top-notch business applications, transform businesses, and watch them thrive.
+                            </p>
+
+                            <p class="d-flex flex-wrap gap-3">
+
+            
+                <a target="_blank" href="http://127.0.0.1:8069/appointment/meeting-with-an-odoo-partnership-expert-1016" class="btn btn-primary btn-lg flex-grow-1 flex-sm-grow-0">
+                    Let&#39;s connect
+                </a>
+            
+                                <a href="http://127.0.0.1:8069/my/partner" class="btn btn-light btn-lg flex-grow-1 flex-sm-grow-0">
+                                    Preview Dashboard
+                                </a>
+                            </p>
+                        </div>
+                        <div class="col-lg-5 text-center">
+                            <div class="d-inline-block position-relative p-5">
+                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Fbanner.webp" alt="Partner Day at Odoo&#39;s HQ" class="img img-fluid rounded-pill" loading="lazy"/>
+
+                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Farrow-waves.svg" alt="" class="x_wd_deco img img-fluid pe-none position-absolute top-0 start-0" loading="lazy"/>
+                                <i class="x_wd_deco x_wd_icon pe-none position-absolute end-0 top-0 me-5 rotate-10" data-wd-icon="crown_quote" data-wd-icon-outline="true" data-wd-icon-color="o-color-7" data-wd-icon-size="3" aria-hidden="true"></i>
+                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Fgold-partner-label.svg" alt="Gold Partner" class="x_wd_deco img img-fluid pe-none position-absolute end-0 rotate-20" loading="lazy"/>
+                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Fsilver-partner-label.svg" alt="Silver Partner" class="x_wd_deco img img-fluid pe-none position-absolute top-50 start-0 translate-middle-y rotate-340" loading="lazy"/>
+                                <span class="x_wd_deco pe-none position-absolute bottom-0 end-0 rotate-340 mb-n4 me-5 d-inline-flex gap-1 align-items-center">
+                                    <i class="x_wd_icon me-n2" data-wd-icon="customers" data-wd-icon-color="o-color-8" data-wd-icon-size="4" aria-hidden="true"></i>
+                                    <i class="x_wd_icon mb-5" data-wd-icon="message" data-wd-icon-color="o-color-8" data-wd-icon-size="3" aria-hidden="true"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="x_wd_become_partner_benefits py-5">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-12">
+                            <div class="x_wd_subtitle display-5 mb-3 justify-content-center" data-wd-subtitle-color="o-color-6" data-wd-subtitle-pattern="plus">
+                                Your benefits
+                            </div>
+                            <h2 class="display-2 text-center mb-5">
+                                <span class="d-inline-block position-relative">
+                                    <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Fshining-dot.svg" alt="" class="x_wd_deco img img-fluid pe-none" loading="lazy"/>
+
+                                    What's in it <strong class="x_wd_red_highlight_03">for you</strong>?</span>
+                            </h2>
+                            <p class="text-center">
+                                Over time, you'll become a pillar of your community, with our full support along the way.<br/>
+                                Odoo's official partners benefit from:
+                            </p>
+                        </div>
+                    </div>
+                    <div class="pt-3 pt-lg-5">
+                        <div class="row align-items-lg-center">
+                            <div class="col-lg-4 pe-lg-5 mb-3">
+                                <div class="x_wd_become_partner_benefits_img ratio ratio-16x9">
+                                    <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Fbenefits.webp" alt="Benefits" class="img img-fluid rounded-4 object-fit-cover" loading="lazy"/>
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <ul class="list-unstyled row row-cols-1 row-cols-sm-2 mb-0">
+                                    <li class="my-2 my-md-3">
+        <div class="x_wd_list_item_icon_square d-flex align-items-center gap-3 ">
+            <div class="x_wd_list_item_icon_square_icon_wrapper d-flex align-items-center justify-content-center flex-shrink-0 position-relative ">
+                <i aria-hidden="true" class="x_wd_list_item_icon_square_icon x_wd_icon " data-wd-icon="sofa" data-wd-icon-size="3" data-wd-icon-color="o-color-6"></i>
+            </div>
+            <div class="fw-semibold m-0 ">
+                Up to 20% commission
+            </div>
+        </div>
+                                    </li>
+                                    <li class="my-2 my-md-3">
+        <div class="x_wd_list_item_icon_square d-flex align-items-center gap-3 ">
+            <div class="x_wd_list_item_icon_square_icon_wrapper d-flex align-items-center justify-content-center flex-shrink-0 position-relative ">
+                <i aria-hidden="true" class="x_wd_list_item_icon_square_icon x_wd_icon " data-wd-icon="ticket" data-wd-icon-size="3" data-wd-icon-color="o-color-8"></i>
+            </div>
+            <div class="fw-semibold m-0 ">
+                Partnership coupon
+            </div>
+        </div>
+                                    </li>
+                                    <li class="my-2 my-md-3">
+        <div class="x_wd_list_item_icon_square d-flex align-items-center gap-3 ">
+            <div class="x_wd_list_item_icon_square_icon_wrapper d-flex align-items-center justify-content-center flex-shrink-0 position-relative ">
+                <i aria-hidden="true" class="x_wd_list_item_icon_square_icon x_wd_icon " data-wd-icon="target" data-wd-icon-size="3" data-wd-icon-color="o-color-9"></i>
+            </div>
+            <div class="fw-semibold m-0 ">
+                
+                                            <a href="http://127.0.0.1:8069/services/partners" class="text-decoration-underline">Services & trainings</a>
+                                        
+            </div>
+        </div>
+                                    </li>
+                                    <li class="my-2 my-md-3">
+        <div class="x_wd_list_item_icon_square d-flex align-items-center gap-3 ">
+            <div class="x_wd_list_item_icon_square_icon_wrapper d-flex align-items-center justify-content-center flex-shrink-0 position-relative ">
+                <i aria-hidden="true" class="x_wd_list_item_icon_square_icon x_wd_icon " data-wd-icon="dashboard" data-wd-icon-size="3" data-wd-icon-color="o-color-7"></i>
+            </div>
+            <div class="fw-semibold m-0 ">
+                Visibility on Odoo&#39;s website
+            </div>
+        </div>
+                                    </li>
+                                    <li class="my-2 my-md-3">
+        <div class="x_wd_list_item_icon_square d-flex align-items-center gap-3 ">
+            <div class="x_wd_list_item_icon_square_icon_wrapper d-flex align-items-center justify-content-center flex-shrink-0 position-relative ">
+                <i aria-hidden="true" class="x_wd_list_item_icon_square_icon x_wd_icon " data-wd-icon="headset" data-wd-icon-size="3" data-wd-icon-color="o-color-8"></i>
+            </div>
+            <div class="fw-semibold m-0 ">
+                Commercial &amp; marketing support
+            </div>
+        </div>
+                                    </li>
+                                    <li class="my-2 my-md-3">
+        <div class="x_wd_list_item_icon_square d-flex align-items-center gap-3 ">
+            <div class="x_wd_list_item_icon_square_icon_wrapper d-flex align-items-center justify-content-center flex-shrink-0 position-relative ">
+                <i aria-hidden="true" class="x_wd_list_item_icon_square_icon x_wd_icon " data-wd-icon="server" data-wd-icon-size="3" data-wd-icon-color="o-color-6"></i>
+            </div>
+            <div class="fw-semibold m-0 ">
+                Sandbox environment
+            </div>
+        </div>
+                                    </li>
+                                    <li class="my-2 my-md-3">
+        <div class="x_wd_list_item_icon_square d-flex align-items-center gap-3 ">
+            <div class="x_wd_list_item_icon_square_icon_wrapper d-flex align-items-center justify-content-center flex-shrink-0 position-relative ">
+                <i aria-hidden="true" class="x_wd_list_item_icon_square_icon x_wd_icon " data-wd-icon="calendar" data-wd-icon-size="3" data-wd-icon-color="o-color-7"></i>
+            </div>
+            <div class="fw-semibold m-0 ">
+                Co-sponsor events
+            </div>
+        </div>
+                                    </li>
+                                    <li class="my-2 my-md-3">
+        <div class="x_wd_list_item_icon_square d-flex align-items-center gap-3 ">
+            <div class="x_wd_list_item_icon_square_icon_wrapper d-flex align-items-center justify-content-center flex-shrink-0 position-relative ">
+                <i aria-hidden="true" class="x_wd_list_item_icon_square_icon x_wd_icon " data-wd-icon="code_square" data-wd-icon-size="3" data-wd-icon-color="o-color-9"></i>
+            </div>
+            <div class="fw-semibold m-0 ">
+                
+                                            <a href="https://www.odoo.sh/" class="text-decoration-underline" target="_blank">
+                                                SH access
+                                            </a>
+                                        
+            </div>
+        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 text-center">
+
+            
+                <a target="_blank" href="http://127.0.0.1:8069/appointment/meeting-with-an-odoo-partnership-expert-1016" class="btn btn-lg btn-primary mt-4">
+                    Reach out for more
+                </a>
+            
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="x_wd_become_partner_role py-6 overflow-x-hidden">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-12 col-lg-6">
+                            <div class="d-flex align-items-baseline">
+                                <span class="x_wd_subtitle d-inline-flex display-5 mb-4" data-wd-subtitle-color="o-color-9" data-wd-subtitle-pattern="dot">
+                                    Your role
+                                </span>
+                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Farrows-growth.svg" alt="" class="x_wd_deco img img-fluid pe-none ms-3 ms-lg-5 align-text-bottom" loading="lazy"/>
+                            </div>
+                            <h2 class="display-2 mb-5">
+                                Make <strong class="x_wd_green_highlight_01">businesses</strong> thrive
+                            </h2>
+                            <p class="mb-5 col-xl-10">
+                                Help clients solve their challenges with Odoo by configuring the software, setting up hosting, and providing training as they grow.
+                            </p>
+                            <div class="x_wd_become_partner_opportunities col-lg-10 border rounded-2 p-4 position-relative" style="--border-style: dashed;">
+                                <h3 class="h5-fs">Exclusive opportunities</h3>
+                                <ul class="x_wd_list x_wd_list_whirlwind x_wd_list_green ps-0 mb-0 d-flex flex-column gap-2 base-fs">
+                                    <li>Odoo will <strong>not take %</strong> from partner services</li>
+                                    <li>Partners are free to set their <strong>services fees</strong></li>
+                                    <li>Your main source of revenue</li>
+                                </ul>
+                                <i class="x_wd_icon d-block mx-lg-auto mb-3 position-absolute top-0 end-0 pe-none rotate-350" data-wd-icon="crown_quote" data-wd-icon-outline="false" data-wd-icon-color="o-color-7" data-wd-icon-size="3" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 mt-6 d-none d-lg-block">
+                            <div class="x_wd_become_partner_implementation px-1 px-lg-4 px-xl-6 mx-auto">
+                                <div class="ratio ratio-1x1">
+                                    <div class="d-flex align-items-center justify-content-center p-2">
+                                        <div class="x_wd_become_partner_implementation_you d-flex align-items-center justify-content-center rounded-circle shadow bg-o-color-9 text-white display-5">
+                                            <i class="x_wd_deco x_wd_icon pe-none position-absolute end-50 top-50 translate-middle rotate-350" data-wd-icon="user_male" data-wd-icon-color="o-color-9" data-wd-icon-size="3" aria-hidden="true"></i>
+                                            You
+                                        </div>
+                                        <div class="x_wd_become_partner_implementation_circle_1 position-absolute w-100 h-100 z-2 rounded-circle">
+                                            <div data-name="analysis" class="x_wd_become_partner_implementation_label position-absolute d-inline-block px-4 py-2 rounded-pill text-uppercase fw-medium border bg-white">
+                                                Analysis
+                                                <i class="x_wd_icon pe-none position-absolute start-0 top-50 translate-middle" data-wd-icon="seo" data-wd-icon-color="o-color-6" data-wd-icon-size="3" aria-hidden="true"></i>
+                                            </div>
+                                            <div data-name="configuration" class="x_wd_become_partner_implementation_label position-absolute d-inline-block px-4 py-2 rounded-pill text-uppercase fw-medium bg-300">
+                                                Configuration
+                                            </div>
+                                            <div data-name="deployment" class="x_wd_become_partner_implementation_label position-absolute d-inline-block px-4 py-2 rounded-pill text-uppercase fw-medium bg-200">
+                                                Deployment
+                                                <i class="x_wd_icon pe-none position-absolute start-100 top-100 translate-middle" data-wd-icon="wrench" data-wd-icon-color="o-color-8" data-wd-icon-size="3" aria-hidden="true"></i>
+                                            </div>
+                                            <div data-name="development" class="x_wd_become_partner_implementation_label position-absolute d-inline-block px-4 py-2 rounded-pill text-uppercase fw-medium border bg-white">
+                                                Development
+                                            </div>
+                                            <div data-name="customization" class="x_wd_become_partner_implementation_label position-absolute d-inline-block px-4 py-2 rounded-pill text-uppercase fw-medium bg-300">
+                                                Customization
+                                            </div>
+                                            <div data-name="training" class="x_wd_become_partner_implementation_label position-absolute d-inline-block px-4 py-2 rounded-pill text-uppercase fw-medium bg-200">
+                                                Training
+                                            </div>
+                                            <div data-name="hosting" class="x_wd_become_partner_implementation_label position-absolute d-inline-block px-4 py-2 rounded-pill text-uppercase fw-medium bg-300">
+                                                Hosting
+                                            </div>
+                                        </div>
+                                        <div class="x_wd_become_partner_implementation_circle_2 position-absolute top-50 start-50 translate-middle z-1 rounded-circle"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="py-6">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-12 col-lg-5 order-lg-last">
+                            <div class="x_wd_subtitle display-5 mb-4" data-wd-subtitle-color="o-color-8" data-wd-subtitle-pattern="corners">
+                                Your commitment
+                            </div>
+                            <h2 class="display-2 mb-4">
+                                Our <strong class="x_wd_blue_highlight_05">Quality</strong>
+                            </h2>
+                            <p class="mb-5">
+                                As an Odoo official partner, we will grow together if you:
+                            </p>
+
+                            <ul class="x_wd_list x_wd_list_whirlwind x_wd_list_blue ps-0 mb-0 d-flex flex-column gap-2">
+                                <li>Obtain Odoo Certification</li>
+                                <li>Regularly meet your account manager</li>
+                                <li>Train your staff by following <a href="http://127.0.0.1:8069/services/partners" class="text-decoration-underline p-0">training sessions</a></li>
+                                <li>Assign dedicated resources to Odoo projects</li>
+                                <li>Become the 1st level of support for your clients</li>
+                                <li>Promote Odoo in your region</li>
+                            </ul>
+                        </div>
+                        <div class="col-12 col-lg-7 order-lg-first mt-5 mt-lg-0">
+                            <div class="position-relative d-inline-block mx-auto">
+                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Fpartnership-certificate.webp" alt="Certificate of partnership" class="img img-fluid" loading="lazy"/>
+
+                                <div class="x_wd_become_partner_commitment_certificate_label text-o-color-1 display-5 d-inline-block text-center rotate-350">
+                                    <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Farrow_sm_02.svg" alt="" class="img d-block mx-auto rotate-50" width="20" loading="lazy"/>
+                                    Functional certification
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="x_wd_become_partner_roadmap py-6 overflow-x-hidden">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-12 col-lg-8">
+                            <div class="x_wd_subtitle display-5 mb-4" data-wd-subtitle-color="o-color-6" data-wd-subtitle-pattern="dashes">
+                                Your roadmap
+                            </div>
+                            <h2 class="display-2 mb-4">Build your <strong class="x_wd_red_highlight_scribble_04">success</strong></h2>
+                            <p>When your partnership is active...</p>
+                        </div>
+                    </div>
+
+                    <div class="row mt-4">
+                        <div class="col-12 d-grid position-relative mt-lg-n7">
+                            <ol class="x_wd_become_partner_roadmap_list list-unstyled d-flex flex-column flex-lg-row gap-4 gap-lg-3">
+                                <li class="col">
+                                    <div class="d-flex flex-lg-column align-items-center gap-4 gap-lg-3 mt-lg-8 mt-xl-9 mt-xxl-9">
+                                        <div class="x_wd_count_circle_02 flex-lg-shrink-0 text-o-color-8 display-3">1</div>
+                                        <div class="text-lg-center h5-fs fw-semibold">
+                                            Connect with your <span class="text-o-color-8">partner manager</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="col pt-xxl-4">
+                                    <div class="d-flex flex-lg-column align-items-center gap-4 gap-lg-3 mt-lg-9 mt-xl-10 mt-xxl-10">
+                                        <div class="x_wd_count_circle_03 flex-lg-shrink-0 text-o-color-6 display-3">2</div>
+                                        <div class="text-lg-center h5-fs fw-semibold">
+                                            <span class="text-o-color-6">Train</span> yourself <span class="text-o-color-6">& get certified</span>
+                                        </div>
+                                    </div>
+                                    <i class="x_wd_deco x_wd_icon pe-none d-none d-lg-block position-relative translate-middle-x rotate-350 mt-3" data-wd-icon="puzzle_left" data-wd-icon-color="o-color-7" data-wd-icon-size="4" aria-hidden="true"></i>
+                                </li>
+                                <li class="col pt-xxl-2">
+                                    <div class="d-flex flex-lg-column-reverse align-items-center gap-4 gap-lg-3 mt-lg-8 mt-xl-9 mt-xxl-10">
+                                        <div class="x_wd_count_circle_01 flex-lg-shrink-0 text-o-color-7 display-3">3</div>
+                                        <div class="text-lg-center h5-fs fw-semibold">
+                                            Build your <span class="text-o-color-7">brand & resources</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="col pt-xl-5 pt-xxl-7">
+                                    <div class="d-flex flex-lg-column-reverse align-items-center gap-4 gap-lg-3 mt-lg-9 mt-xl-10 mt-xxl-10">
+                                        <div class="x_wd_count_circle_02 flex-lg-shrink-0 text-o-color-8 display-3">4</div>
+                                        <div class="text-lg-center h5-fs fw-semibold">
+                                            Strategize, <span class="text-o-color-8">win & implement</span> projects together
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="col">
+                                    <div class="d-flex align-items-center gap-4 mt-lg-5 ms-lg-n4 mt-xl-7 ms-xl-n5 mt-xxl-8">
+                                        <div class="x_wd_corner_highlight x_wd_corner_highlight_07">
+                                            <div class="x_wd_count_circle_03 flex-lg-shrink-0 text-o-color-6 display-3">5</div>
+                                        </div>
+                                        <div class="text-lg-center h5-fs fw-semibold">
+                                            <span class="text-o-color-6">Grow</span> the market as a team
+                                        </div>
+                                    </div>
+                                    <i class="x_wd_deco x_wd_icon pe-none d-none d-lg-block mt-6 rotate-10 position-relative start-50" data-wd-icon="trophy" data-wd-icon-color="o-color-8" data-wd-icon-size="4" aria-hidden="true"></i>
+                                </li>
+                            </ol>
+                            <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Fpath-roadmap.svg" class="x_wd_become_partner_roadmap_path x_wd_deco img img-fluid pe-none d-none d-lg-block" alt="" loading="lazy"/>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section id="pricing" class="py-6">
+                <div class="container">
+                    <div class="row align-items-center text-center">
+                        <div class="col-12">
+                            <div class="x_wd_subtitle justify-content-center display-5 mb-4" data-wd-subtitle-color="o-color-9" data-wd-subtitle-pattern="chevron">
+                                Pricing
+                            </div>
+                            <h2 class="display-2 mb-4">
+                                <span class="x_wd_green_highlight_bold_05">Select</span> your partnership</h2>
+                        </div>
+                    </div>
+                    <div class="row mt-5">
+                        <div class="col-12">
+                            <table class="x_wd_comparison_table table table-borderless mb-0">
+                                <thead class="bg-white">
+                                    <tr class="x_wd_comparison_table_row d-flex flex-wrap">
+                                        <th class="col-9 offset-3 col-lg-6 offset-lg-6 text-center">
+                                            <strong class="d-block display-5 text-primary">Official partners</strong>
+                                            <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Fcurly-brace.svg" alt="" class="img img-fluid mt-3" loading="lazy"/>
+                                        </th>
+                                        <th colspan="2" class="offset-lg-4 col-3 col-lg-2">
+                                            <div class="x_wd_comparison_table_plan p-2 px-lg-3 bg-o-color-6 text-light text-center fw-bold rounded-2 text-truncate">
+                                                Learning
+                                            </div>
+                                        </th>
+                                        <th class="col-3 col-lg-2">
+                                            <div class="x_wd_comparison_table_plan p-2 px-lg-3 bg-o-color-9 text-light text-center fw-bold rounded-2 text-truncate">
+                                                Ready
+                                            </div>
+                                        </th>
+                                        <th class="col-3 col-lg-2">
+                                            <div class="x_wd_comparison_table_plan p-2 px-lg-3 bg-o-color-8 text-light text-center fw-bold rounded-2 text-truncate">
+                                                Silver
+                                            </div>
+                                        </th>
+                                        <th class="col-3 col-lg-2">
+                                            <div class="x_wd_comparison_table_plan p-2 px-lg-3 bg-o-color-7 text-light text-center fw-bold rounded-2 text-truncate">
+                                                Gold
+                                            </div>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                    <tr class="x_wd_comparison_table_section">
+                                        <th colspan="5" class="px-0 pe-lg-3 py-2">
+                                            <h3 class="d-flex align-items-center gap-3 h6-fs mb-0 p-3 bg-200 rounded">
+                                                <i class="x_wd_icon text-500 pe-none" data-wd-icon="file_list" data-wd-icon-outline="true" data-wd-icon-size="2" aria-hidden="true"></i>
+                                                Requirements
+                                            </h3>
+                                        </th>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">New Odoo Enterprise users/year</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">-</td>
+                                        <td class="col-3 col-lg-2 text-center py-2">10 users</td>
+                                        <td class="col-3 col-lg-2 text-center py-2">75 users</td>
+                                        <td class="col-3 col-lg-2 text-center py-2">300 users</td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            Certified active internal resources
+                                            <a href="#" role="button" class="ms-1 text-decoration-none" data-bs-toggle="modal" data-bs-target="#certified_resources_modal" aria-label="More information about the certified active internal resources">
+                                                <i class="oi" aria-hidden="true" data-icon="info"></i>
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">-</td>
+                                        <td class="col-3 col-lg-2 text-center py-2">1</td>
+                                        <td class="col-3 col-lg-2 text-center py-2">3</td>
+                                        <td class="col-3 col-lg-2 text-center py-2">6</td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            Minimum retention rate
+                                            <a href="#" role="button" class="ms-1 text-decoration-none" data-bs-toggle="modal" data-bs-target="#retention_rate_modal" aria-label="More information about the minimum retention rate">
+                                                <i class="oi" aria-hidden="true" data-icon="info"></i>
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">-</td>
+                                        <td class="col-3 col-lg-2 text-center py-2">-</td>
+                                        <td class="col-3 col-lg-2 text-center py-2">70%</td>
+                                        <td class="col-3 col-lg-2 text-center py-2">80%</td>
+                                    </tr>
+
+                                    
+                                    <tr class="x_wd_comparison_table_section">
+                                        <th colspan="5" class="px-0 pe-lg-3 py-2">
+                                            <h3 class="d-flex align-items-center gap-3 h6-fs mb-0 p-3 bg-200 rounded">
+                                                <i class="x_wd_icon text-500 pe-none" data-wd-icon="web_design" data-wd-icon-outline="true" data-wd-icon-size="2" aria-hidden="true"></i>
+                                                Platform & software
+                                            </h3>
+                                        </th>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Coupon for Internal Enterprise Licence (online) / Use of Odoo SH <sup>(*)</sup></th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Sandbox environment (On premise / SH)</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            Enterprise source code access
+                                            <a href="#" role="button" class="ms-1 text-decoration-none" data-bs-toggle="modal" data-bs-target="#enterprise_source_code_modal" aria-label="More information about the Enterprise source code access">
+                                                <i class="oi" aria-hidden="true" data-icon="info"></i>
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Partner dashboard & CRM</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Odoo SH access</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+
+                                    
+                                    <tr class="x_wd_comparison_table_section">
+                                        <th colspan="5" class="px-0 pe-lg-3 py-2">
+                                            <h3 class="d-flex align-items-center gap-3 h6-fs mb-0 p-3 bg-200 rounded">
+                                                <i class="x_wd_icon text-500 pe-none" data-wd-icon="code_square" data-wd-icon-outline="true" data-wd-icon-size="2" aria-hidden="true"></i>
+                                                Support services
+                                            </h3>
+                                        </th>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            <a href="http://127.0.0.1:8069/services/partners" class="text-decoration-underline">
+                                                Partner services pack
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            <a href="http://127.0.0.1:8069/page/developers-on-demand" class="text-decoration-underline">
+                                                Developer on demand
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+
+                                    
+                                    <tr class="x_wd_comparison_table_section">
+                                        <th colspan="5" class="px-0 pe-lg-3 py-2">
+                                            <h3 class="d-flex align-items-center gap-3 h6-fs mb-0 p-3 bg-200 rounded">
+                                                <i class="x_wd_icon text-500 pe-none" data-wd-icon="network" data-wd-icon-outline="true" data-wd-icon-size="2" aria-hidden="true"></i>
+                                                Public resources
+                                            </h3>
+                                        </th>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Functional & technical documentation</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">E-learning platform</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+
+                                    
+                                    <tr class="x_wd_comparison_table_section">
+                                        <th colspan="5" class="px-0 pe-lg-3 py-2">
+                                            <h3 class="d-flex align-items-center gap-3 h6-fs mb-0 p-3 bg-200 rounded">
+                                                <i class="x_wd_icon text-500 pe-none" data-wd-icon="qa" data-wd-icon-outline="true" data-wd-icon-size="2" aria-hidden="true"></i>
+                                                Training
+                                            </h3>
+                                        </th>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Technical trainings (extra fee)</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Masterclasses (extra fee)</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            Partnership knowledge base
+                                            <a href="#" role="button" class="ms-1 text-decoration-none" data-bs-toggle="modal" data-bs-target="#partnership_knowledge_base_modal" aria-label="More information about the Partnership knowledge base">
+                                                <i class="oi" aria-hidden="true" data-icon="info"></i>
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+
+                                    
+                                    <tr class="x_wd_comparison_table_section">
+                                        <th colspan="5" class="px-0 pe-lg-3 py-2">
+                                            <h3 class="d-flex align-items-center gap-3 h6-fs mb-0 p-3 bg-200 rounded">
+                                                <i class="x_wd_icon text-500 pe-none" data-wd-icon="digital_marketing" data-wd-icon-outline="true" data-wd-icon-size="2" aria-hidden="true"></i>
+                                                Sales & marketing
+                                            </h3>
+                                        </th>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            Commission on Enterprise
+                                            <a href="#" role="button" class="ms-1 text-decoration-none" data-bs-toggle="modal" data-bs-target="#commission_enterprise_modal" aria-label="More information about the commission on Enterprise">
+                                                <i class="oi" aria-hidden="true" data-icon="info"></i>
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            Up to 10%
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            Up to 15%
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            Up to 20%
+                                        </td>
+
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            Commission on SH <sup>(**)</sup>
+                                            <a href="#" role="button" class="ms-1 text-decoration-none" data-bs-toggle="modal" data-bs-target="#commission_sh_modal" aria-label="More information about the commission on SH">
+                                                <i class="oi" aria-hidden="true" data-icon="info"></i>
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Right to use Odoo marketing material</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            Visibility on website
+                                            <a href="#" role="button" class="ms-1 text-decoration-none" data-bs-toggle="modal" data-bs-target="#visibility_on_website_modal" aria-label="More information about the visibility on website">
+                                                <i class="oi" aria-hidden="true" data-icon="info"></i>
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="text-muted" aria-label="Not included">–</span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            Co-sponsor events with Odoo
+                                            <a href="#" role="button" class="ms-1 text-decoration-none" data-bs-toggle="modal" data-bs-target="#co_sponsor_events_modal" aria-label="More information about co-sponsoring events with Odoo">
+                                                <i class="oi" aria-hidden="true" data-icon="info"></i>
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="text-muted" aria-label="Not included">–</span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Access to partners mailing list</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="text-muted" aria-label="Not included">–</span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Exclusive invites to Odoo partner events</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="text-muted" aria-label="Not included">–</span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            Customer success stories
+                                            <a href="#" role="button" class="ms-1 text-decoration-none" data-bs-toggle="modal" data-bs-target="#customer_success_stories_modal" aria-label="More information about the customer success stories">
+                                                <i class="oi" aria-hidden="true" data-icon="info"></i>
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="text-muted" aria-label="Not included">–</span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Commercial support</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="text-muted" aria-label="Not included">–</span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">Potential leads</th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="text-muted" aria-label="Not included">–</span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                    <tr class="x_wd_comparison_table_row">
+                                        <th class="x_wd_comparison_table_heading fw-normal col-12 col-lg-4 py-2 my-1 my-lg-0">
+                                            Scale-Up! The business game
+                                            <a href="#" role="button" class="ms-1 text-decoration-none" data-bs-toggle="modal" data-bs-target="#scale_up_modal" aria-label="More information about Scale-Up! The business game">
+                                                <i class="oi" aria-hidden="true" data-icon="info"></i>
+                                            </a>
+                                        </th>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="text-muted" aria-label="Not included">–</span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                        <td class="col-3 col-lg-2 text-center py-2">
+                                            <span class="oi text-o-color-9" aria-label="Included" data-icon="check"></span>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            
+                            <div class="row">
+                                <div class="col-12 col-md-6 text-center py-2 py-md-3">
+                                    <div class="card alert alert-light bg-white border-2 h-md-100 justify-content-center mb-0">
+                                        <strong class="d-block display-5 my-3 text-center text-o-color-6">Learning</strong>
+                                        <strong class="h4-fs mb-3" data-oe-type="monetary" data-oe-expression="request.pricelist._get_product_price(learning_price, quantity=1, any_plan=True)">US$ <span class="oe_currency_value">390.00</span></strong>
+                                        <div>
+                                            <a href="http://127.0.0.1:8069/become-a-partner/checkout" class="btn btn-lg btn-light">
+                                                Start now
+                                            </a>
+                                        </div>
+                                        <div class="mt-2">
+                                            <a href="http://127.0.0.1:8069/documentation/latest/legal.html" class="small fw-medium text-decoration-underline">
+                                                Terms & conditions
+                                            </a>
+                                        </div>
+                                        <span class="x_wd_comparison_prices_note small mt-2 mb-1 pt-2">
+                                            <sup>(*)</sup> up to US$ <span class="oe_currency_value">130.00</span> / year.<br/>
+                                            <div class="mt-1">
+                                                <sup>(**)</sup> up to US$ <span class="oe_currency_value">180.00</span> / month <br/>
+                                                <span class="small">( US$ <span class="oe_currency_value">1,728.00</span> / year )</span>
+                                            </div>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 text-center py-2 py-md-3">
+                                    <div class="card alert alert-light bg-100 border-2 h-md-100 justify-content-center mb-0">
+                                        <strong class="d-block display-5 my-3 text-center">
+                                            <span class="text-o-color-9">Ready</span>, <span class="text-o-color-8">Silver</span> & <span class="text-o-color-7">Gold</span>
+                                        </strong>
+                                        <strong class="h4-fs mb-3" data-oe-type="monetary" data-oe-expression="request.pricelist._get_product_price(official_price, quantity=1, any_plan=True)">US$ <span class="oe_currency_value">1,950.00</span></strong>
+                                        <div>
+
+            
+                <a target="_blank" href="http://127.0.0.1:8069/appointment/meeting-with-an-odoo-partnership-expert-1016" class="btn btn-lg btn-primary">
+                    Let&#39;s discuss
+                </a>
+            
+                                        </div>
+                                        <div class="mt-2">
+                                            <a href="http://127.0.0.1:8069/documentation/latest/legal.html" class="small fw-medium text-decoration-underline">
+                                                Terms & conditions
+                                            </a>
+                                        </div>
+                                        <span class="x_wd_comparison_prices_note small mt-2 mb-1 pt-2">
+                                            <sup>(*)</sup> up to US$ <span class="oe_currency_value">1,300.00</span> / year.<br/>
+                                            <div class="mt-1">
+                                                <sup>(**)</sup> up to US$ <span class="oe_currency_value">180.00</span> / month <br/>
+                                                <span class="small">( US$ <span class="oe_currency_value">1,728.00</span> / year )</span>
+                                            </div>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="x_wd_become_partner_cta py-7 py-md-9 bg-200 rounded-5 overflow-hidden">
+                <div class="container text-center">
+                    <div class="row">
+                        <div class="col-12 col-lg-8 offset-lg-2 position-relative">
+                            <h2 class="display-1 mb-6">
+                                <span class="position-relative d-inline-block">
+                                    <span class="x_wd_corner_highlight_04">Interested</span> in <span class="d-inline d-xl-inline-block">our <span class="x_wd_blue_highlight_01">partner</span> program?</span>
+                                    <i class="x_wd_deco x_wd_icon pe-none position-absolute bottom-100 start-100 rotate-340" data-wd-icon="trend_up" data-wd-icon-color="o-color-9" data-wd-icon-size="4" aria-hidden="true"></i>
+                                </span>
+                            </h2>
+
+            
+                <a target="_blank" href="http://127.0.0.1:8069/appointment/meeting-with-an-odoo-partnership-expert-1016" class="btn btn-lg btn-primary">
+                    Let&#39;s build a roadmap
+                </a>
+            
+
+                            <p class="mt-3 mb-0">
+                                <small>with an Odoo Partnership expert</small>
+                            </p>
+
+                            <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_portal%2Fstatic%2Fsrc%2Fimg%2Fbecome-partner%2Fpath-rocket.svg" alt="" class="x_wd_deco img img-fluid pe-none d-none d-md-inline-block position-absolute bottom-0 end-100 me-n6" loading="lazy"/>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    
+    <div class="modal fade" tabindex="-1" aria-hidden="true" id="partnership_knowledge_base_modal" aria-labelledby="partnership_knowledge_base_modal_title">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="partnership_knowledge_base_modal_title">Partnership knowledge base</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start">
+                    
+            <p class="mb-0">
+                The Partnership Knowledge Base is an e-learning course exclusively made for our partners that includes sales training, implementation recommendations, and marketing collateral that will help you become a successful partner.
+            </p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" tabindex="-1" aria-hidden="true" id="visibility_on_website_modal" aria-labelledby="visibility_on_website_modal_title">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="visibility_on_website_modal_title">Visibility on website</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start">
+                    
+            <p class="mb-0">
+                Partner's presentation page and references pages on <a href="http://127.0.0.1:8069/partners">www.odoo.com/partners</a>
+            </p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" tabindex="-1" aria-hidden="true" id="certified_resources_modal" aria-labelledby="certified_resources_modal_title">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="certified_resources_modal_title">Certified active internal resources</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start">
+                    
+            <p class="mb-0">
+                To be certified, you need to pass the certification exam with a score of 70% or more.
+            </p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" tabindex="-1" aria-hidden="true" id="retention_rate_modal" aria-labelledby="retention_rate_modal_title">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="retention_rate_modal_title">Minimum retention rate</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start">
+                    
+            <p class="mb-0">
+                Total number of open subscriptions opened the last 36 months / Total number of subscriptions opened the last 36 months.
+            </p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" tabindex="-1" aria-hidden="true" id="customer_success_stories_modal" aria-labelledby="customer_success_stories_modal_title">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="customer_success_stories_modal_title">Customer success stories</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start">
+                    
+            <p class="mb-0">
+                Showcase your implementation projects on Odoo's blog. (subject to approval)
+            </p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" tabindex="-1" aria-hidden="true" id="co_sponsor_events_modal" aria-labelledby="co_sponsor_events_modal_title">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="co_sponsor_events_modal_title">Co-sponsor events with Odoo</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start">
+                    
+            <p>
+                Co-sponsor an event with the Odoo team in your region. Our marketing team will help you boost your visibility and get leads.
+            </p>
+            <p class="mb-0">
+                <a href="http://127.0.0.1:8069/r/odootour">More info</a>
+            </p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" tabindex="-1" aria-hidden="true" id="commission_enterprise_modal" aria-labelledby="commission_enterprise_modal_title">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="commission_enterprise_modal_title">Commission on Enterprise</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start">
+                    
+            <p class="mb-0">
+                For new subscriptions and for renewals pertaining to Partner's customers.
+            </p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" tabindex="-1" aria-hidden="true" id="commission_sh_modal" aria-labelledby="commission_sh_modal_title">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="commission_sh_modal_title">Commission on SH</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start">
+                    
+            <p class="mb-0">
+                For new subscriptions and for renewals pertaining to Partner's customers.
+            </p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" tabindex="-1" aria-hidden="true" id="enterprise_source_code_modal" aria-labelledby="enterprise_source_code_modal_title">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="enterprise_source_code_modal_title">Enterprise source code access</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start">
+                    
+            <p class="mb-0">
+                Access to the private Odoo Enterprise repository on Github at <a href="https://github.com/odoo/enterprise" target="_blank" rel="noopener">www.github.com/odoo/enterprise</a>. You will be able to see the latest commits, keep track of code revisions, update to latest builds, and have access to the branches of all Odoo Enterprise versions.
+            </p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" tabindex="-1" aria-hidden="true" id="scale_up_modal" aria-labelledby="scale_up_modal_title">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="scale_up_modal_title">Scale-Up! The business game</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start">
+                    
+            <p class="mb-0">
+                1 copy of Scale-Up for free (with free shipping).
+            </p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+    
+        <div id="o_shared_blocks" class="oe_unremovable"></div>
+                </main><footer id="bottom" data-anchor="true" data-name="Footer" class="o_footer o_colored_level o_cc  o_footer_slideout">
+                    <div id="footer" class="container o_not_editable ">
+                <span class="o_logo d-block mx-auto o_footer_logo my-5" data-wd-logo-variant="inverse" data-wd-logo-size="30"></span>
+                <div class="row">
+                    <div class="col-12 col-lg-7 col-xl-6">
+                        <div class="row">
+                            <div class="col-12 col-md-4 mb-3 mb-md-0">
+                                <div class="row">
+                                    <div class="col-6 col-md-12">
+                                        <span class="o_footer_title">Community</span>
+                                        <ul class="o_footer_links list-unstyled">
+                                            <li><a href="http://127.0.0.1:8069/slides/all/tag/odoo-tutorials-9">Tutorials</a></li>
+                                            <li><a href="http://127.0.0.1:8069/page/docs">Documentation</a></li>
+                                            <li><a href="http://127.0.0.1:8069/forum/help-1">Forum</a></li>
+                                            
+                                        </ul>
+                                    </div>
+                                    <div class="col-6 col-md-12">
+                                        <span class="o_footer_title">Open Source</span>
+                                        <ul class="o_footer_links list-unstyled">
+                                            <li><a href="http://127.0.0.1:8069/page/download">Download</a></li>
+                                            <li class="divider"></li>
+                                            <li><a href="https://github.com/odoo/odoo">Github</a></li>
+                                            <li><a href="https://runbot.odoo.com/">Runbot</a></li>
+                                            <li><a href="https://github.com/odoo/odoo/wiki/Translations">Translations</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <span class="o_footer_title">Services</span>
+                                <ul class="o_footer_links list-unstyled">
+                                    <li><a href="https://www.odoo.sh">Odoo.sh Hosting</a></li>
+                                    <li class="divider"></li>
+                                    <li><a href="http://127.0.0.1:8069/help">Support</a></li>
+                                    <li><a href="https://upgrade.odoo.com">Upgrade</a></li>
+                                    <li><a href="http://127.0.0.1:8069/page/developers-on-demand">Custom Developments</a></li>
+                                    <li><a href="http://127.0.0.1:8069/education/program">Education</a></li>
+                                    <li class="divider"></li>
+                                    <li><a href="http://127.0.0.1:8069/accounting-firms">Find an Accountant</a></li>
+                                    <li class="divider"></li>
+                                    <li><a href="http://127.0.0.1:8069/partners">Find a Partner</a></li>
+                                    <li><a href="http://127.0.0.1:8069/become-a-partner">Become a Partner</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-6 col-md-4 mb-4">
+                                <span class="o_footer_title">About us</span>
+                                <ul class="o_footer_links list-unstyled">
+                                    <li><a href="http://127.0.0.1:8069/page/about-us">Our company</a></li>
+                                    <li><a href="http://127.0.0.1:8069/page/brand-assets">Brand Assets</a></li>
+                                    <li><a href="http://127.0.0.1:8069/contactus">Contact us</a></li>
+                                    <li><a href="http://127.0.0.1:8069/jobs">Jobs</a></li>
+                                    <li class="divider"></li>
+                                    <li><a href="http://127.0.0.1:8069/events">Events</a></li>
+                                    <li><a href="https://podcast.odoo.com">Podcast</a></li>
+                                    <li><a href="http://127.0.0.1:8069/blog">Blog</a></li>
+                                    <li><a href="http://127.0.0.1:8069/blog/6">Customers</a></li>
+                                    <li class="divider"></li>
+                                    <li><a href="http://127.0.0.1:8069/legal">Legal</a> <span class="small text-muted">•</span> <a href="http://127.0.0.1:8069/privacy">Privacy</a></li>
+                                    <li><a href="http://127.0.0.1:8069/security">Security</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-5 col-xl-5 offset-xl-1">
+                        <div class="d-flex align-items-center justify-content-between">
+        <div class="js_language_selector o_language_selector dropdown d-print-none o_typeahead">
+            <button type="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="true" class="border-0 dropdown-toggle btn btn-sm btn-secondary">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fus.png%3Fheight%3D25" alt="" loading="lazy"/>
+                <span class="">English</span>
+            </button>
+            <div role="menu" class="dropdown-menu ">
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ar/become-a-partner" data-url_code="ar" title=" الْعَرَبيّة" data-value=" الْعَرَبيّة">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fres.lang%2F23%2Fflag_image%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> الْعَرَبيّة</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ca_ES/become-a-partner" data-url_code="ca_ES" title=" Català" data-value=" Català">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fres.lang%2F30%2Fflag_image%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Català</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/zh_CN/become-a-partner" data-url_code="zh_CN" title=" 简体中文" data-value=" 简体中文">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fcn.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> 简体中文</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/zh_TW/become-a-partner" data-url_code="zh_TW" title=" 繁體中文 (台灣)" data-value=" 繁體中文 (台灣)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ftw.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> 繁體中文 (台灣)</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/cs_CZ/become-a-partner" data-url_code="cs_CZ" title=" Čeština" data-value=" Čeština">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fcz.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Čeština</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/da_DK/become-a-partner" data-url_code="da_DK" title=" Dansk" data-value=" Dansk">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fdk.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Dansk</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/nl_NL/become-a-partner" data-url_code="nl_NL" title=" Nederlands" data-value=" Nederlands">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fnl.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Nederlands</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang active" role="menuitem" href="http://127.0.0.1:8069/become-a-partner" data-url_code="en_US" title="English" data-value="English">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fus.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class="">English</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/fi_FI/become-a-partner" data-url_code="fi_FI" title=" Suomi" data-value=" Suomi">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ffi.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Suomi</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/fr_FR/become-a-partner" data-url_code="fr_FR" title=" Français" data-value=" Français">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ffr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Français</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/de_DE/become-a-partner" data-url_code="de_DE" title=" Deutsch" data-value=" Deutsch">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fde.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Deutsch</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/hi_IN/become-a-partner" data-url_code="hi_IN" title=" हिंदी" data-value=" हिंदी">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fin.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> हिंदी</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/id_ID/become-a-partner" data-url_code="id_ID" title=" Bahasa Indonesia" data-value=" Bahasa Indonesia">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fid.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Bahasa Indonesia</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/it_IT/become-a-partner" data-url_code="it_IT" title=" Italiano" data-value=" Italiano">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fit.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Italiano</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ja_JP/become-a-partner" data-url_code="ja_JP" title=" 日本語" data-value=" 日本語">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fjp.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> 日本語</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ko_KR/become-a-partner" data-url_code="ko_KR" title=" 한국어 (KR)" data-value=" 한국어 (KR)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fkr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> 한국어 (KR)</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/lt_LT/become-a-partner" data-url_code="lt_LT" title=" Lietuvių kalba" data-value=" Lietuvių kalba">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Flt.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Lietuvių kalba</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/pl_PL/become-a-partner" data-url_code="pl_PL" title=" Język polski" data-value=" Język polski">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fpl.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Język polski</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/pt_BR/become-a-partner" data-url_code="pt_BR" title=" Português (BR)" data-value=" Português (BR)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fbr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Português (BR)</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/pt_PT/become-a-partner" data-url_code="pt_PT" title=" Português" data-value=" Português">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fpt.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Português</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ro_RO/become-a-partner" data-url_code="ro_RO" title=" română" data-value=" română">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fro.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> română</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ru_RU/become-a-partner" data-url_code="ru_RU" title=" русский язык" data-value=" русский язык">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fru.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> русский язык</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/sk_SK/become-a-partner" data-url_code="sk_SK" title=" Slovenský jazyk" data-value=" Slovenský jazyk">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fsk.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Slovenský jazyk</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/sl_SI/become-a-partner" data-url_code="sl_SI" title=" Slovenščina" data-value=" Slovenščina">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fsi.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Slovenščina</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/es/become-a-partner" data-url_code="es" title=" Español (América Latina)" data-value=" Español (América Latina)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2F419.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Español (América Latina)</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/es_ES/become-a-partner" data-url_code="es_ES" title=" Español" data-value=" Español">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fes.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Español</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/sv_SE/become-a-partner" data-url_code="sv_SE" title=" Svenska" data-value=" Svenska">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fse.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Svenska</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/th_TH/become-a-partner" data-url_code="th_TH" title=" ภาษาไทย" data-value=" ภาษาไทย">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fth.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> ภาษาไทย</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/tr_TR/become-a-partner" data-url_code="tr_TR" title=" Türkçe" data-value=" Türkçe">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ftr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Türkçe</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/uk_UA/become-a-partner" data-url_code="uk_UA" title=" українська" data-value=" українська">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fua.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> українська</span>
+                    </a>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/vi_VN/become-a-partner" data-url_code="vi_VN" title=" Tiếng Việt" data-value=" Tiếng Việt">
+    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fvn.png%3Fheight%3D25" alt="" loading="lazy"/>
+                        <span class=""> Tiếng Việt</span>
+                    </a>
+            </div>
+        </div>
+                        </div>
+                        <hr class="mt-3 mb-4"/>
+                        <p class="small text-muted">Odoo is a suite of open source business apps that cover all your company needs: CRM, eCommerce, accounting, inventory, point of sale, project management, etc.</p>
+                        <p class="small text-muted mb-4">Odoo's unique value proposition is to be at the same time very easy to use and fully integrated.</p>
+                        <div class="o_footer_social_media mb-4">
+                            <a target="_blank" href="https://www.facebook.com/odoo" class="me-3"><i class="oi oi-fw" data-icon="oi_facebook"></i></a>
+                            <a target="_blank" href="https://twitter.com/Odoo" class="me-3"><i class="oi oi-fw" data-icon="oi_x"></i></a>
+                            <a target="_blank" href="https://www.linkedin.com/company/odoo" class="me-3"><i class="oi oi-fw" data-icon="oi_linkedin"></i></a>
+                            <a target="_blank" href="https://github.com/odoo/odoo" class="me-3"><i class="oi oi-fw" data-icon="oi_github"></i></a>
+                            <a target="_blank" href="https://www.instagram.com/odoo.official" class="me-3"><i class="oi oi-fw" data-icon="oi_instagram"></i></a>
+                            <a target="_blank" href="https://www.tiktok.com/@odoo" class="me-3"><i class="oi oi-fw" data-icon="oi_tiktok"></i></a>
+                            <a target="_blank" class="me-3" href="tel:+3222903490"><i class="oi oi-fw oi-filled" data-icon="phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <div class="o_footer_copyright o_not_editable">
+                <div class="container py-3 text-center">
+                    <a class="small" href="http://127.0.0.1:8069/app/website">Website made with <span class="o_logo" data-wd-logo-variant="inverse" data-wd-logo-size="15"></span></a>
+                </div>
+            </div>
+    </footer>
+
+
+        </div>
+  
+        
+        
+        
+    
+        
+        
+        
+        
+        
+        
+        
+        
+         
+        
+        
+         
+
+
+         
+      
+      
+          
+            <div id="o_live_modal" class="modal fade" tabindex="-1" role="dialog" contentEditable="false">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h4 class="mb-0"><b>Odoo Experience</b> on YouTube</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p class="text-black">
+                                <b>1.</b> Use the live chat to ask your questions.<br/>
+                                <b>2.</b> The operator answers within a few minutes.
+                            </p>
+                            <div class="bg-200 py-3">
+                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2F2016%2Flive-support%2Finfo.gif" class="img img-fluid" alt="Live support on Youtube" loading="lazy"/>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <a class="btn btn-primary btn-lg" target="_blank" href="http://127.0.0.1:8069/event/odoo-experience-2026-9099/track">Watch now<i class="oi oi-1x ms-1" data-icon="east"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        <script defer="defer" type="text/javascript" src="http://127.0.0.1:8069/odoo_com_my/static/src/js/live_support.js"></script></body>
+</html>
