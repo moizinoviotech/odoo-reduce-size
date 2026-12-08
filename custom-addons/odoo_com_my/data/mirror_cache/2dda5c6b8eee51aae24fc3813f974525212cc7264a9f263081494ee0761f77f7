@@ -23,26 +23,26 @@
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
     <link rel="shortcut icon" href="../../_static/favicon.ico"/>
-        <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8069/documentation/20.0/ar/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="de" href="http://127.0.0.1:8069/documentation/20.0/de/legal/terms/i18n/enterprise_de.html" />
-        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8069/documentation/20.0/es/legal/terms/i18n/enterprise_es.html" />
-        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8069/documentation/20.0/es_419/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="fr" href="http://127.0.0.1:8069/documentation/20.0/fr/legal/terms/i18n/enterprise_fr.html" />
-        <link rel="alternate" hreflang="id" href="http://127.0.0.1:8069/documentation/20.0/id/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="it" href="http://127.0.0.1:8069/documentation/20.0/it/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="ja" href="http://127.0.0.1:8069/documentation/20.0/ja/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="ko" href="http://127.0.0.1:8069/documentation/20.0/ko/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="nl" href="http://127.0.0.1:8069/documentation/20.0/nl/legal/terms/i18n/enterprise_nl.html" />
-        <link rel="alternate" hreflang="pl" href="http://127.0.0.1:8069/documentation/20.0/pl/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="pt" href="http://127.0.0.1:8069/documentation/20.0/pt_BR/legal/terms/i18n/enterprise_pt_BR.html" />
-        <link rel="alternate" hreflang="ro" href="http://127.0.0.1:8069/documentation/20.0/ro/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="sl" href="http://127.0.0.1:8069/documentation/20.0/sl/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="sv" href="http://127.0.0.1:8069/documentation/20.0/sv/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="th" href="http://127.0.0.1:8069/documentation/20.0/th/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="vi" href="http://127.0.0.1:8069/documentation/20.0/vi/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8069/documentation/20.0/zh_CN/legal/terms/enterprise.html" />
-        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8069/documentation/20.0/zh_TW/legal/terms/enterprise.html" />
-    <link rel="canonical" href="http://127.0.0.1:8069/documentation/20.0/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8090/documentation/20.0/ar/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="de" href="http://127.0.0.1:8090/documentation/20.0/de/legal/terms/i18n/enterprise_de.html" />
+        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8090/documentation/20.0/es/legal/terms/i18n/enterprise_es.html" />
+        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8090/documentation/20.0/es_419/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="fr" href="http://127.0.0.1:8090/documentation/20.0/fr/legal/terms/i18n/enterprise_fr.html" />
+        <link rel="alternate" hreflang="id" href="http://127.0.0.1:8090/documentation/20.0/id/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="it" href="http://127.0.0.1:8090/documentation/20.0/it/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="ja" href="http://127.0.0.1:8090/documentation/20.0/ja/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="ko" href="http://127.0.0.1:8090/documentation/20.0/ko/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="nl" href="http://127.0.0.1:8090/documentation/20.0/nl/legal/terms/i18n/enterprise_nl.html" />
+        <link rel="alternate" hreflang="pl" href="http://127.0.0.1:8090/documentation/20.0/pl/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="pt" href="http://127.0.0.1:8090/documentation/20.0/pt_BR/legal/terms/i18n/enterprise_pt_BR.html" />
+        <link rel="alternate" hreflang="ro" href="http://127.0.0.1:8090/documentation/20.0/ro/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="sl" href="http://127.0.0.1:8090/documentation/20.0/sl/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="sv" href="http://127.0.0.1:8090/documentation/20.0/sv/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="th" href="http://127.0.0.1:8090/documentation/20.0/th/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="vi" href="http://127.0.0.1:8090/documentation/20.0/vi/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8090/documentation/20.0/zh_CN/legal/terms/enterprise.html" />
+        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8090/documentation/20.0/zh_TW/legal/terms/enterprise.html" />
+    <link rel="canonical" href="http://127.0.0.1:8090/documentation/20.0/legal/terms/enterprise.html" />
     
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" /> 
@@ -3016,7 +3016,7 @@
     </form>
 </div>
 <script type="text/javascript">document.querySelector('.o_search_wrapper').hidden = false;</script>
-        <a class="btn btn-primary fw_bold ms-auto d-none d-lg-inline-block" href="http://127.0.0.1:8069/trial">Try Odoo for FREE</a>
+        <a class="btn btn-primary fw_bold ms-auto d-none d-lg-inline-block" href="http://127.0.0.1:8090/trial">Try Odoo for FREE</a>
     </div>
 </div>
 <div class="o_subheader border-bottom d-flex">
@@ -3033,25 +3033,25 @@
                 EN 
             </button>
         <ul class="dropdown-menu" aria-labelledby="languages">
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/ar/legal/terms/enterprise.html">AR</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/de/legal/terms/i18n/enterprise_de.html">DE</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/es/legal/terms/i18n/enterprise_es.html">ES</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/es_419/legal/terms/enterprise.html">ES (LATAM)</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/fr/legal/terms/i18n/enterprise_fr.html">FR</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/id/legal/terms/enterprise.html">ID</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/it/legal/terms/enterprise.html">IT</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/ja/legal/terms/enterprise.html">JA</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/ko/legal/terms/enterprise.html">KR</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/nl/legal/terms/i18n/enterprise_nl.html">NL</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/pl/legal/terms/enterprise.html">PL</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/pt_BR/legal/terms/i18n/enterprise_pt_BR.html">PT</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/ro/legal/terms/enterprise.html">RO</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/sl/legal/terms/enterprise.html">SL</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/sv/legal/terms/enterprise.html">SV</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/th/legal/terms/enterprise.html">TH</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/vi/legal/terms/enterprise.html">VI</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/zh_CN/legal/terms/enterprise.html">ZH (CN)</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/20.0/zh_TW/legal/terms/enterprise.html">ZH (TW)</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/ar/legal/terms/enterprise.html">AR</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/de/legal/terms/i18n/enterprise_de.html">DE</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/es/legal/terms/i18n/enterprise_es.html">ES</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/es_419/legal/terms/enterprise.html">ES (LATAM)</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/fr/legal/terms/i18n/enterprise_fr.html">FR</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/id/legal/terms/enterprise.html">ID</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/it/legal/terms/enterprise.html">IT</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/ja/legal/terms/enterprise.html">JA</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/ko/legal/terms/enterprise.html">KR</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/nl/legal/terms/i18n/enterprise_nl.html">NL</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/pl/legal/terms/enterprise.html">PL</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/pt_BR/legal/terms/i18n/enterprise_pt_BR.html">PT</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/ro/legal/terms/enterprise.html">RO</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/sl/legal/terms/enterprise.html">SL</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/sv/legal/terms/enterprise.html">SV</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/th/legal/terms/enterprise.html">TH</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/vi/legal/terms/enterprise.html">VI</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/zh_CN/legal/terms/enterprise.html">ZH (CN)</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/20.0/zh_TW/legal/terms/enterprise.html">ZH (TW)</a></li>
         </ul>
 	</div>
 </div><div class="o_versions row">
@@ -3062,13 +3062,13 @@
                 Odoo 20 
             </button>
         <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="versions">
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/master/legal/terms/enterprise.html">Master</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/19.0/legal/terms/enterprise.html">Odoo 19</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/18.0/legal/terms/enterprise.html">Odoo 18</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/17.0/legal/terms/enterprise.html">Odoo 17</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/16.0/legal/terms/enterprise.html">Odoo 16</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/15.0/legal/terms/enterprise.html">Odoo 15</a></li>
-                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8069/documentation/14.0/legal/terms/enterprise.html">Odoo 14</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/master/legal/terms/enterprise.html">Master</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/19.0/legal/terms/enterprise.html">Odoo 19</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/18.0/legal/terms/enterprise.html">Odoo 18</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/17.0/legal/terms/enterprise.html">Odoo 17</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/16.0/legal/terms/enterprise.html">Odoo 16</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/15.0/legal/terms/enterprise.html">Odoo 15</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="http://127.0.0.1:8090/documentation/14.0/legal/terms/enterprise.html">Odoo 14</a></li>
         </ul>
     </div>
 </div>
@@ -3095,7 +3095,7 @@
                     <div role="main"> 
   <section id="odoo-enterprise-subscription-agreement">
 <span id="enterprise-agreement"></span><h1>Odoo Enterprise Subscription Agreement<a class="headerlink" href="#odoo-enterprise-subscription-agreement" title="Permalink to this headline">¶</a></h1>
-<p><a class="reference external" href="http://127.0.0.1:8069/documentation/20.0/odoo_enterprise_agreement.pdf">Download PDF</a></p>
+<p><a class="reference external" href="http://127.0.0.1:8090/documentation/20.0/odoo_enterprise_agreement.pdf">Download PDF</a></p>
 <div class="alert alert-primary">
 <p class="alert-title">
 Note</p><p>Version 13 - 2026-09-24</p>
@@ -3169,7 +3169,7 @@ the number of Users, Light Users, the installed Apps, and the number of lines of
 Extra Modules.</p>
 <p>Odoo SA commits not to disclose individual or named figures to third parties without the consent
 of the Customer, and to deal with all collected data in compliance with its official Privacy
-Policy, published at <a class="reference external" href="http://127.0.0.1:8069/privacy">https://www.odoo.com/privacy</a>.</p>
+Policy, published at <a class="reference external" href="http://127.0.0.1:8090/privacy">https://www.odoo.com/privacy</a>.</p>
 <p>Upon expiration or termination of this Agreement, this license is revoked immediately and the
 Customer agrees to stop using the Odoo Enterprise Edition software and the Cloud Platform.</p>
 <p>Should the Customer breach the terms of this section, the Customer agrees to pay Odoo SA an extra
@@ -3180,7 +3180,7 @@ fee equal to 300% of the applicable list price for the actual number of Users an
 <span id="bugfix"></span><h3>4.1 Bug Fixing Service<a class="headerlink" href="#bug-fixing-service" title="Permalink to this headline">¶</a></h3>
 <p>For the duration of this Agreement, Odoo SA commits to making all reasonable efforts to remedy any
 Bug of the Software and Covered Extra Modules submitted by the Customer through the appropriate
-channel (typically, the web form or phone numbers listed on <a class="reference external" href="http://127.0.0.1:8069/help">odoo.com/help</a>,
+channel (typically, the web form or phone numbers listed on <a class="reference external" href="http://127.0.0.1:8090/help">odoo.com/help</a>,
 or when working with an Odoo Partner, the channel provided by the partner), and to start handling
 such Customer submissions within 2 business days.</p>
 <p>As soon as the Bug is fixed an appropriate remedy will be communicated to the Customer.
@@ -3245,7 +3245,7 @@ Odoo SA commits to providing at least the following services:</p>
 <li><p>Disaster Recovery Plan, tested regularly</p></li>
 </ul>
 <p>The details of the Cloud Hosting Services are described on the Service Level Agreement page at
-<a class="reference external" href="http://127.0.0.1:8069/cloud-sla">https://www.odoo.com/cloud-sla</a>.</p>
+<a class="reference external" href="http://127.0.0.1:8090/cloud-sla">https://www.odoo.com/cloud-sla</a>.</p>
 </section><section id="support-services">
 <span id="support-service"></span><h3>4.5 Support Services<a class="headerlink" href="#support-services" title="Permalink to this headline">¶</a></h3>
 </section><section id="scope">
@@ -3259,7 +3259,7 @@ In case it’s not clear if a request is covered by this Agreement,
 the decision is at the discretion of Odoo SA.</p>
 </section><section id="availability">
 <h4>Availability<a class="headerlink" href="#availability" title="Permalink to this headline">¶</a></h4>
-<p>Tickets can be submitted via the web form or phone numbers listed on <a class="reference external" href="http://127.0.0.1:8069/help">odoo.com/help</a>,
+<p>Tickets can be submitted via the web form or phone numbers listed on <a class="reference external" href="http://127.0.0.1:8090/help">odoo.com/help</a>,
 or when working with an Odoo Partner, the channel provided by the partner, subject to local
 opening hours.</p>
 </section><section id="working-with-an-odoo-partner">
@@ -3332,7 +3332,7 @@ with another Odoo Partner, or to work with Odoo SA directly.</p></li>
 a strong password and not sharing it with anyone else;</p></li>
 <li><p>make a reasonable use of the Hosting Services, to the exclusion of any illegal or abusive
 activities, and strictly observe the rules outlined in the Acceptable Use Policy
-published at <a class="reference external" href="http://127.0.0.1:8069/acceptable-use">https://www.odoo.com/acceptable-use</a>.</p></li>
+published at <a class="reference external" href="http://127.0.0.1:8090/acceptable-use">https://www.odoo.com/acceptable-use</a>.</p></li>
 </ul>
 <p>When the Customer chooses the Self-Hosting option, the Customer further agrees to:</p>
 <ul class="simple">
@@ -3415,7 +3415,7 @@ inspections, conducted or mandated by the Customer;</p></li>
 <li><p>(h) permanently delete all copies of the Customer’s database in possession of Odoo SA,
 or return such data, at the Customer’s choice, upon termination of this Agreement,
 subject to the delays specified in Odoo SA’s
-<a class="reference external" href="http://127.0.0.1:8069/privacy">Privacy Policy</a> , unless Odoo SA is legally required
+<a class="reference external" href="http://127.0.0.1:8090/privacy">Privacy Policy</a> , unless Odoo SA is legally required
 to retain the data. In such cases, Odoo SA commits to process the personal data solely
 for the purposes and duration required by law.</p></li>
 </ul>
@@ -3427,7 +3427,7 @@ information at all times, as necessary to notify the Customer’s Data Protectio
 third-party service providers (Subprocessors) to process Personal Data. Odoo SA commits to only
 use Subprocessors in compliance with Data Protection Legislation. This use will be covered by a
 contract between Odoo SA and the Subprocessor that provides guarantees to that effect.
-Odoo SA’s Privacy Policy, published at <a class="reference external" href="http://127.0.0.1:8069/privacy">https://www.odoo.com/privacy</a> provides up-to-date information
+Odoo SA’s Privacy Policy, published at <a class="reference external" href="http://127.0.0.1:8090/privacy">https://www.odoo.com/privacy</a> provides up-to-date information
 regarding the names and purposes of Subprocessors currently in use by Odoo SA for the
 execution of the Services.</p>
 </section><section id="termination">
@@ -3464,7 +3464,7 @@ that Odoo SA may need to identify, reproduce and address problems;</p></li>
 is for Odoo SA to resume the execution of the Services at no additional charge.</p>
 <dl class="footnote brackets">
 <dt class="label" id="cla1"><span class="brackets"><a class="fn-backref" href="#id10">1</a></span></dt>
-<dd><p>External contributions are covered by a <a class="reference external" href="http://127.0.0.1:8069/cla">Copyright License Agreement</a>
+<dd><p>External contributions are covered by a <a class="reference external" href="http://127.0.0.1:8090/cla">Copyright License Agreement</a>
 that provides a permanent, free and irrevocable, copyright and patent licence to Odoo SA.</p>
 </dd>
 </dl>
@@ -3591,8 +3591,8 @@ objectives.</p>
     <div class="col-12 col-lg-10">
         <h4><i class="i-o-help me-2"></i>Get Help</h4>
         <div>
-            <a href="http://127.0.0.1:8069/help" target="_blank" class="btn btn-outline-secondary mb-2">Contact Support</a>
-            <a href="http://127.0.0.1:8069/forum/help-1" target="_blank" class="btn btn-outline-secondary mb-2">Ask the Odoo Community</a>
+            <a href="http://127.0.0.1:8090/help" target="_blank" class="btn btn-outline-secondary mb-2">Contact Support</a>
+            <a href="http://127.0.0.1:8090/forum/help-1" target="_blank" class="btn btn-outline-secondary mb-2">Ask the Odoo Community</a>
         </div>
     </div>
     <div class="col-12 col-lg-2 mt-5 mt-lg-0 text-center">

@@ -1,0 +1,1569 @@
+2026-11-29 00:00:53.683 GMT [10784] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:00:53.683 GMT [10784] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:03:05.960 GMT [14932] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:03:05.961 GMT [14932] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:05:09.027 GMT [2508] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:05:09.027 GMT [2508] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:06:55.107 GMT [3556] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:06:55.160 GMT [32] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:07:03.813 GMT [3396] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:07:04.354 GMT [16136] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:07:23.557 GMT [12552] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:07:23.557 GMT [12552] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:09:43.124 GMT [14828] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:09:43.125 GMT [14828] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:09:44.760 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 00:09:46.347 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.512 s, sync=0.047 s, total=1.587 s; sync files=15, longest=0.012 s, average=0.004 s; distance=29 kB, estimate=98 kB; lsn=0/50CC67E8, redo lsn=0/50CC67B0
+2026-11-29 00:11:45.896 GMT [5744] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:11:45.896 GMT [5744] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:13:52.630 GMT [12396] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:13:52.630 GMT [12396] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:16:21.398 GMT [16268] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:16:21.398 GMT [16268] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:18:31.543 GMT [15060] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:18:31.543 GMT [15060] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:20:31.822 GMT [5008] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:20:31.822 GMT [5008] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:21:15.564 GMT [16292] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:22:47.761 GMT [11632] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:22:47.762 GMT [11632] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:24:44.365 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 00:24:45.209 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.804 s, sync=0.024 s, total=0.845 s; sync files=10, longest=0.005 s, average=0.003 s; distance=31 kB, estimate=91 kB; lsn=0/50CCE4B8, redo lsn=0/50CCE480
+2026-11-29 00:25:07.886 GMT [14264] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:25:07.886 GMT [14264] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:27:15.384 GMT [11976] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:27:15.384 GMT [11976] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:29:41.516 GMT [4876] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:29:41.517 GMT [4876] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:32:09.968 GMT [16324] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:32:09.968 GMT [16324] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:34:27.643 GMT [2280] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:34:27.643 GMT [2280] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:36:32.075 GMT [5528] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:36:32.076 GMT [5528] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:38:48.115 GMT [14620] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:38:48.115 GMT [14620] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:41:04.147 GMT [10684] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:41:04.148 GMT [10684] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:43:13.038 GMT [13152] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:43:13.038 GMT [13152] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:45:27.453 GMT [14840] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:45:27.454 GMT [14840] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:47:35.946 GMT [3432] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:47:35.947 GMT [3432] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:49:58.285 GMT [2068] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:49:58.286 GMT [2068] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:51:18.907 GMT [14228] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:51:44.368 GMT [9656] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:52:02.218 GMT [4400] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:52:02.219 GMT [4400] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:54:27.970 GMT [5276] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:54:27.971 GMT [5276] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:54:44.230 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 00:54:45.974 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.691 s, sync=0.035 s, total=1.744 s; sync files=17, longest=0.005 s, average=0.003 s; distance=65 kB, estimate=89 kB; lsn=0/50CDEC70, redo lsn=0/50CDEC38
+2026-11-29 00:56:37.739 GMT [15716] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:56:37.739 GMT [15716] FATAL:  database "sdfcbq" does not exist
+2026-11-29 00:58:38.159 GMT [2748] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 00:58:38.160 GMT [2748] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:00:57.080 GMT [3904] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:00:57.081 GMT [3904] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:03:26.823 GMT [15520] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:03:26.823 GMT [15520] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:05:49.721 GMT [15688] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:05:49.722 GMT [15688] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:07:56.615 GMT [12468] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:07:56.615 GMT [12468] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:08:50.072 GMT [7256] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:08:50.110 GMT [2296] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:08:59.807 GMT [16100] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:09:44.979 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 01:09:46.532 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.504 s, sync=0.029 s, total=1.553 s; sync files=15, longest=0.003 s, average=0.002 s; distance=31 kB, estimate=83 kB; lsn=0/50CE6B28, redo lsn=0/50CE6AF0
+2026-11-29 01:10:02.058 GMT [4488] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:10:02.058 GMT [4488] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:12:26.934 GMT [12812] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:12:26.935 GMT [12812] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:14:30.080 GMT [6624] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:14:30.080 GMT [6624] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:16:39.204 GMT [13588] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:16:39.205 GMT [13588] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:18:43.862 GMT [10436] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:18:43.862 GMT [10436] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:20:49.036 GMT [15576] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:20:49.036 GMT [15576] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:21:15.689 GMT [9948] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:22:53.025 GMT [12224] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:22:53.025 GMT [12224] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:24:44.567 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 01:24:45.349 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.736 s, sync=0.028 s, total=0.783 s; sync files=10, longest=0.014 s, average=0.003 s; distance=32 kB, estimate=78 kB; lsn=0/50CEEBC8, redo lsn=0/50CEEB90
+2026-11-29 01:25:08.165 GMT [15716] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:25:08.166 GMT [15716] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:27:30.070 GMT [4400] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:27:30.070 GMT [4400] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:29:50.537 GMT [14652] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:29:50.537 GMT [14652] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:32:17.874 GMT [11548] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:32:17.874 GMT [11548] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:34:36.497 GMT [16136] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:34:36.498 GMT [16136] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:36:36.630 GMT [12832] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:36:36.630 GMT [12832] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:39:00.024 GMT [5112] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:39:00.024 GMT [5112] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:41:15.773 GMT [14988] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:41:15.774 GMT [14988] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:43:36.413 GMT [12516] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:43:41.083 GMT [4296] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:43:41.083 GMT [4296] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:45:55.405 GMT [11680] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:45:55.406 GMT [11680] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:48:15.356 GMT [10700] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:48:15.357 GMT [10700] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:50:44.589 GMT [10828] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:50:44.590 GMT [10828] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:51:19.139 GMT [440] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:51:44.396 GMT [4928] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:53:00.785 GMT [15088] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:53:00.786 GMT [15088] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:54:44.425 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 01:54:46.974 GMT [9228] LOG:  checkpoint complete: wrote 26 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.491 s, sync=0.036 s, total=2.549 s; sync files=19, longest=0.005 s, average=0.002 s; distance=115 kB, estimate=115 kB; lsn=0/50D0BAC8, redo lsn=0/50D0BA90
+2026-11-29 01:55:28.220 GMT [14756] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:55:28.220 GMT [14756] FATAL:  database "sdfcbq" does not exist
+2026-11-29 01:57:56.507 GMT [9564] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 01:57:56.507 GMT [9564] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:00:18.612 GMT [3864] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:00:18.612 GMT [3864] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:02:46.762 GMT [8988] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:02:46.763 GMT [8988] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:04:45.000 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 02:04:46.947 GMT [9228] LOG:  checkpoint complete: wrote 21 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.888 s, sync=0.033 s, total=1.947 s; sync files=18, longest=0.003 s, average=0.002 s; distance=57 kB, estimate=109 kB; lsn=0/50D1A148, redo lsn=0/50D1A110
+2026-11-29 02:04:56.601 GMT [5088] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:04:56.601 GMT [5088] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:07:14.122 GMT [10476] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:07:14.123 GMT [10476] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:09:34.212 GMT [11980] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:09:34.212 GMT [11980] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:11:53.902 GMT [13828] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:11:53.902 GMT [13828] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:14:05.006 GMT [12972] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:14:05.006 GMT [12972] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:16:15.256 GMT [8020] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:16:15.257 GMT [8020] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:18:16.377 GMT [15264] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:18:16.378 GMT [15264] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:20:41.142 GMT [14052] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:20:41.142 GMT [14052] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:21:15.762 GMT [10908] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:22:45.051 GMT [14128] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:22:45.052 GMT [14128] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:24:45.660 GMT [248] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:24:45.693 GMT [15740] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:24:46.034 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 02:24:47.452 GMT [9228] LOG:  checkpoint complete: wrote 16 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.363 s, sync=0.037 s, total=1.418 s; sync files=16, longest=0.009 s, average=0.003 s; distance=52 kB, estimate=104 kB; lsn=0/50D27470, redo lsn=0/50D27438
+2026-11-29 02:25:09.519 GMT [1124] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:25:09.519 GMT [1124] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:25:10.977 GMT [9680] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:27:27.228 GMT [14628] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:27:27.228 GMT [14628] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:29:46.458 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 02:29:48.013 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.506 s, sync=0.033 s, total=1.556 s; sync files=15, longest=0.005 s, average=0.003 s; distance=33 kB, estimate=97 kB; lsn=0/50D2FA78, redo lsn=0/50D2FA40
+2026-11-29 02:29:55.195 GMT [15464] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:29:55.195 GMT [15464] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:32:21.466 GMT [14820] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:32:21.466 GMT [14820] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:34:32.155 GMT [13064] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:34:32.155 GMT [13064] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:36:54.621 GMT [10876] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:36:54.622 GMT [10876] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:39:06.125 GMT [11000] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:39:06.125 GMT [11000] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:41:32.111 GMT [9836] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:41:32.111 GMT [9836] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:43:40.191 GMT [11960] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:43:40.192 GMT [11960] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:46:07.101 GMT [10904] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:46:07.101 GMT [10904] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:48:29.979 GMT [12572] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:48:29.980 GMT [12572] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:50:46.153 GMT [9724] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:50:46.153 GMT [9724] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:51:19.270 GMT [6512] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:51:44.550 GMT [15236] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:53:00.276 GMT [13212] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:53:00.277 GMT [13212] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:54:46.055 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 02:54:47.781 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.671 s, sync=0.034 s, total=1.726 s; sync files=17, longest=0.005 s, average=0.002 s; distance=64 kB, estimate=93 kB; lsn=0/50D3FC00, redo lsn=0/50D3FBC8
+2026-11-29 02:55:11.197 GMT [10352] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:55:11.197 GMT [10352] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:57:16.684 GMT [15332] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:57:16.684 GMT [15332] FATAL:  database "sdfcbq" does not exist
+2026-11-29 02:59:42.875 GMT [14416] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 02:59:42.875 GMT [14416] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:01:46.545 GMT [8636] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:01:46.546 GMT [8636] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:03:48.331 GMT [11764] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:03:48.331 GMT [11764] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:06:00.098 GMT [2316] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:06:00.098 GMT [2316] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:08:27.641 GMT [9588] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:08:27.642 GMT [9588] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:10:30.523 GMT [4424] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:10:30.523 GMT [4424] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:12:59.725 GMT [14836] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:12:59.725 GMT [14836] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:15:13.215 GMT [1852] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:15:13.216 GMT [1852] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:17:31.840 GMT [15456] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:17:31.840 GMT [15456] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:19:55.480 GMT [12500] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:19:55.480 GMT [12500] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:21:15.832 GMT [7564] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:22:03.095 GMT [15124] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:22:03.095 GMT [15124] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:24:17.469 GMT [9168] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:24:17.469 GMT [9168] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:24:46.857 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 03:24:47.630 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.722 s, sync=0.031 s, total=0.774 s; sync files=10, longest=0.012 s, average=0.004 s; distance=30 kB, estimate=87 kB; lsn=0/50D47410, redo lsn=0/50D473D8
+2026-11-29 03:26:42.930 GMT [5956] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:26:42.931 GMT [5956] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:28:56.456 GMT [16272] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:28:56.456 GMT [16272] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:31:16.137 GMT [11540] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:31:16.137 GMT [11540] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:33:23.866 GMT [15148] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:33:23.866 GMT [15148] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:35:52.700 GMT [12436] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:35:52.701 GMT [12436] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:37:59.140 GMT [12568] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:37:59.140 GMT [12568] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:39:26.613 GMT [13936] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:39:26.647 GMT [14516] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:39:32.926 GMT [9972] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:39:46.650 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 03:39:48.214 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.497 s, sync=0.039 s, total=1.564 s; sync files=15, longest=0.012 s, average=0.003 s; distance=36 kB, estimate=82 kB; lsn=0/50D50510, redo lsn=0/50D504D8
+2026-11-29 03:40:12.362 GMT [9632] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:40:12.362 GMT [9632] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:42:36.352 GMT [9980] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:42:36.352 GMT [9980] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:44:57.143 GMT [11840] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:44:57.144 GMT [11840] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:47:05.520 GMT [3188] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:47:05.520 GMT [3188] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:49:35.367 GMT [1596] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:49:35.367 GMT [1596] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:51:19.327 GMT [13248] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:51:44.593 GMT [4488] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:52:00.620 GMT [7712] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:52:00.620 GMT [7712] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:54:16.821 GMT [12468] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:54:16.821 GMT [12468] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:54:46.239 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 03:54:47.998 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.703 s, sync=0.036 s, total=1.759 s; sync files=17, longest=0.009 s, average=0.003 s; distance=68 kB, estimate=80 kB; lsn=0/50D61768, redo lsn=0/50D61730
+2026-11-29 03:56:21.821 GMT [6020] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:56:21.821 GMT [6020] FATAL:  database "sdfcbq" does not exist
+2026-11-29 03:58:46.120 GMT [2580] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 03:58:46.120 GMT [2580] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:01:13.687 GMT [9372] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:01:13.687 GMT [9372] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:03:22.158 GMT [2812] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:03:22.158 GMT [2812] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:05:34.178 GMT [2396] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:05:34.178 GMT [2396] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:07:57.511 GMT [15616] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:07:57.511 GMT [15616] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:10:24.910 GMT [5504] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:10:24.910 GMT [5504] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:12:34.867 GMT [5152] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:12:34.867 GMT [5152] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:15:04.073 GMT [10584] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:15:04.074 GMT [10584] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:17:22.359 GMT [12268] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:17:22.359 GMT [12268] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:19:48.841 GMT [13896] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:19:48.841 GMT [13896] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:21:15.868 GMT [14268] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:21:51.872 GMT [4192] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:21:51.872 GMT [4192] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:24:09.673 GMT [13024] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:24:09.673 GMT [13024] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:24:47.059 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 04:24:47.852 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.736 s, sync=0.038 s, total=0.794 s; sync files=10, longest=0.017 s, average=0.004 s; distance=30 kB, estimate=75 kB; lsn=0/50D69350, redo lsn=0/50D69318
+2026-11-29 04:26:28.069 GMT [9480] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:26:28.070 GMT [9480] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:28:31.816 GMT [12832] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:28:31.816 GMT [12832] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:31:00.871 GMT [15116] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:31:00.871 GMT [15116] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:33:30.694 GMT [6424] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:33:30.694 GMT [6424] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:35:59.535 GMT [5072] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:35:59.535 GMT [5072] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:38:12.915 GMT [15680] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:38:12.916 GMT [15680] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:40:25.997 GMT [16080] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:40:25.997 GMT [16080] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:42:42.668 GMT [12528] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:42:42.669 GMT [12528] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:44:48.843 GMT [15772] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:44:48.843 GMT [15772] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:47:11.721 GMT [1596] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:47:11.722 GMT [1596] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:49:23.454 GMT [12316] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:49:23.455 GMT [12316] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:51:19.422 GMT [16376] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:51:44.631 GMT [2368] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:51:45.990 GMT [15296] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:51:45.990 GMT [15296] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:54:02.084 GMT [11924] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:54:02.084 GMT [11924] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:54:47.892 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 04:54:49.659 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.694 s, sync=0.054 s, total=1.767 s; sync files=17, longest=0.013 s, average=0.004 s; distance=67 kB, estimate=75 kB; lsn=0/50D79F70, redo lsn=0/50D79F38
+2026-11-29 04:56:05.506 GMT [13224] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:56:05.506 GMT [13224] FATAL:  database "sdfcbq" does not exist
+2026-11-29 04:58:16.089 GMT [11032] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 04:58:16.090 GMT [11032] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:00:35.182 GMT [7816] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:00:35.182 GMT [7816] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:02:36.028 GMT [7732] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:02:36.029 GMT [7732] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:04:33.902 GMT [11940] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:04:33.955 GMT [13300] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:04:47.681 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 05:04:48.568 GMT [9228] LOG:  checkpoint complete: wrote 9 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.850 s, sync=0.021 s, total=0.887 s; sync files=8, longest=0.007 s, average=0.003 s; distance=23 kB, estimate=69 kB; lsn=0/50D7FCE8, redo lsn=0/50D7FCB0
+2026-11-29 05:04:52.220 GMT [13608] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:04:52.220 GMT [13608] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:05:00.385 GMT [14932] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:07:04.874 GMT [9828] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:07:04.874 GMT [9828] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:09:12.097 GMT [10824] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:09:12.098 GMT [10824] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:09:47.592 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 05:09:49.783 GMT [9228] LOG:  checkpoint complete: wrote 21 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.132 s, sync=0.041 s, total=2.191 s; sync files=20, longest=0.003 s, average=0.003 s; distance=51 kB, estimate=68 kB; lsn=0/50D8CAB8, redo lsn=0/50D8CA80
+2026-11-29 05:11:41.630 GMT [152] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:11:41.630 GMT [152] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:13:47.115 GMT [12360] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:13:47.115 GMT [12360] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:15:56.067 GMT [6036] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:15:56.067 GMT [6036] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:18:13.335 GMT [11924] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:18:13.335 GMT [11924] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:20:31.716 GMT [7176] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:20:31.716 GMT [7176] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:21:15.897 GMT [7784] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:22:48.514 GMT [16100] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:22:48.515 GMT [16100] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:24:47.806 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 05:24:48.609 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.755 s, sync=0.029 s, total=0.803 s; sync files=10, longest=0.014 s, average=0.003 s; distance=31 kB, estimate=64 kB; lsn=0/50D94A70, redo lsn=0/50D94A38
+2026-11-29 05:25:09.326 GMT [4040] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:25:09.327 GMT [4040] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:27:28.482 GMT [4220] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:27:28.482 GMT [4220] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:29:34.762 GMT [15936] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:29:34.762 GMT [15936] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:32:00.771 GMT [11644] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:32:00.771 GMT [11644] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:34:07.584 GMT [15464] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:34:07.584 GMT [15464] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:36:10.318 GMT [13900] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:36:10.319 GMT [13900] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:38:21.161 GMT [16160] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:38:21.162 GMT [16160] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:40:26.274 GMT [15824] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:40:26.274 GMT [15824] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:42:35.151 GMT [11212] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:42:35.151 GMT [11212] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:45:02.796 GMT [12568] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:45:02.796 GMT [12568] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:47:20.594 GMT [14676] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:47:20.594 GMT [14676] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:49:26.790 GMT [12560] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:49:26.790 GMT [12560] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:51:19.474 GMT [6700] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:51:31.068 GMT [9936] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:51:31.068 GMT [9936] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:51:44.713 GMT [13524] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:53:33.758 GMT [9944] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:53:33.758 GMT [9944] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:54:47.672 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 05:54:49.399 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.678 s, sync=0.032 s, total=1.728 s; sync files=17, longest=0.003 s, average=0.002 s; distance=71 kB, estimate=71 kB; lsn=0/50DA6838, redo lsn=0/50DA6800
+2026-11-29 05:55:42.694 GMT [10860] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:55:42.694 GMT [10860] FATAL:  database "sdfcbq" does not exist
+2026-11-29 05:58:02.445 GMT [10864] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 05:58:02.446 GMT [10864] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:00:09.572 GMT [5704] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:00:09.572 GMT [5704] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:02:15.094 GMT [11056] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:02:15.094 GMT [11056] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:04:22.093 GMT [12708] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:04:22.093 GMT [12708] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:06:50.683 GMT [10804] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:06:50.684 GMT [10804] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:09:06.600 GMT [10972] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:09:06.601 GMT [10972] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:10:16.107 GMT [11452] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:10:16.145 GMT [14308] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:10:25.176 GMT [16380] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:10:25.729 GMT [13700] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:11:32.412 GMT [252] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:11:32.413 GMT [252] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:13:49.785 GMT [14280] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:13:49.785 GMT [14280] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:14:47.455 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 06:14:50.141 GMT [9228] LOG:  checkpoint complete: wrote 25 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.608 s, sync=0.055 s, total=2.687 s; sync files=21, longest=0.012 s, average=0.003 s; distance=67 kB, estimate=71 kB; lsn=0/50DB7730, redo lsn=0/50DB76F8
+2026-11-29 06:16:18.220 GMT [10040] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:16:18.220 GMT [10040] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:18:22.957 GMT [5180] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:18:22.958 GMT [5180] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:20:40.224 GMT [240] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:20:40.225 GMT [240] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:21:15.940 GMT [3432] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:22:49.439 GMT [3928] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:22:49.439 GMT [3928] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:24:47.162 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 06:24:47.967 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.754 s, sync=0.034 s, total=0.805 s; sync files=10, longest=0.014 s, average=0.004 s; distance=30 kB, estimate=67 kB; lsn=0/50DBF120, redo lsn=0/50DBF0E8
+2026-11-29 06:25:16.602 GMT [1180] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:25:16.602 GMT [1180] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:27:17.997 GMT [10836] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:27:17.998 GMT [10836] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:29:27.922 GMT [16164] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:29:27.923 GMT [16164] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:31:45.151 GMT [14808] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:31:45.151 GMT [14808] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:34:10.425 GMT [3112] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:34:10.425 GMT [3112] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:36:38.957 GMT [15576] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:36:38.957 GMT [15576] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:39:05.332 GMT [15764] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:39:05.333 GMT [15764] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:41:05.678 GMT [9448] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:41:05.679 GMT [9448] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:43:25.735 GMT [1196] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:43:25.736 GMT [1196] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:45:49.309 GMT [3528] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:45:49.309 GMT [3528] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:48:11.233 GMT [15392] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:48:11.233 GMT [15392] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:50:29.749 GMT [1612] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:50:29.750 GMT [1612] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:51:19.561 GMT [7652] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:51:44.759 GMT [14984] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:52:46.450 GMT [15456] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:52:46.450 GMT [15456] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:54:48.014 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 06:54:49.661 GMT [5088] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:54:49.661 GMT [5088] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:54:50.338 GMT [9228] LOG:  checkpoint complete: wrote 24 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.269 s, sync=0.037 s, total=2.325 s; sync files=18, longest=0.007 s, average=0.003 s; distance=100 kB, estimate=100 kB; lsn=0/50DD81B8, redo lsn=0/50DD8180
+2026-11-29 06:56:54.135 GMT [3552] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:56:54.135 GMT [3552] FATAL:  database "sdfcbq" does not exist
+2026-11-29 06:58:55.863 GMT [12344] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 06:58:55.863 GMT [12344] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:01:07.811 GMT [10088] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:01:07.812 GMT [10088] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:03:12.837 GMT [15588] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:03:12.838 GMT [15588] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:05:28.012 GMT [7508] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:05:28.012 GMT [7508] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:07:37.622 GMT [152] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:07:37.623 GMT [152] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:09:42.672 GMT [760] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:09:42.672 GMT [760] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:11:47.578 GMT [6124] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:11:47.579 GMT [6124] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:14:14.741 GMT [16360] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:14:14.741 GMT [16360] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:16:16.331 GMT [11448] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:16:16.331 GMT [11448] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:18:45.220 GMT [8236] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:18:45.220 GMT [8236] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:20:45.709 GMT [11736] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:20:45.709 GMT [11736] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:21:08.068 GMT [12292] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:23:00.836 GMT [14888] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:23:00.836 GMT [14888] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:24:48.396 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 07:24:49.977 GMT [9228] LOG:  checkpoint complete: wrote 17 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.528 s, sync=0.032 s, total=1.581 s; sync files=14, longest=0.004 s, average=0.003 s; distance=67 kB, estimate=96 kB; lsn=0/50DE8E38, redo lsn=0/50DE8E00
+2026-11-29 07:25:17.744 GMT [4228] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:25:17.744 GMT [4228] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:27:41.248 GMT [9552] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:27:41.249 GMT [9552] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:29:45.434 GMT [13776] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:29:45.434 GMT [13776] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:31:51.376 GMT [16280] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:31:51.377 GMT [16280] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:34:19.766 GMT [14616] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:34:19.766 GMT [14616] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:35:26.717 GMT [11680] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:35:26.749 GMT [16008] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:35:29.724 GMT [16100] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:35:30.276 GMT [15936] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:36:47.883 GMT [11768] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:36:47.883 GMT [11768] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:39:10.896 GMT [15280] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:39:10.897 GMT [15280] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:39:48.990 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 07:39:50.712 GMT [9228] LOG:  checkpoint complete: wrote 16 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.601 s, sync=0.062 s, total=1.723 s; sync files=16, longest=0.031 s, average=0.004 s; distance=32 kB, estimate=90 kB; lsn=0/50DF1050, redo lsn=0/50DF1018
+2026-11-29 07:41:11.005 GMT [15244] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:41:11.006 GMT [15244] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:43:27.071 GMT [12396] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:43:27.071 GMT [12396] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:45:34.310 GMT [7736] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:45:34.311 GMT [7736] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:47:49.527 GMT [16236] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:47:49.527 GMT [16236] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:49:55.355 GMT [14888] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:49:55.355 GMT [14888] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:51:19.668 GMT [14128] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:51:44.884 GMT [6624] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:52:18.451 GMT [10600] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:52:18.452 GMT [10600] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:54:25.958 GMT [8920] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:54:25.958 GMT [8920] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:54:48.731 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 07:54:51.474 GMT [9228] LOG:  checkpoint complete: wrote 28 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.681 s, sync=0.041 s, total=2.744 s; sync files=21, longest=0.005 s, average=0.002 s; distance=129 kB, estimate=129 kB; lsn=0/50E114D0, redo lsn=0/50E11498
+2026-11-29 07:56:51.519 GMT [11032] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:56:51.519 GMT [11032] FATAL:  database "sdfcbq" does not exist
+2026-11-29 07:58:56.393 GMT [10028] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 07:58:56.393 GMT [10028] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:00:59.013 GMT [7760] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:00:59.013 GMT [7760] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:03:12.975 GMT [3408] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:03:12.975 GMT [3408] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:05:38.412 GMT [14220] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:05:38.412 GMT [14220] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:07:42.756 GMT [10556] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:07:42.756 GMT [10556] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:09:42.952 GMT [1720] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:09:42.952 GMT [1720] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:11:54.250 GMT [9712] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:11:54.250 GMT [9712] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:14:21.015 GMT [15960] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:14:21.016 GMT [15960] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:16:31.722 GMT [8472] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:16:31.722 GMT [8472] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:18:31.925 GMT [16096] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:18:31.925 GMT [16096] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:20:37.866 GMT [244] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:20:37.866 GMT [244] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:21:08.614 GMT [10860] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:22:45.338 GMT [12468] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:22:45.338 GMT [12468] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:24:47.080 GMT [10752] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:24:47.080 GMT [10752] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:24:48.596 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 08:24:49.897 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.253 s, sync=0.029 s, total=1.301 s; sync files=12, longest=0.004 s, average=0.003 s; distance=49 kB, estimate=121 kB; lsn=0/50E1DAA8, redo lsn=0/50E1DA70
+2026-11-29 08:27:09.103 GMT [13668] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:27:09.103 GMT [13668] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:29:36.870 GMT [10336] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:29:36.870 GMT [10336] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:31:49.451 GMT [4644] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:31:49.451 GMT [4644] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:33:55.385 GMT [2848] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:33:55.386 GMT [2848] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:36:17.596 GMT [13024] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:36:17.596 GMT [13024] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:38:42.410 GMT [13268] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:38:42.410 GMT [13268] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:41:02.432 GMT [16272] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:41:02.432 GMT [16272] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:43:21.207 GMT [11680] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:43:21.207 GMT [11680] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:45:37.387 GMT [14040] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:45:37.387 GMT [14040] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:47:41.027 GMT [12240] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:47:41.027 GMT [12240] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:50:11.047 GMT [15476] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:50:11.047 GMT [15476] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:51:19.761 GMT [8956] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:51:44.960 GMT [14600] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:52:17.480 GMT [3360] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:52:17.481 GMT [3360] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:54:33.879 GMT [8208] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:54:33.879 GMT [8208] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:54:48.932 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 08:54:50.945 GMT [9228] LOG:  checkpoint complete: wrote 21 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.959 s, sync=0.037 s, total=2.013 s; sync files=18, longest=0.006 s, average=0.003 s; distance=72 kB, estimate=116 kB; lsn=0/50E2FBB8, redo lsn=0/50E2FB80
+2026-11-29 08:56:46.562 GMT [1096] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:56:46.562 GMT [1096] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:58:31.140 GMT [6552] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:58:31.186 GMT [10556] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:58:38.934 GMT [7692] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:58:39.486 GMT [248] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:59:15.196 GMT [3212] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 08:59:15.196 GMT [3212] FATAL:  database "sdfcbq" does not exist
+2026-11-29 08:59:48.951 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 08:59:50.490 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.486 s, sync=0.031 s, total=1.540 s; sync files=15, longest=0.005 s, average=0.003 s; distance=34 kB, estimate=108 kB; lsn=0/50E38768, redo lsn=0/50E38730
+2026-11-29 09:01:28.931 GMT [10292] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:01:28.931 GMT [10292] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:03:30.567 GMT [12216] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:03:30.568 GMT [12216] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:05:38.285 GMT [10916] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:05:38.285 GMT [10916] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:07:39.750 GMT [3624] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:07:39.750 GMT [3624] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:09:52.056 GMT [6056] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:09:52.057 GMT [6056] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:11:58.203 GMT [5528] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:11:58.203 GMT [5528] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:14:21.390 GMT [7564] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:14:21.390 GMT [7564] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:16:23.392 GMT [13732] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:16:23.392 GMT [13732] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:18:25.045 GMT [9872] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:18:25.045 GMT [9872] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:20:41.212 GMT [9356] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:20:41.212 GMT [9356] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:21:09.192 GMT [15340] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:22:48.659 GMT [5276] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:22:48.660 GMT [5276] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:24:48.516 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 09:24:49.300 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.748 s, sync=0.018 s, total=0.784 s; sync files=10, longest=0.005 s, average=0.002 s; distance=33 kB, estimate=100 kB; lsn=0/50E40D18, redo lsn=0/50E40CE0
+2026-11-29 09:24:52.949 GMT [14348] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:24:52.950 GMT [14348] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:27:14.086 GMT [10844] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:27:14.087 GMT [10844] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:29:14.764 GMT [7860] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:29:14.765 GMT [7860] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:31:18.947 GMT [2600] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:31:18.947 GMT [2600] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:33:48.902 GMT [10584] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:33:48.902 GMT [10584] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:36:09.062 GMT [11768] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:36:09.062 GMT [11768] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:38:28.874 GMT [15972] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:38:28.874 GMT [15972] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:40:41.303 GMT [2468] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:40:41.303 GMT [2468] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:42:58.489 GMT [6624] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:42:58.489 GMT [6624] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:45:12.255 GMT [15512] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:45:12.256 GMT [15512] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:47:15.354 GMT [16320] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:47:15.354 GMT [16320] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:49:22.438 GMT [14496] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:49:22.438 GMT [14496] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:51:19.821 GMT [14984] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:51:42.834 GMT [10084] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:51:42.834 GMT [10084] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:51:45.055 GMT [448] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:54:08.013 GMT [15384] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:54:08.014 GMT [15384] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:54:48.382 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 09:54:50.140 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.691 s, sync=0.042 s, total=1.758 s; sync files=17, longest=0.014 s, average=0.003 s; distance=71 kB, estimate=97 kB; lsn=0/50E52AA0, redo lsn=0/50E52A68
+2026-11-29 09:56:11.215 GMT [3132] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:56:11.215 GMT [3132] FATAL:  database "sdfcbq" does not exist
+2026-11-29 09:58:23.095 GMT [12452] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 09:58:23.096 GMT [12452] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:00:50.049 GMT [13328] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:00:50.049 GMT [13328] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:03:08.411 GMT [14652] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:03:08.411 GMT [14652] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:05:37.256 GMT [7688] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:05:37.257 GMT [7688] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:07:49.150 GMT [14992] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:07:49.150 GMT [14992] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:10:06.621 GMT [7712] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:10:06.622 GMT [7712] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:12:32.432 GMT [14824] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:12:32.432 GMT [14824] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:14:47.094 GMT [5976] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:14:47.095 GMT [5976] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:16:55.354 GMT [15172] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:16:55.391 GMT [12516] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:17:02.340 GMT [9188] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:17:02.340 GMT [9188] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:17:21.333 GMT [7256] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:19:11.087 GMT [12820] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:19:11.088 GMT [12820] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:19:48.167 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 10:19:49.737 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.518 s, sync=0.032 s, total=1.570 s; sync files=15, longest=0.005 s, average=0.003 s; distance=37 kB, estimate=91 kB; lsn=0/50E5BF80, redo lsn=0/50E5BF48
+2026-11-29 10:21:09.854 GMT [2468] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:21:37.565 GMT [12268] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:21:37.566 GMT [12268] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:24:01.519 GMT [12524] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:24:01.519 GMT [12524] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:24:48.748 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 10:24:49.539 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.756 s, sync=0.019 s, total=0.792 s; sync files=10, longest=0.005 s, average=0.002 s; distance=30 kB, estimate=85 kB; lsn=0/50E63940, redo lsn=0/50E63908
+2026-11-29 10:26:11.864 GMT [12996] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:26:11.864 GMT [12996] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:28:20.956 GMT [13316] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:28:20.957 GMT [13316] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:30:50.641 GMT [6020] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:30:50.642 GMT [6020] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:33:01.121 GMT [15440] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:33:01.121 GMT [15440] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:35:09.527 GMT [9960] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:35:09.527 GMT [9960] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:37:35.713 GMT [15852] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:37:35.713 GMT [15852] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:39:48.220 GMT [5112] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:39:48.220 GMT [5112] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:42:11.424 GMT [8908] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:42:11.424 GMT [8908] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:44:38.724 GMT [4184] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:44:38.724 GMT [4184] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:46:57.270 GMT [5056] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:46:57.271 GMT [5056] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:49:18.085 GMT [15720] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:49:18.085 GMT [15720] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:51:19.892 GMT [9516] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:51:27.757 GMT [12568] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:51:27.757 GMT [12568] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:51:45.188 GMT [16004] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:53:48.103 GMT [11600] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:53:48.103 GMT [11600] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:54:48.570 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 10:54:50.328 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.704 s, sync=0.033 s, total=1.758 s; sync files=17, longest=0.005 s, average=0.002 s; distance=70 kB, estimate=84 kB; lsn=0/50E752E8, redo lsn=0/50E752B0
+2026-11-29 10:56:12.215 GMT [488] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:56:12.216 GMT [488] FATAL:  database "sdfcbq" does not exist
+2026-11-29 10:58:31.981 GMT [7448] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 10:58:31.982 GMT [7448] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:00:32.409 GMT [13252] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:00:32.409 GMT [13252] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:02:48.772 GMT [2848] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:02:48.772 GMT [2848] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:05:01.363 GMT [10436] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:05:01.363 GMT [10436] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:07:01.411 GMT [15628] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:07:01.411 GMT [15628] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:09:08.335 GMT [11868] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:09:08.335 GMT [11868] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:11:18.597 GMT [12340] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:11:18.598 GMT [12340] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:13:42.180 GMT [816] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:13:42.181 GMT [816] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:16:10.614 GMT [6492] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:16:10.614 GMT [6492] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:18:13.871 GMT [1868] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:18:13.871 GMT [1868] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:19:37.075 GMT [16168] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:19:37.114 GMT [12020] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:19:40.317 GMT [4024] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:19:40.871 GMT [5972] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:19:48.355 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 11:19:50.124 GMT [9228] LOG:  checkpoint complete: wrote 17 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.719 s, sync=0.032 s, total=1.770 s; sync files=16, longest=0.003 s, average=0.002 s; distance=39 kB, estimate=79 kB; lsn=0/50E7F0B8, redo lsn=0/50E7F080
+2026-11-29 11:20:24.233 GMT [16056] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:20:24.233 GMT [16056] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:21:10.331 GMT [12468] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:22:25.595 GMT [5164] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:22:25.595 GMT [5164] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:24:30.434 GMT [10500] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:24:30.434 GMT [10500] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:24:48.128 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 11:24:48.920 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.749 s, sync=0.027 s, total=0.793 s; sync files=10, longest=0.014 s, average=0.003 s; distance=31 kB, estimate=74 kB; lsn=0/50E86E48, redo lsn=0/50E86E10
+2026-11-29 11:26:54.066 GMT [9188] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:26:54.066 GMT [9188] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:28:57.569 GMT [7960] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:28:57.570 GMT [7960] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:31:13.618 GMT [10748] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:31:13.618 GMT [10748] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:33:28.698 GMT [9652] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:33:28.699 GMT [9652] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:35:44.432 GMT [5992] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:35:44.432 GMT [5992] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:38:11.872 GMT [14272] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:38:11.873 GMT [14272] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:40:18.423 GMT [10840] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:40:18.423 GMT [10840] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:42:43.649 GMT [1196] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:42:43.649 GMT [1196] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:44:56.390 GMT [10964] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:44:56.391 GMT [10964] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:47:19.655 GMT [12420] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:47:19.655 GMT [12420] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:49:40.269 GMT [5164] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:49:40.269 GMT [5164] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:51:20.015 GMT [2868] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:51:42.115 GMT [2468] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:51:42.116 GMT [2468] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:51:45.226 GMT [13536] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:53:47.837 GMT [14056] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:53:47.837 GMT [14056] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:54:48.974 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 11:54:50.726 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.686 s, sync=0.044 s, total=1.753 s; sync files=17, longest=0.016 s, average=0.003 s; distance=73 kB, estimate=74 kB; lsn=0/50E99530, redo lsn=0/50E994F8
+2026-11-29 11:55:54.978 GMT [488] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:55:54.979 GMT [488] FATAL:  database "sdfcbq" does not exist
+2026-11-29 11:58:07.809 GMT [5088] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 11:58:07.809 GMT [5088] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:00:15.073 GMT [8236] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:00:15.073 GMT [8236] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:02:24.317 GMT [14412] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:02:24.317 GMT [14412] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:04:28.088 GMT [16012] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:04:28.089 GMT [16012] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:06:30.389 GMT [1380] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:06:30.389 GMT [1380] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:08:39.123 GMT [3284] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:08:39.123 GMT [3284] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:10:59.072 GMT [1612] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:10:59.072 GMT [1612] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:13:11.523 GMT [9816] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:13:11.524 GMT [9816] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:15:33.000 GMT [5776] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:15:33.001 GMT [5776] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:17:37.604 GMT [12808] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:17:37.604 GMT [12808] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:20:06.495 GMT [15440] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:20:06.495 GMT [15440] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:21:10.949 GMT [15316] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:22:30.920 GMT [9536] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:22:30.921 GMT [9536] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:24:34.299 GMT [7688] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:24:34.299 GMT [7688] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:24:48.807 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 12:24:49.613 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.769 s, sync=0.018 s, total=0.807 s; sync files=10, longest=0.005 s, average=0.002 s; distance=32 kB, estimate=70 kB; lsn=0/50EA1690, redo lsn=0/50EA1658
+2026-11-29 12:27:04.060 GMT [16224] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:27:04.060 GMT [16224] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:29:04.376 GMT [13668] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:29:04.376 GMT [13668] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:31:23.597 GMT [13500] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:31:23.598 GMT [13500] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:33:51.504 GMT [15908] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:33:51.505 GMT [15908] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:36:19.334 GMT [12340] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:36:19.334 GMT [12340] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:38:39.039 GMT [12696] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:38:39.040 GMT [12696] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:40:45.085 GMT [9336] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:40:45.085 GMT [9336] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:42:46.179 GMT [14460] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:42:46.179 GMT [14460] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:43:26.872 GMT [3408] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:43:26.916 GMT [15840] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:43:39.824 GMT [3236] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:44:48.651 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 12:44:50.253 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.485 s, sync=0.082 s, total=1.602 s; sync files=15, longest=0.010 s, average=0.006 s; distance=33 kB, estimate=66 kB; lsn=0/50EA9E70, redo lsn=0/50EA9E38
+2026-11-29 12:45:12.933 GMT [8116] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:45:12.934 GMT [8116] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:47:28.689 GMT [10084] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:47:28.690 GMT [10084] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:49:39.517 GMT [9924] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:49:39.518 GMT [9924] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:51:20.073 GMT [7920] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:51:45.289 GMT [14256] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:51:54.236 GMT [1284] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:51:54.236 GMT [1284] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:54:05.397 GMT [9972] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:54:05.397 GMT [9972] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:54:48.282 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 12:54:50.507 GMT [9228] LOG:  checkpoint complete: wrote 23 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.162 s, sync=0.046 s, total=2.226 s; sync files=18, longest=0.016 s, average=0.003 s; distance=67 kB, estimate=67 kB; lsn=0/50EBADE0, redo lsn=0/50EBADA8
+2026-11-29 12:56:20.849 GMT [9960] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:56:20.849 GMT [9960] FATAL:  database "sdfcbq" does not exist
+2026-11-29 12:58:36.463 GMT [6548] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 12:58:36.463 GMT [6548] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:00:44.707 GMT [13164] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:00:44.708 GMT [13164] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:02:58.810 GMT [12656] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:02:58.810 GMT [12656] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:05:12.858 GMT [10436] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:05:12.859 GMT [10436] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:07:31.671 GMT [14816] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:07:31.672 GMT [14816] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:09:52.858 GMT [13776] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:09:52.858 GMT [13776] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:12:04.221 GMT [11684] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:12:04.221 GMT [11684] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:14:04.631 GMT [12700] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:14:04.631 GMT [12700] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:16:15.507 GMT [11760] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:16:15.508 GMT [11760] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:18:19.288 GMT [10568] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:18:19.288 GMT [10568] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:20:24.384 GMT [12800] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:20:24.384 GMT [12800] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:21:11.518 GMT [9976] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:22:36.153 GMT [12720] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:22:36.153 GMT [12720] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:24:48.586 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 13:24:49.394 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.744 s, sync=0.035 s, total=0.809 s; sync files=10, longest=0.014 s, average=0.004 s; distance=33 kB, estimate=64 kB; lsn=0/50EC3380, redo lsn=0/50EC3348
+2026-11-29 13:25:03.965 GMT [12304] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:25:03.965 GMT [12304] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:27:09.319 GMT [9020] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:27:09.319 GMT [9020] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:29:28.472 GMT [10572] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:29:28.473 GMT [10572] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:31:56.421 GMT [15232] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:31:56.421 GMT [15232] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:34:03.141 GMT [10680] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:34:03.141 GMT [10680] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:36:16.975 GMT [5180] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:36:16.975 GMT [5180] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:38:43.804 GMT [8076] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:38:43.805 GMT [8076] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:40:52.009 GMT [14316] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:40:52.009 GMT [14316] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:43:04.948 GMT [7860] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:43:04.949 GMT [7860] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:45:20.030 GMT [1408] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:45:20.031 GMT [1408] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:47:33.592 GMT [13316] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:47:33.592 GMT [13316] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:49:52.051 GMT [2656] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:49:52.051 GMT [2656] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:51:20.163 GMT [4400] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:51:45.396 GMT [9980] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:51:59.257 GMT [14532] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:51:59.258 GMT [14532] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:54:28.708 GMT [13160] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:54:28.708 GMT [13160] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:54:48.422 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 13:54:50.295 GMT [9228] LOG:  checkpoint complete: wrote 20 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.809 s, sync=0.039 s, total=1.873 s; sync files=17, longest=0.005 s, average=0.003 s; distance=70 kB, estimate=70 kB; lsn=0/50ED4E50, redo lsn=0/50ED4E18
+2026-11-29 13:56:34.186 GMT [14128] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:56:34.186 GMT [14128] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:56:40.710 GMT [7688] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:56:40.762 GMT [13712] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:57:11.620 GMT [2316] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:58:38.288 GMT [5480] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 13:58:38.288 GMT [5480] FATAL:  database "sdfcbq" does not exist
+2026-11-29 13:59:48.299 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 13:59:49.822 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.476 s, sync=0.031 s, total=1.523 s; sync files=15, longest=0.005 s, average=0.003 s; distance=36 kB, estimate=67 kB; lsn=0/50EDDF80, redo lsn=0/50EDDF48
+2026-11-29 14:01:00.993 GMT [3040] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:01:00.993 GMT [3040] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:03:04.081 GMT [13944] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:03:04.081 GMT [13944] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:05:14.500 GMT [15236] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:05:14.500 GMT [15236] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:07:16.547 GMT [448] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:07:16.547 GMT [448] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:09:29.017 GMT [10960] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:09:29.017 GMT [10960] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:11:43.673 GMT [13056] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:11:43.673 GMT [13056] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:13:50.188 GMT [3880] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:13:50.189 GMT [3880] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:16:02.070 GMT [9272] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:16:02.070 GMT [9272] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:18:03.343 GMT [14348] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:18:03.343 GMT [14348] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:20:19.397 GMT [16048] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:20:19.397 GMT [16048] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:21:12.146 GMT [15984] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:22:47.622 GMT [11884] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:22:47.622 GMT [11884] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:24:48.865 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 14:24:49.704 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.782 s, sync=0.030 s, total=0.839 s; sync files=10, longest=0.016 s, average=0.003 s; distance=33 kB, estimate=63 kB; lsn=0/50EE6438, redo lsn=0/50EE6400
+2026-11-29 14:25:14.696 GMT [12384] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:25:14.697 GMT [12384] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:27:38.047 GMT [7860] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:27:38.047 GMT [7860] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:29:45.009 GMT [8104] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:29:45.010 GMT [8104] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:32:09.735 GMT [13096] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:32:09.735 GMT [13096] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:34:31.082 GMT [14904] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:34:31.082 GMT [14904] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:36:36.178 GMT [15148] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:36:36.178 GMT [15148] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:38:54.022 GMT [14616] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:38:54.023 GMT [14616] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:41:01.578 GMT [8988] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:41:01.578 GMT [8988] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:43:21.996 GMT [7692] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:43:21.996 GMT [7692] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:45:28.795 GMT [9896] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:45:28.796 GMT [9896] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:47:44.996 GMT [7028] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:47:44.996 GMT [7028] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:50:01.064 GMT [11628] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:50:01.064 GMT [11628] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:51:20.272 GMT [7852] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:51:45.492 GMT [15924] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:52:04.516 GMT [9588] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:52:04.517 GMT [9588] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:54:11.222 GMT [8068] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:54:11.222 GMT [8068] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:54:48.780 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 14:54:50.551 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.722 s, sync=0.030 s, total=1.771 s; sync files=17, longest=0.003 s, average=0.002 s; distance=62 kB, estimate=63 kB; lsn=0/50EF6038, redo lsn=0/50EF5FE8
+2026-11-29 14:56:36.816 GMT [16324] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:56:36.816 GMT [16324] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:58:49.068 GMT [10876] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:58:49.069 GMT [10876] FATAL:  database "sdfcbq" does not exist
+2026-11-29 14:59:12.363 GMT [12944] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:59:12.400 GMT [15296] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:59:21.230 GMT [6108] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 14:59:48.555 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 14:59:50.088 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.484 s, sync=0.032 s, total=1.534 s; sync files=15, longest=0.005 s, average=0.003 s; distance=38 kB, estimate=61 kB; lsn=0/50EFFA78, redo lsn=0/50EFFA40
+2026-11-29 15:01:14.903 GMT [11856] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:01:14.904 GMT [11856] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:03:16.902 GMT [9536] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:03:16.903 GMT [9536] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:05:26.108 GMT [14272] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:05:26.108 GMT [14272] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:07:32.907 GMT [15496] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:07:32.907 GMT [15496] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:09:51.989 GMT [16008] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:09:51.989 GMT [16008] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:12:17.110 GMT [14216] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:12:17.110 GMT [14216] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:14:45.065 GMT [12420] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:14:45.065 GMT [12420] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:17:04.926 GMT [12216] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:17:04.926 GMT [12216] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:19:28.118 GMT [13616] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:19:28.118 GMT [13616] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:21:12.710 GMT [10388] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:21:34.295 GMT [13372] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:21:34.296 GMT [13372] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:23:52.870 GMT [13248] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:23:52.871 GMT [13248] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:24:48.130 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 15:24:48.935 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.770 s, sync=0.017 s, total=0.806 s; sync files=10, longest=0.003 s, average=0.002 s; distance=34 kB, estimate=58 kB; lsn=0/50F08300, redo lsn=0/50F082C8
+2026-11-29 15:26:03.402 GMT [14904] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:26:03.403 GMT [14904] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:28:16.779 GMT [11672] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:28:16.779 GMT [11672] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:30:35.079 GMT [15732] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:30:35.080 GMT [15732] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:32:38.361 GMT [15584] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:32:38.362 GMT [15584] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:34:41.924 GMT [14248] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:34:41.925 GMT [14248] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:36:55.896 GMT [15060] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:36:55.896 GMT [15060] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:39:04.928 GMT [13200] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:39:04.928 GMT [13200] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:41:22.194 GMT [10404] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:41:22.195 GMT [10404] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:43:42.370 GMT [11760] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:43:42.370 GMT [11760] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:45:56.215 GMT [14072] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:45:56.215 GMT [14072] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:48:24.059 GMT [11804] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:48:24.059 GMT [11804] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:50:44.763 GMT [16132] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:50:44.763 GMT [16132] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:51:20.321 GMT [7816] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:51:45.555 GMT [15316] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:52:50.694 GMT [4928] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:52:50.694 GMT [4928] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:54:48.993 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 15:54:50.770 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.727 s, sync=0.031 s, total=1.778 s; sync files=17, longest=0.003 s, average=0.002 s; distance=66 kB, estimate=66 kB; lsn=0/50F18C58, redo lsn=0/50F18C20
+2026-11-29 15:55:12.006 GMT [14048] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:55:12.006 GMT [14048] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:57:13.856 GMT [7684] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:57:13.856 GMT [7684] FATAL:  database "sdfcbq" does not exist
+2026-11-29 15:59:36.286 GMT [13836] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 15:59:36.286 GMT [13836] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:01:22.022 GMT [10968] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:01:22.061 GMT [5208] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:01:23.838 GMT [14236] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:01:24.415 GMT [5296] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:01:42.099 GMT [12272] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:01:42.100 GMT [12272] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:04:11.917 GMT [9188] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:04:11.917 GMT [9188] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:04:48.800 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 16:04:50.339 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.483 s, sync=0.032 s, total=1.539 s; sync files=15, longest=0.005 s, average=0.003 s; distance=40 kB, estimate=63 kB; lsn=0/50F22FC0, redo lsn=0/50F22F88
+2026-11-29 16:06:23.710 GMT [7796] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:06:23.710 GMT [7796] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:08:34.409 GMT [10912] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:08:34.410 GMT [10912] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:10:44.727 GMT [10904] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:10:44.727 GMT [10904] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:13:04.616 GMT [12748] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:13:04.616 GMT [12748] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:15:07.034 GMT [4348] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:15:07.034 GMT [4348] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:17:21.208 GMT [16072] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:17:21.208 GMT [16072] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:19:47.504 GMT [15916] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:19:47.504 GMT [15916] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:21:13.251 GMT [4456] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:21:56.724 GMT [11760] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:21:56.724 GMT [11760] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:24:26.649 GMT [13140] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:24:26.649 GMT [13140] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:24:48.380 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 16:24:49.163 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.732 s, sync=0.029 s, total=0.784 s; sync files=10, longest=0.008 s, average=0.003 s; distance=35 kB, estimate=60 kB; lsn=0/50F2BCC8, redo lsn=0/50F2BC90
+2026-11-29 16:26:28.655 GMT [12308] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:26:28.656 GMT [12308] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:28:39.449 GMT [15696] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:28:39.449 GMT [15696] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:30:50.292 GMT [13536] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:30:50.293 GMT [13536] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:32:57.314 GMT [11956] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:32:57.314 GMT [11956] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:35:17.310 GMT [14080] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:35:17.311 GMT [14080] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:37:42.466 GMT [8824] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:37:42.466 GMT [8824] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:40:05.856 GMT [8068] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:40:05.856 GMT [8068] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:42:35.256 GMT [4796] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:42:35.256 GMT [4796] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:44:39.602 GMT [12552] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:44:39.602 GMT [12552] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:46:58.682 GMT [10944] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:46:58.682 GMT [10944] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:49:06.375 GMT [7508] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:49:06.375 GMT [7508] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:51:15.463 GMT [1424] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:51:15.464 GMT [1424] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:51:20.444 GMT [10844] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:51:45.649 GMT [10480] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:53:28.219 GMT [15904] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:53:28.219 GMT [15904] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:54:48.229 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 16:54:50.024 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.739 s, sync=0.039 s, total=1.796 s; sync files=17, longest=0.011 s, average=0.003 s; distance=66 kB, estimate=66 kB; lsn=0/50F3C7B0, redo lsn=0/50F3C778
+2026-11-29 16:55:50.812 GMT [14056] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:55:50.812 GMT [14056] FATAL:  database "sdfcbq" does not exist
+2026-11-29 16:58:19.284 GMT [15764] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 16:58:19.284 GMT [15764] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:00:22.166 GMT [9516] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:00:22.166 GMT [9516] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:02:35.238 GMT [8948] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:02:35.238 GMT [8948] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:04:36.787 GMT [15876] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:04:36.788 GMT [15876] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:07:06.623 GMT [9844] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:07:06.623 GMT [9844] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:09:09.534 GMT [7264] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:09:09.534 GMT [7264] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:11:34.726 GMT [16100] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:11:34.727 GMT [16100] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:13:44.434 GMT [7792] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:13:44.434 GMT [7792] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:15:46.647 GMT [6004] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:15:46.647 GMT [6004] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:18:16.314 GMT [6016] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:18:16.314 GMT [6016] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:20:24.549 GMT [12308] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:20:24.549 GMT [12308] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:21:13.817 GMT [14312] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:22:46.346 GMT [6696] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:22:46.346 GMT [6696] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:24:48.065 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 17:24:48.838 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.736 s, sync=0.018 s, total=0.774 s; sync files=10, longest=0.005 s, average=0.002 s; distance=31 kB, estimate=63 kB; lsn=0/50F44640, redo lsn=0/50F44608
+2026-11-29 17:25:14.589 GMT [3164] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:25:14.590 GMT [3164] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:27:25.411 GMT [8024] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:27:25.462 GMT [14660] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:27:35.385 GMT [6036] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:27:35.940 GMT [13384] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:27:40.729 GMT [6952] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:27:40.730 GMT [6952] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:29:48.834 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 17:29:50.661 GMT [9228] LOG:  checkpoint complete: wrote 17 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.769 s, sync=0.033 s, total=1.828 s; sync files=16, longest=0.005 s, average=0.003 s; distance=43 kB, estimate=61 kB; lsn=0/50F4F2F0, redo lsn=0/50F4F2B8
+2026-11-29 17:30:09.386 GMT [12444] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:30:09.386 GMT [12444] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:32:10.416 GMT [7440] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:32:10.416 GMT [7440] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:34:27.919 GMT [2400] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:34:27.919 GMT [2400] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:36:48.434 GMT [8104] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:36:48.435 GMT [8104] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:38:54.657 GMT [14464] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:38:54.658 GMT [14464] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:40:55.831 GMT [10436] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:40:55.831 GMT [10436] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:43:25.377 GMT [840] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:43:25.377 GMT [840] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:45:43.151 GMT [10928] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:45:43.152 GMT [10928] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:48:05.976 GMT [12416] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:48:05.976 GMT [12416] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:50:14.948 GMT [12800] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:50:14.948 GMT [12800] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:51:20.523 GMT [1476] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:51:45.728 GMT [13896] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:52:31.291 GMT [13108] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:52:31.292 GMT [13108] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:54:38.469 GMT [13392] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:54:38.469 GMT [13392] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:54:48.713 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 17:54:51.217 GMT [9228] LOG:  checkpoint complete: wrote 26 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.447 s, sync=0.039 s, total=2.504 s; sync files=19, longest=0.007 s, average=0.003 s; distance=113 kB, estimate=113 kB; lsn=0/50F6BAE0, redo lsn=0/50F6BAA8
+2026-11-29 17:56:56.642 GMT [14216] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:56:56.643 GMT [14216] FATAL:  database "sdfcbq" does not exist
+2026-11-29 17:59:06.236 GMT [13224] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 17:59:06.237 GMT [13224] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:01:10.455 GMT [3556] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:01:10.455 GMT [3556] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:03:27.255 GMT [15320] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:03:27.255 GMT [15320] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:05:43.597 GMT [9576] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:05:43.597 GMT [9576] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:07:54.740 GMT [3704] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:07:54.741 GMT [3704] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:10:13.013 GMT [10852] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:10:13.013 GMT [10852] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:12:41.564 GMT [15172] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:12:41.564 GMT [15172] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:15:05.825 GMT [11708] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:15:05.825 GMT [11708] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:17:23.719 GMT [15400] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:17:23.719 GMT [15400] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:19:30.185 GMT [5580] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:19:30.185 GMT [5580] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:21:14.344 GMT [8284] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:21:41.703 GMT [13680] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:21:41.704 GMT [13680] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:23:45.947 GMT [9180] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:23:45.947 GMT [9180] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:24:48.266 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 18:24:49.063 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.754 s, sync=0.018 s, total=0.798 s; sync files=10, longest=0.005 s, average=0.002 s; distance=32 kB, estimate=105 kB; lsn=0/50F73D80, redo lsn=0/50F73D48
+2026-11-29 18:26:03.431 GMT [15776] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:26:03.431 GMT [15776] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:28:21.679 GMT [12652] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:28:21.679 GMT [12652] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:30:36.665 GMT [1180] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:30:36.666 GMT [1180] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:32:13.933 GMT [14464] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:32:51.917 GMT [15744] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:32:51.917 GMT [15744] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:34:48.070 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 18:34:50.495 GMT [9228] LOG:  checkpoint complete: wrote 26 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.379 s, sync=0.029 s, total=2.425 s; sync files=17, longest=0.003 s, average=0.002 s; distance=115 kB, estimate=115 kB; lsn=0/50F90D70, redo lsn=0/50F90D38
+2026-11-29 18:35:18.248 GMT [14072] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:35:18.248 GMT [14072] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:37:32.262 GMT [1572] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:37:32.262 GMT [1572] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:39:48.047 GMT [14692] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:39:48.048 GMT [14692] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:42:07.830 GMT [13944] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:42:07.830 GMT [13944] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:44:16.831 GMT [11868] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:44:16.831 GMT [11868] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:46:32.314 GMT [4368] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:46:32.315 GMT [4368] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:48:47.491 GMT [13888] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:48:47.491 GMT [13888] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:50:52.541 GMT [11628] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:50:52.541 GMT [11628] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:50:55.507 GMT [8236] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:51:45.849 GMT [14036] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:53:06.012 GMT [4340] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:53:06.013 GMT [4340] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:54:48.542 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 18:54:54.320 GMT [9228] LOG:  checkpoint complete: wrote 56 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.697 s, sync=0.056 s, total=5.779 s; sync files=28, longest=0.005 s, average=0.002 s; distance=288 kB, estimate=288 kB; lsn=0/50FD9078, redo lsn=0/50FD9040
+2026-11-29 18:55:18.028 GMT [12404] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:55:18.029 GMT [12404] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:55:51.974 GMT [7660] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:55:52.030 GMT [14616] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:56:17.872 GMT [14704] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:57:19.513 GMT [13940] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:57:19.513 GMT [13940] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:59:35.988 GMT [11252] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 18:59:35.988 GMT [11252] FATAL:  database "sdfcbq" does not exist
+2026-11-29 18:59:48.338 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 18:59:50.024 GMT [9228] LOG:  checkpoint complete: wrote 16 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.637 s, sync=0.032 s, total=1.687 s; sync files=15, longest=0.005 s, average=0.003 s; distance=37 kB, estimate=263 kB; lsn=0/50FE2728, redo lsn=0/50FE26F0
+2026-11-29 19:01:39.045 GMT [15712] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:01:39.045 GMT [15712] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:02:57.371 GMT [4348] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:03:50.241 GMT [11980] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:03:50.241 GMT [11980] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:04:48.028 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 19:04:48.810 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.741 s, sync=0.024 s, total=0.782 s; sync files=10, longest=0.004 s, average=0.003 s; distance=29 kB, estimate=240 kB; lsn=0/50FE9F20, redo lsn=0/50FE9EE8
+2026-11-29 19:06:14.051 GMT [12340] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:06:14.051 GMT [12340] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:08:39.413 GMT [15764] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:08:39.413 GMT [15764] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:10:42.585 GMT [14516] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:10:42.585 GMT [14516] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:12:59.226 GMT [7564] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:12:59.226 GMT [7564] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:14:48.834 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 19:14:49.733 GMT [9228] LOG:  checkpoint complete: wrote 11 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.866 s, sync=0.016 s, total=0.899 s; sync files=10, longest=0.003 s, average=0.002 s; distance=39 kB, estimate=220 kB; lsn=0/50FF3C60, redo lsn=0/50FF3C28
+2026-11-29 19:15:23.962 GMT [13992] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:15:23.963 GMT [13992] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:17:40.638 GMT [5964] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:17:40.639 GMT [5964] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:20:10.285 GMT [15568] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:20:10.285 GMT [15568] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:21:14.936 GMT [10332] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:22:15.746 GMT [14652] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:22:25.985 GMT [12824] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:22:25.986 GMT [12824] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:24:36.568 GMT [15984] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:24:36.569 GMT [15984] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:24:48.747 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 19:24:51.130 GMT [9228] LOG:  checkpoint complete: wrote 25 buffers (0.2%); 0 WAL file(s) added, 1 removed, 0 recycled; write=2.335 s, sync=0.026 s, total=2.383 s; sync files=14, longest=0.003 s, average=0.002 s; distance=124 kB, estimate=210 kB; lsn=0/51012F78, redo lsn=0/51012F40
+2026-11-29 19:27:04.615 GMT [12528] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:27:04.615 GMT [12528] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:29:10.075 GMT [12320] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:29:10.075 GMT [12320] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:31:31.274 GMT [2812] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:31:31.275 GMT [2812] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:33:49.619 GMT [5752] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:33:49.619 GMT [5752] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:36:17.384 GMT [2240] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:36:17.385 GMT [2240] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:38:34.264 GMT [13108] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:38:34.264 GMT [13108] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:40:38.271 GMT [13208] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:40:38.271 GMT [13208] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:42:40.328 GMT [12656] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:42:40.329 GMT [12656] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:44:54.302 GMT [13868] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:44:54.302 GMT [13868] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:47:11.686 GMT [12524] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:47:11.687 GMT [12524] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:49:37.737 GMT [8908] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:49:37.737 GMT [8908] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:51:21.054 GMT [15548] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:51:45.316 GMT [13840] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:51:45.316 GMT [13840] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:51:46.334 GMT [5208] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:54:10.619 GMT [13112] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:54:10.619 GMT [13112] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:54:48.192 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 19:54:49.944 GMT [9228] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.645 s, sync=0.045 s, total=1.752 s; sync files=18, longest=0.014 s, average=0.003 s; distance=77 kB, estimate=197 kB; lsn=0/510264D0, redo lsn=0/51026498
+2026-11-29 19:56:31.855 GMT [15076] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:56:31.855 GMT [15076] FATAL:  database "sdfcbq" does not exist
+2026-11-29 19:58:46.283 GMT [9232] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 19:58:46.283 GMT [9232] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:01:03.391 GMT [236] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:01:03.391 GMT [236] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:03:20.404 GMT [7852] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:03:20.405 GMT [7852] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:05:42.034 GMT [4024] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:05:42.034 GMT [4024] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:08:06.565 GMT [5480] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:08:06.565 GMT [5480] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:10:24.489 GMT [11980] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:10:24.489 GMT [11980] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:12:30.946 GMT [5180] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:12:30.946 GMT [5180] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:14:54.777 GMT [6704] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:14:54.777 GMT [6704] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:17:14.210 GMT [3536] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:17:14.210 GMT [3536] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:18:03.871 GMT [10028] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:18:03.927 GMT [4228] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:18:28.455 GMT [12572] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:18:28.474 GMT [12700] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:19:24.943 GMT [13272] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:19:24.943 GMT [13272] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:19:48.992 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 20:19:50.656 GMT [9228] LOG:  checkpoint complete: wrote 16 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.605 s, sync=0.035 s, total=1.665 s; sync files=16, longest=0.004 s, average=0.003 s; distance=32 kB, estimate=180 kB; lsn=0/5102E558, redo lsn=0/5102E520
+2026-11-29 20:21:15.881 GMT [11840] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:21:52.283 GMT [11632] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:21:52.283 GMT [11632] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:24:18.301 GMT [1572] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:24:18.302 GMT [1572] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:24:48.652 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 20:24:49.473 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.766 s, sync=0.039 s, total=0.821 s; sync files=10, longest=0.024 s, average=0.004 s; distance=27 kB, estimate=165 kB; lsn=0/51035510, redo lsn=0/510354D8
+2026-11-29 20:26:46.085 GMT [3880] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:26:46.085 GMT [3880] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:28:48.671 GMT [15012] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:28:48.672 GMT [15012] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:31:10.764 GMT [13608] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:31:10.765 GMT [13608] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:33:29.693 GMT [3688] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:33:29.694 GMT [3688] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:35:39.907 GMT [6028] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:35:39.907 GMT [6028] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:38:08.009 GMT [10316] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:38:08.009 GMT [10316] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:40:11.265 GMT [11548] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:40:11.266 GMT [11548] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:42:22.060 GMT [11840] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:42:22.061 GMT [11840] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:44:27.265 GMT [15888] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:44:27.265 GMT [15888] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:46:37.832 GMT [16180] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:46:37.832 GMT [16180] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:49:07.577 GMT [4468] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:49:07.577 GMT [4468] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:51:21.140 GMT [15076] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:51:30.583 GMT [2280] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:51:30.583 GMT [2280] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:51:46.435 GMT [13400] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:53:32.649 GMT [2628] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:53:32.649 GMT [2628] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:54:48.518 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 20:54:54.034 GMT [9228] LOG:  checkpoint complete: wrote 54 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.417 s, sync=0.082 s, total=5.516 s; sync files=42, longest=0.003 s, average=0.002 s; distance=202 kB, estimate=202 kB; lsn=0/510680A0, redo lsn=0/51068068
+2026-11-29 20:55:55.960 GMT [3132] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:55:55.960 GMT [3132] FATAL:  database "sdfcbq" does not exist
+2026-11-29 20:58:15.210 GMT [2136] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 20:58:15.210 GMT [2136] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:00:24.967 GMT [9632] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:00:24.967 GMT [9632] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:02:40.702 GMT [14416] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:02:40.702 GMT [14416] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:05:07.196 GMT [15016] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:05:07.196 GMT [15016] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:07:11.331 GMT [15772] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:07:11.331 GMT [15772] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:09:23.112 GMT [2656] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:09:23.112 GMT [2656] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:11:41.553 GMT [7796] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:11:41.554 GMT [7796] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:14:01.172 GMT [3212] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:14:01.172 GMT [3212] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:16:25.537 GMT [16248] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:16:25.538 GMT [16248] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:18:53.198 GMT [1284] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:18:53.198 GMT [1284] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:21:08.482 GMT [9336] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:21:08.482 GMT [9336] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:21:15.979 GMT [9600] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:21:16.711 GMT [16108] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:23:27.404 GMT [16052] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:23:27.405 GMT [16052] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:24:48.088 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 21:24:51.610 GMT [9228] LOG:  checkpoint complete: wrote 35 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.422 s, sync=0.078 s, total=3.523 s; sync files=32, longest=0.020 s, average=0.003 s; distance=95 kB, estimate=192 kB; lsn=0/5107FE98, redo lsn=0/5107FE60
+2026-11-29 21:25:47.938 GMT [15460] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:25:47.938 GMT [15460] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:28:12.905 GMT [4480] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:28:12.906 GMT [4480] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:30:34.859 GMT [3168] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:30:34.860 GMT [3168] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:32:40.532 GMT [15384] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:32:40.532 GMT [15384] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:34:54.881 GMT [2496] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:34:54.881 GMT [2496] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:37:17.852 GMT [9456] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:37:17.852 GMT [9456] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:39:43.918 GMT [15732] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:39:43.918 GMT [15732] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:41:29.405 GMT [14228] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:41:29.447 GMT [3688] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:41:47.286 GMT [4340] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:41:47.287 GMT [4340] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:41:59.219 GMT [13152] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:43:48.872 GMT [13668] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:43:48.872 GMT [13668] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:44:48.648 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 21:44:50.201 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.496 s, sync=0.032 s, total=1.553 s; sync files=15, longest=0.006 s, average=0.003 s; distance=34 kB, estimate=176 kB; lsn=0/51088878, redo lsn=0/51088840
+2026-11-29 21:45:52.310 GMT [11096] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:45:52.311 GMT [11096] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:48:04.597 GMT [3396] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:48:04.597 GMT [3396] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:50:06.066 GMT [15400] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:50:06.066 GMT [15400] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:51:25.480 GMT [14472] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:51:46.637 GMT [6976] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:52:30.908 GMT [10016] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:52:30.908 GMT [10016] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:54:48.178 GMT [13268] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:54:48.178 GMT [13268] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:54:48.205 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 21:54:50.040 GMT [9228] LOG:  checkpoint complete: wrote 20 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.776 s, sync=0.044 s, total=1.835 s; sync files=19, longest=0.012 s, average=0.003 s; distance=67 kB, estimate=165 kB; lsn=0/51099478, redo lsn=0/51099440
+2026-11-29 21:56:52.653 GMT [3164] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:56:52.653 GMT [3164] FATAL:  database "sdfcbq" does not exist
+2026-11-29 21:59:18.510 GMT [6120] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 21:59:18.510 GMT [6120] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:01:21.984 GMT [2624] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:01:21.985 GMT [2624] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:03:42.879 GMT [840] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:03:42.879 GMT [840] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:06:04.046 GMT [440] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:06:04.046 GMT [440] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:08:26.252 GMT [3528] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:08:26.252 GMT [3528] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:10:36.189 GMT [12848] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:10:36.189 GMT [12848] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:12:38.114 GMT [7648] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:12:38.114 GMT [7648] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:14:56.393 GMT [5008] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:14:56.393 GMT [5008] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:17:14.585 GMT [2600] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:17:14.585 GMT [2600] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:19:41.025 GMT [4572] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:19:41.025 GMT [4572] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:21:17.197 GMT [248] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:21:54.406 GMT [13064] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:21:54.406 GMT [13064] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:24:15.711 GMT [15560] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:24:15.711 GMT [15560] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:24:48.090 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 22:24:49.012 GMT [9228] LOG:  checkpoint complete: wrote 11 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.867 s, sync=0.029 s, total=0.923 s; sync files=11, longest=0.005 s, average=0.003 s; distance=30 kB, estimate=151 kB; lsn=0/510A0D78, redo lsn=0/510A0D40
+2026-11-29 22:26:38.891 GMT [15960] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:26:38.891 GMT [15960] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:29:07.468 GMT [14992] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:29:07.469 GMT [14992] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:31:25.266 GMT [2756] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:31:25.267 GMT [2756] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:33:45.365 GMT [16284] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:33:45.365 GMT [16284] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:36:05.457 GMT [13536] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:36:05.457 GMT [13536] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:36:17.430 GMT [15792] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:38:12.060 GMT [12568] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:38:12.060 GMT [12568] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:39:48.036 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 22:39:48.841 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.768 s, sync=0.017 s, total=0.806 s; sync files=10, longest=0.003 s, average=0.002 s; distance=27 kB, estimate=139 kB; lsn=0/510A7D38, redo lsn=0/510A7D00
+2026-11-29 22:40:25.284 GMT [13252] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:40:25.285 GMT [13252] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:42:46.057 GMT [6952] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:42:46.057 GMT [6952] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:45:13.894 GMT [1312] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:45:13.895 GMT [1312] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:46:59.988 GMT [9652] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:47:00.030 GMT [10032] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:47:21.656 GMT [12272] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:47:36.598 GMT [3844] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:47:36.599 GMT [3844] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:49:48.871 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 22:49:50.424 GMT [9228] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.505 s, sync=0.029 s, total=1.554 s; sync files=15, longest=0.003 s, average=0.002 s; distance=36 kB, estimate=129 kB; lsn=0/510B1030, redo lsn=0/510B0FF8
+2026-11-29 22:49:55.844 GMT [10592] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:49:55.844 GMT [10592] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:51:25.568 GMT [15620] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:51:46.691 GMT [3624] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:52:22.656 GMT [9176] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:52:22.657 GMT [9176] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:54:36.543 GMT [16272] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:54:36.544 GMT [16272] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:54:48.429 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 22:54:50.288 GMT [9228] LOG:  checkpoint complete: wrote 20 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.802 s, sync=0.033 s, total=1.860 s; sync files=18, longest=0.003 s, average=0.002 s; distance=61 kB, estimate=122 kB; lsn=0/510C0478, redo lsn=0/510C0440
+2026-11-29 22:56:44.914 GMT [2656] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:56:44.915 GMT [2656] FATAL:  database "sdfcbq" does not exist
+2026-11-29 22:59:14.633 GMT [15288] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 22:59:14.633 GMT [15288] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:01:17.760 GMT [15596] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:01:17.760 GMT [15596] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:03:18.760 GMT [6020] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:03:18.761 GMT [6020] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:05:20.075 GMT [13284] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:05:20.075 GMT [13284] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:07:29.468 GMT [15224] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:07:29.468 GMT [15224] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:09:48.637 GMT [15004] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:09:48.638 GMT [15004] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:12:13.876 GMT [6948] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:12:13.876 GMT [6948] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:14:29.842 GMT [9872] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:14:29.843 GMT [9872] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:16:59.878 GMT [11808] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:16:59.879 GMT [11808] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:19:26.867 GMT [11520] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:19:26.867 GMT [11520] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:21:17.898 GMT [12436] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:21:54.515 GMT [15172] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:21:54.515 GMT [15172] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:23:58.432 GMT [14212] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:23:58.433 GMT [14212] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:24:48.412 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 23:24:49.202 GMT [9228] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.748 s, sync=0.018 s, total=0.791 s; sync files=10, longest=0.005 s, average=0.002 s; distance=32 kB, estimate=113 kB; lsn=0/510C8530, redo lsn=0/510C84F8
+2026-11-29 23:26:03.293 GMT [9552] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:26:03.293 GMT [9552] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:28:19.998 GMT [5580] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:28:19.998 GMT [5580] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:30:27.520 GMT [15288] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:30:27.520 GMT [15288] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:32:29.599 GMT [15688] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:32:29.599 GMT [15688] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:34:32.191 GMT [12688] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:34:32.191 GMT [12688] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:37:01.465 GMT [13756] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:37:01.465 GMT [13756] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:39:29.803 GMT [10684] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:39:29.803 GMT [10684] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:41:41.431 GMT [13108] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:41:41.431 GMT [13108] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:43:48.029 GMT [10576] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:43:48.029 GMT [10576] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:46:00.835 GMT [10752] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:46:00.835 GMT [10752] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:48:05.972 GMT [16072] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:48:05.973 GMT [16072] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:50:13.953 GMT [12528] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:50:13.953 GMT [12528] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:51:25.648 GMT [9688] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:51:46.778 GMT [11708] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:52:34.490 GMT [9872] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:52:34.490 GMT [9872] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:54:39.599 GMT [13772] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:54:39.599 GMT [13772] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:54:48.389 GMT [9228] LOG:  checkpoint starting: time
+2026-11-29 23:54:50.476 GMT [9228] LOG:  checkpoint complete: wrote 22 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.031 s, sync=0.038 s, total=2.087 s; sync files=19, longest=0.005 s, average=0.002 s; distance=70 kB, estimate=109 kB; lsn=0/510D9D30, redo lsn=0/510D9CF8
+2026-11-29 23:56:51.161 GMT [12232] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:56:51.161 GMT [12232] FATAL:  database "sdfcbq" does not exist
+2026-11-29 23:58:51.455 GMT [8988] LOG:  could not open file "C:/pgmain/pg_ident.conf": No such file or directory
+2026-11-29 23:58:51.455 GMT [8988] FATAL:  database "sdfcbq" does not exist

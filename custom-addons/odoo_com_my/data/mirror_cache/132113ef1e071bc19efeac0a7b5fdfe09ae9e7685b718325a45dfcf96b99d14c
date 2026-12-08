@@ -39,49 +39,49 @@
             
         <meta name="twitter:card" content="summary_large_image"/>
         
-        <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8069/ar/app/accounting"/>
-        <link rel="alternate" hreflang="ca" href="http://127.0.0.1:8069/ca_ES/app/accounting"/>
-        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8069/zh_CN/app/accounting"/>
-        <link rel="alternate" hreflang="zh-tw" href="http://127.0.0.1:8069/zh_TW/app/accounting"/>
-        <link rel="alternate" hreflang="cs" href="http://127.0.0.1:8069/cs_CZ/app/accounting"/>
-        <link rel="alternate" hreflang="da" href="http://127.0.0.1:8069/da_DK/app/accounting"/>
-        <link rel="alternate" hreflang="nl" href="http://127.0.0.1:8069/nl_NL/app/accounting"/>
-        <link rel="alternate" hreflang="en" href="http://127.0.0.1:8069/app/accounting"/>
-        <link rel="alternate" hreflang="fi" href="http://127.0.0.1:8069/fi_FI/app/accounting"/>
-        <link rel="alternate" hreflang="fr" href="http://127.0.0.1:8069/fr_FR/app/accounting"/>
-        <link rel="alternate" hreflang="de" href="http://127.0.0.1:8069/de_DE/app/accounting"/>
-        <link rel="alternate" hreflang="hi" href="http://127.0.0.1:8069/hi_IN/app/accounting"/>
-        <link rel="alternate" hreflang="id" href="http://127.0.0.1:8069/id_ID/app/accounting"/>
-        <link rel="alternate" hreflang="it" href="http://127.0.0.1:8069/it_IT/app/accounting"/>
-        <link rel="alternate" hreflang="ja" href="http://127.0.0.1:8069/ja_JP/app/accounting"/>
-        <link rel="alternate" hreflang="ko" href="http://127.0.0.1:8069/ko_KR/app/accounting"/>
-        <link rel="alternate" hreflang="lt" href="http://127.0.0.1:8069/lt_LT/app/accounting"/>
-        <link rel="alternate" hreflang="pl" href="http://127.0.0.1:8069/pl_PL/app/accounting"/>
-        <link rel="alternate" hreflang="pt" href="http://127.0.0.1:8069/pt_BR/app/accounting"/>
-        <link rel="alternate" hreflang="pt-pt" href="http://127.0.0.1:8069/pt_PT/app/accounting"/>
-        <link rel="alternate" hreflang="ro" href="http://127.0.0.1:8069/ro_RO/app/accounting"/>
-        <link rel="alternate" hreflang="ru" href="http://127.0.0.1:8069/ru_RU/app/accounting"/>
-        <link rel="alternate" hreflang="sk" href="http://127.0.0.1:8069/sk_SK/app/accounting"/>
-        <link rel="alternate" hreflang="sl" href="http://127.0.0.1:8069/sl_SI/app/accounting"/>
-        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8069/es/app/accounting"/>
-        <link rel="alternate" hreflang="es-es" href="http://127.0.0.1:8069/es_ES/app/accounting"/>
-        <link rel="alternate" hreflang="sv" href="http://127.0.0.1:8069/sv_SE/app/accounting"/>
-        <link rel="alternate" hreflang="th" href="http://127.0.0.1:8069/th_TH/app/accounting"/>
-        <link rel="alternate" hreflang="tr" href="http://127.0.0.1:8069/tr_TR/app/accounting"/>
-        <link rel="alternate" hreflang="uk" href="http://127.0.0.1:8069/uk_UA/app/accounting"/>
-        <link rel="alternate" hreflang="vi" href="http://127.0.0.1:8069/vi_VN/app/accounting"/>
-        <link rel="alternate" hreflang="x-default" href="http://127.0.0.1:8069/app/accounting"/>
-        <link rel="canonical" href="http://127.0.0.1:8069/app/accounting"/>
+        <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8090/ar/app/accounting"/>
+        <link rel="alternate" hreflang="ca" href="http://127.0.0.1:8090/ca_ES/app/accounting"/>
+        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8090/zh_CN/app/accounting"/>
+        <link rel="alternate" hreflang="zh-tw" href="http://127.0.0.1:8090/zh_TW/app/accounting"/>
+        <link rel="alternate" hreflang="cs" href="http://127.0.0.1:8090/cs_CZ/app/accounting"/>
+        <link rel="alternate" hreflang="da" href="http://127.0.0.1:8090/da_DK/app/accounting"/>
+        <link rel="alternate" hreflang="nl" href="http://127.0.0.1:8090/nl_NL/app/accounting"/>
+        <link rel="alternate" hreflang="en" href="http://127.0.0.1:8090/app/accounting"/>
+        <link rel="alternate" hreflang="fi" href="http://127.0.0.1:8090/fi_FI/app/accounting"/>
+        <link rel="alternate" hreflang="fr" href="http://127.0.0.1:8090/fr_FR/app/accounting"/>
+        <link rel="alternate" hreflang="de" href="http://127.0.0.1:8090/de_DE/app/accounting"/>
+        <link rel="alternate" hreflang="hi" href="http://127.0.0.1:8090/hi_IN/app/accounting"/>
+        <link rel="alternate" hreflang="id" href="http://127.0.0.1:8090/id_ID/app/accounting"/>
+        <link rel="alternate" hreflang="it" href="http://127.0.0.1:8090/it_IT/app/accounting"/>
+        <link rel="alternate" hreflang="ja" href="http://127.0.0.1:8090/ja_JP/app/accounting"/>
+        <link rel="alternate" hreflang="ko" href="http://127.0.0.1:8090/ko_KR/app/accounting"/>
+        <link rel="alternate" hreflang="lt" href="http://127.0.0.1:8090/lt_LT/app/accounting"/>
+        <link rel="alternate" hreflang="pl" href="http://127.0.0.1:8090/pl_PL/app/accounting"/>
+        <link rel="alternate" hreflang="pt" href="http://127.0.0.1:8090/pt_BR/app/accounting"/>
+        <link rel="alternate" hreflang="pt-pt" href="http://127.0.0.1:8090/pt_PT/app/accounting"/>
+        <link rel="alternate" hreflang="ro" href="http://127.0.0.1:8090/ro_RO/app/accounting"/>
+        <link rel="alternate" hreflang="ru" href="http://127.0.0.1:8090/ru_RU/app/accounting"/>
+        <link rel="alternate" hreflang="sk" href="http://127.0.0.1:8090/sk_SK/app/accounting"/>
+        <link rel="alternate" hreflang="sl" href="http://127.0.0.1:8090/sl_SI/app/accounting"/>
+        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8090/es/app/accounting"/>
+        <link rel="alternate" hreflang="es-es" href="http://127.0.0.1:8090/es_ES/app/accounting"/>
+        <link rel="alternate" hreflang="sv" href="http://127.0.0.1:8090/sv_SE/app/accounting"/>
+        <link rel="alternate" hreflang="th" href="http://127.0.0.1:8090/th_TH/app/accounting"/>
+        <link rel="alternate" hreflang="tr" href="http://127.0.0.1:8090/tr_TR/app/accounting"/>
+        <link rel="alternate" hreflang="uk" href="http://127.0.0.1:8090/uk_UA/app/accounting"/>
+        <link rel="alternate" hreflang="vi" href="http://127.0.0.1:8090/vi_VN/app/accounting"/>
+        <link rel="alternate" hreflang="x-default" href="http://127.0.0.1:8090/app/accounting"/>
+        <link rel="canonical" href="http://127.0.0.1:8090/app/accounting"/>
         
         <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin=""/>
-        <link rel="apple-touch-icon" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
+        <link rel="apple-touch-icon" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
         <title>Best accounting software | Odoo</title>
-        <link type="image/x-icon" rel="shortcut icon" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
-                <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F8fb6908%2Fsocial_push_notifications.assets_push_notifications.min.css"/>
-        <link rel="preload" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F0f8a7f3%2Fweb.fontawesome.min.woff2" as="font" crossorigin=""/>
-        <link rel="preload" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2Fef84e3c%2Fweb.odoo_ui_icons.min.woff2" as="font" crossorigin=""/>
-        <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F00d8416%2Fweb.assets_frontend.min.css"/>
-        <script type="text/javascript" src="http://127.0.0.1:8069/odoo_com_my/static/src/js/livechat_cors_shim.js"></script>
+        <link type="image/x-icon" rel="shortcut icon" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
+                <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F8fb6908%2Fsocial_push_notifications.assets_push_notifications.min.css"/>
+        <link rel="preload" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F0f8a7f3%2Fweb.fontawesome.min.woff2" as="font" crossorigin=""/>
+        <link rel="preload" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2Fef84e3c%2Fweb.odoo_ui_icons.min.woff2" as="font" crossorigin=""/>
+        <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F00d8416%2Fweb.assets_frontend.min.css"/>
+        <script type="text/javascript" src="http://127.0.0.1:8090/odoo_com_my/static/src/js/livechat_cors_shim.js"></script>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
                 csrf_token: 'ee5e463ac54d862e02be65c61b4be4eac4409b58o1827599867',
@@ -95,9 +95,9 @@
                 document.cookie = `tz=${userTZ}; path=/`;
             }
         </script>
-        <script type="text/javascript" defer="defer" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F7adc926%2Fweb.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
-        <script type="text/javascript" data-src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F89ad562%2Fweb.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
-                <script type="text/javascript" data-src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F18f4340%2Fsocial_push_notifications.assets_push_notifications.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F7adc926%2Fweb.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" data-src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F89ad562%2Fweb.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
+                <script type="text/javascript" data-src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F18f4340%2Fsocial_push_notifications.assets_push_notifications.min.js" onerror="__odooAssetError=1"></script>
         
             
             <script type="application/ld+json">{
@@ -159,20 +159,20 @@
             <a class="o_skip_to_content btn btn-primary rounded-0 visually-hidden-focusable position-absolute start-0" href="#wrap">Skip to Content</a>
                 <header id="top" data-anchor="true" data-name="Header" data-extra-items-toggle-aria-label="Extra items button" class="   o_no_autohide_menu o_affix_enabled o_header_fixed o_header_fade_out o_main_header o_not_editable" style=" ">
     <span id="o_fake_header_disclaimer"></span><div class="o_main_header_main top_menu" id="top_menu">
-                <a class="float-start o_logo" href="http://127.0.0.1:8069/"><span class="visually-hidden">Odoo</span></a>
+                <a class="float-start o_logo" href="http://127.0.0.1:8090/"><span class="visually-hidden">Odoo</span></a>
                 <a href="#" role="button" class="o_mobile_menu_toggle d-inline-block d-lg-none">
                     <i class="fa fa-bars" focusable="false"></i><span class="visually-hidden">Menu</span>
                 </a>
                 <ul class="o_header_buttons list-unstyled">
             <li class="o_wsale_my_cart nav-item me-lg-0 d-none">
-                <a href="http://127.0.0.1:8069/shop/cart" class="nav-link px-1" aria-label="Shopping Cart">
+                <a href="http://127.0.0.1:8090/shop/cart" class="nav-link px-1" aria-label="Shopping Cart">
                     <i class="fa fa-shopping-cart"></i><sup class="my_cart_quantity rounded-pill bg-o-color-1 ms-1 py-1 px-2"></sup>
                 </a>
             </li>
             <li class="nav-item o_no_autohide_item">
-                <a href="http://127.0.0.1:8069/web/login" class="nav-link">Sign in</a>
+                <a href="http://127.0.0.1:8090/web/login" class="nav-link">Sign in</a>
             </li>
-        <li class="nav-item o_no_autohide_item"><a class="btn btn-primary btn-sm text-nowrap trial_link" href="http://127.0.0.1:8069/trial?selected_app=accountant">Try it free</a>
+        <li class="nav-item o_no_autohide_item"><a class="btn btn-primary btn-sm text-nowrap trial_link" href="http://127.0.0.1:8090/trial?selected_app=accountant">Try it free</a>
         </li>
                 </ul>
                 <ul class="o_primary_nav">
@@ -188,45 +188,45 @@
                                     <div class="col-lg-3 o_finance_apps o_highlighted">
                                         <div class="o_nav_app_family">Finance</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/accounting">Accounting</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/invoicing">Invoicing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/expenses">Expenses</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sign">Sign</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/spreadsheet">Spreadsheet</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/esg">ESG</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/accounting">Accounting</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/invoicing">Invoicing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/expenses">Expenses</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/sign">Sign</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/spreadsheet">Spreadsheet</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/esg">ESG</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_sale_apps ">
                                         <div class="o_nav_app_family">Sales</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/crm">CRM</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sales">Sales</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/subscriptions">Subscriptions</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/point-of-sale-shop">POS Shop</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/point-of-sale-restaurant">POS Restaurant</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/rental">Rental</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/crm">CRM</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/sales">Sales</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/subscriptions">Subscriptions</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/point-of-sale-shop">POS Shop</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/point-of-sale-restaurant">POS Restaurant</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/rental">Rental</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_website_apps ">
                                         <div class="o_nav_app_family">Websites</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/website">Website Builder</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/ecommerce">eCommerce</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/events">Events</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/blog">Blog</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/elearning">eLearning</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/forum">Forum</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/website">Website Builder</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/ecommerce">eCommerce</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/events">Events</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/blog">Blog</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/elearning">eLearning</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/forum">Forum</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_inventory_apps ">
                                         <div class="o_nav_app_family">Supply Chain</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/inventory">Inventory</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/manufacturing">Manufacturing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/maintenance">Maintenance</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/plm">PLM</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/quality">Quality</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/purchase">Purchase</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/inventory">Inventory</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/manufacturing">Manufacturing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/maintenance">Maintenance</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/plm">PLM</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/quality">Quality</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/purchase">Purchase</a></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -234,52 +234,52 @@
                                     <div class="col-lg-3 o_hr_apps ">
                                         <div class="o_nav_app_family">Human Resources</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/employees">Employees</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/payroll">Payroll</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/recruitment">Recruitment</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/time-off">Time Off</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/appraisals">Appraisals</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/fleet">Fleet</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/employees">Employees</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/payroll">Payroll</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/recruitment">Recruitment</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/time-off">Time Off</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/appraisals">Appraisals</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/fleet">Fleet</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_marketing_apps ">
                                         <div class="o_nav_app_family">Marketing</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/social-marketing">Social Marketing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/email-marketing">Email Marketing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sms-marketing">SMS Marketing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/marketing-automation">Marketing Automation</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/whatsapp">WhatsApp</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/surveys">Surveys</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/social-marketing">Social Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/email-marketing">Email Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/sms-marketing">SMS Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/marketing-automation">Marketing Automation</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/whatsapp">WhatsApp</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/surveys">Surveys</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_services_apps ">
                                         <div class="o_nav_app_family">Services</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/project">Project</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/timesheet">Timesheets</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/planning">Planning</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/appointments">Appointments</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/live-chat">Live Chat</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/helpdesk">Helpdesk</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/project">Project</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/timesheet">Timesheets</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/planning">Planning</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/appointments">Appointments</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/live-chat">Live Chat</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/helpdesk">Helpdesk</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_productivity_apps ">
                                         <div class="o_nav_app_family">Productivity</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/artificial-intelligence">Artificial Intelligence</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/discuss">Discuss</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/voip">Phone</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/iot">IoT</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/documents">Documents</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/knowledge">Knowledge</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/artificial-intelligence">Artificial Intelligence</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/discuss">Discuss</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/voip">Phone</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/iot">IoT</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/documents">Documents</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/knowledge">Knowledge</a></li>
                                         </ul>
                                     </div>
                                 </div>
                             </div>
                             <span class="o_store_link d-md-flex justify-content-md-center">
                                 <a class="mx-md-3 px-3 dropdown-item" href="https://apps.odoo.com/apps/modules"><i class="fa fa-cube fa-fw me-2"></i>Third party apps</a>
-                                <a class="mx-md-3 px-3 dropdown-item" href="http://127.0.0.1:8069/app/studio"><i class="fa fa-pencil fa-fw me-2"></i>Odoo Studio</a>
+                                <a class="mx-md-3 px-3 dropdown-item" href="http://127.0.0.1:8090/app/studio"><i class="fa fa-pencil fa-fw me-2"></i>Odoo Studio</a>
                                 <a href="https://www.odoo.sh" class="mx-md-3 px-3"><i class="fa fa-cloud fa-fw me-2"></i>Odoo Cloud Platform</a>
                             </span>
                         </div>
@@ -289,25 +289,25 @@
                         <span class="border-end border-default me-lg-2 d-none d-lg-inline"></span>
 
     <li role="presentation" class="nav-item ">
-                    <a role="menuitem" href="http://127.0.0.1:8069/app/accounting" class="nav-link active">
+                    <a role="menuitem" href="http://127.0.0.1:8090/app/accounting" class="nav-link active">
                     <span>Overview</span>
                     </a>
             </li>
 
     <li role="presentation" class="nav-item ">
-                    <a role="menuitem" href="http://127.0.0.1:8069/app/accounting-features" class="nav-link ">
+                    <a role="menuitem" href="http://127.0.0.1:8090/app/accounting-features" class="nav-link ">
                     <span>Features</span>
                     </a>
             </li>
 
     <li role="presentation" class="nav-item ">
-                    <a role="menuitem" href="http://127.0.0.1:8069/app/invoice-automation" class="nav-link ">
+                    <a role="menuitem" href="http://127.0.0.1:8090/app/invoice-automation" class="nav-link ">
                     <span>Automation</span>
                     </a>
             </li>
 
     <li role="presentation" class="nav-item ">
-                    <a role="menuitem" href="http://127.0.0.1:8069/accounting-firms" class="nav-link ">
+                    <a role="menuitem" href="http://127.0.0.1:8090/accounting-firms" class="nav-link ">
                     <span>Find an Accountant</span>
                     </a>
             </li>
@@ -326,7 +326,7 @@
                                 <div class="row justify-content-center">
                                     <div class="col-xl-10">
                                         <p class="lead mb-5"><strong>Imagine one AI-native Accounting platform</strong> for all your financial operations, from reconciliation and expenses to tax returns and real-time reporting. Fast, complete, and simple.</p>
-                                        <a class="btn btn-lg btn-primary mb-2 me-3" href="http://127.0.0.1:8069/trial?selected_app=accountant">Start now - It's free</a>
+                                        <a class="btn btn-lg btn-primary mb-2 me-3" href="http://127.0.0.1:8090/trial?selected_app=accountant">Start now - It's free</a>
                 <div class="o_schedule_demo ">
                     
                         <div class="dropdown">
@@ -335,37 +335,37 @@
                             </a>
                             <ul class="dropdown-menu">
                                     <li>
-                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8069/appointment/micro-business-1-5-employees-7440">
+                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8090/appointment/micro-business-1-5-employees-7440">
                                             Micro Business (1-5 employees)
                                         <span class="visually-hidden"> (Open in new tab)</span></a>
                                     </li>
                                     <li>
-                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8069/appointment/small-business-6-50-employees-181">
+                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8090/appointment/small-business-6-50-employees-181">
                                             Small Business (6-50 employees)
                                         <span class="visually-hidden"> (Open in new tab)</span></a>
                                     </li>
                                     <li>
-                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8069/appointment/midsized-company-51-250-employees-6865">
+                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8090/appointment/midsized-company-51-250-employees-6865">
                                             Midsized company (51-250 employees)
                                         <span class="visually-hidden"> (Open in new tab)</span></a>
                                     </li>
                                     <li>
-                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8069/appointment/micro-entreprise-1-5-employes-francais-10498">
+                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8090/appointment/micro-entreprise-1-5-employes-francais-10498">
                                             Micro entreprise (1-5 employés) - Français
                                         <span class="visually-hidden"> (Open in new tab)</span></a>
                                     </li>
                                     <li>
-                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8069/appointment/petite-entreprise-6-50-employes-francais-1481">
+                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8090/appointment/petite-entreprise-6-50-employes-francais-1481">
                                             Petite entreprise (6-50 employés) - Français
                                         <span class="visually-hidden"> (Open in new tab)</span></a>
                                     </li>
                                     <li>
-                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8069/appointment/empresas-pequenas-50-empleados-espanol-7511">
+                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8090/appointment/empresas-pequenas-50-empleados-espanol-7511">
                                             Empresas Pequeñas (&lt;50 empleados) - Español 
                                         <span class="visually-hidden"> (Open in new tab)</span></a>
                                     </li>
                                     <li>
-                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8069/appointment/large-company-250-employees-1113">
+                                        <a class="dropdown-item fs-6 px-4 py-2" target="_blank" href="http://127.0.0.1:8090/appointment/large-company-250-employees-1113">
                                             Large company (250+ employees)
                                         <span class="visually-hidden"> (Open in new tab)</span></a>
                                     </li>
@@ -389,7 +389,7 @@
                                         <div class="s_panel_video position-relative" data-video-id="QGcpONNTdYM">
                                             <a href="#" class="btn_video_play d-block" aria-label="Play video" title="Play video">
                                                 <i class="x_wd_icon x_wd_video_play_icon top-50 start-50" data-wd-icon="play" data-wd-icon-color="o-color-6" data-wd-icon-size="2" aria-hidden="true"></i>
-                                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-hero-image.webp" class="img-thumbnail" alt="Accounting Dashboard" loading="lazy"/>
+                                                <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-hero-image.webp" class="img-thumbnail" alt="Accounting Dashboard" loading="lazy"/>
                                             </a>
                                         </div>
                                     </div>
@@ -399,12 +399,12 @@
 
                         
         <div class="s_wd_persona position-relative mx-auto mt-n4">
-            <img class="s_wd_persona_bg" alt="" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_persona%2Fbg_green.svg" loading="lazy"/>
+            <img class="s_wd_persona_bg" alt="" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_persona%2Fbg_green.svg" loading="lazy"/>
             <div class="position-relative bg-white rounded rounded-pill-md shadow p-3 px-md-5"><i>
                             Looking for our simplified
-                            <a href="http://127.0.0.1:8069/app/invoicing" class="text-decoration-underline">Invoicing</a> app?
+                            <a href="http://127.0.0.1:8090/app/invoicing" class="text-decoration-underline">Invoicing</a> app?
                         </i></div>
-            <img alt="" class="s_wd_persona_icon" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_persona%2Fbob.png" loading="lazy"/>
+            <img alt="" class="s_wd_persona_icon" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_persona%2Fbob.png" loading="lazy"/>
         </div>
 
                         
@@ -416,7 +416,7 @@
                                         <div class="s_panel_video position-relative" data-video-id="5S-1uDGD4GA">
                                             <a href="#" class="btn_video_play d-block" aria-label="Play video" title="Play video">
                                                 <i class="x_wd_icon x_wd_video_play_icon top-50 start-50" data-wd-icon="play" data-wd-icon-color="o-color-6" data-wd-icon-size="2" aria-hidden="true"></i>
-                                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-vendor-bill.webp" class="img-thumbnail" alt="Vendor Bill" loading="lazy"/>
+                                                <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-vendor-bill.webp" class="img-thumbnail" alt="Vendor Bill" loading="lazy"/>
                                             </a>
                                         </div>
                                     </div>
@@ -429,7 +429,7 @@
                                         <p>A snappy interface is a game changer.</p>
                                     </div>
                                     <div class="col-lg-6 pb-4">
-                                        <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fgraphics%2Farrow_circular_down_right.svg" width="100px" class="mx-auto d-none d-lg-block" alt="" loading="lazy"/>
+                                        <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fgraphics%2Farrow_circular_down_right.svg" width="100px" class="mx-auto d-none d-lg-block" alt="" loading="lazy"/>
                                     </div>
                                 </div>
                             </div>
@@ -445,10 +445,10 @@
                                     </div>
                                     <div class="col-lg-10 col-xl-9 offset-xl-1 position-relative">
                                         <div class="d-none d-lg-flex align-items-start position-absolute top-0 end-0 w-50 mt-lg-n9  me-n4 me-lg-n8">
-                                            <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Farrow_xl_02.svg" width="100px" class="flip mt-8 me-3" alt="" loading="lazy"/>
-                                            <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-bill-pdf.webp" class="w-75 img-thumbnail" alt="" loading="lazy"/>
+                                            <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Farrow_xl_02.svg" width="100px" class="flip mt-8 me-3" alt="" loading="lazy"/>
+                                            <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-bill-pdf.webp" class="w-75 img-thumbnail" alt="" loading="lazy"/>
                                         </div>
-                                        <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-bill.webp" class="img-thumbnail" alt="" loading="lazy"/>
+                                        <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-bill.webp" class="img-thumbnail" alt="" loading="lazy"/>
                                     </div>
                                 </div>
                             </div>
@@ -460,9 +460,9 @@
                                 <div class="row">
                                     <div class="col-md-10 offset-md-2 col-lg-6 offset-lg-0 x_wd_shape x_wd_shape_re x_wd_shape_middle order-2 order-lg-1 pb-5">
                                         <div class="position-relative w-50">
-                                            <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-mobile-02.webp" class="img-thumbnail position-absolute end-0 me-n10 rotate-10" alt="" loading="lazy"/>
+                                            <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-mobile-02.webp" class="img-thumbnail position-absolute end-0 me-n10 rotate-10" alt="" loading="lazy"/>
                                             <div class="x_wd_corner_highlight_03">
-                                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-mobile-01.webp" class="img-thumbnail" loading="eager" alt=""/>
+                                                <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Faccounting%2Faccounting-mobile-01.webp" class="img-thumbnail" loading="eager" alt=""/>
                                             </div>
                                         </div>
                                     </div>
@@ -472,7 +472,7 @@
                                         <p><strong>Your mobile companion.</strong> Take pictures of your expenses, and let the Artificial Intelligence do the rest!</p>
                                     </div>
                                 </div>
-                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fgraphics%2Farrow_zig_zag_down_right.svg" width="120px" class="mt-3 ms-5" alt="" loading="lazy"/>
+                                <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fgraphics%2Farrow_zig_zag_down_right.svg" width="120px" class="mt-3 ms-5" alt="" loading="lazy"/>
                             </div>
                         </section>
 
@@ -495,7 +495,7 @@
                                             <h5>Bank synchronization</h5>
                                             <p class="mb-0">Never import bank statements manually again. Odoo integrates with 28,000 banks from all around the world!</p>
                                         </div>
-                                        <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Fcrm%2Fseparator.svg" class="w-100 pt-5 pb-5" alt="" loading="lazy"/>
+                                        <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fapps%2Fcrm%2Fseparator.svg" class="w-100 pt-5 pb-5" alt="" loading="lazy"/>
                                         <div class="x_wd_video_animation_step js_wd_video_animation_step">
                                             <h5>Smart AI matching</h5>
                                             <p class="mb-0">95% of the transactions are matched automatically with the financial records.</p>
@@ -503,8 +503,8 @@
                                     </div>
                                     <div class="col-lg-7 x_wd_shape x_wd_shape_rs x_wd_shape_bottom x_wd_shape_ol pb-5">
                                         <video loop="loop" muted="muted" playsinline="playsinline" class="img-thumbnail js_wd_video_animation_player">
-                                            <source src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Fvideos%2Fodoo_com%2Fvideo_accounting.webm" type="video/webm"/>
-                                            <source src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Fvideos%2Fodoo_com%2Fvideo_accounting.mp4" type="video/mp4"/>
+                                            <source src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Fvideos%2Fodoo_com%2Fvideo_accounting.webm" type="video/webm"/>
+                                            <source src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Fvideos%2Fodoo_com%2Fvideo_accounting.mp4" type="video/mp4"/>
                                         </video>
                                     </div>
                                 </div>
@@ -514,11 +514,11 @@
                         
                         <section class="text-center pb-5">
         <div class="s_wd_persona position-relative mx-auto">
-            <img class="s_wd_persona_bg" alt="" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_persona%2Fbg_yellow.svg" loading="lazy"/>
+            <img class="s_wd_persona_bg" alt="" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_persona%2Fbg_yellow.svg" loading="lazy"/>
             <div class="position-relative bg-white rounded rounded-pill-md shadow p-3 px-md-5"><i>Wait! There is more!</i></div>
-            <img alt="" class="s_wd_persona_icon" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_persona%2Fbob.png" loading="lazy"/>
+            <img alt="" class="s_wd_persona_icon" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_persona%2Fbob.png" loading="lazy"/>
         </div>
-                            <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Fgrey_arrow_loop_02.svg" width="160px" class="rotate-30 ms-n10 mt-4" alt="" loading="lazy"/>
+                            <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Fgrey_arrow_loop_02.svg" width="160px" class="rotate-30 ms-n10 mt-4" alt="" loading="lazy"/>
                         </section>
 
                         
@@ -546,7 +546,7 @@
                                                 <i class="x_wd_icon" data-wd-icon="star" data-wd-icon-color="o-color-7" data-wd-icon-size="2" aria-hidden="true"></i>
                                             </div>
                                             <h4 class="s_wd_features_title">Electronic invoicing (EDI)</h4>
-                                            <p>Various EDI file formats are available depending on your company's country. Send and receive electronic invoices in multiple formats and standards, such as Peppol. <a href="http://127.0.0.1:8069/documentation/latest/applications/finance/accounting/customer_invoices/electronic_invoicing.html">List of supported formats</a></p>
+                                            <p>Various EDI file formats are available depending on your company's country. Send and receive electronic invoices in multiple formats and standards, such as Peppol. <a href="http://127.0.0.1:8090/documentation/latest/applications/finance/accounting/customer_invoices/electronic_invoicing.html">List of supported formats</a></p>
                                         </div>
                                     </div>
                                     <div class="col-lg-6 o_animate o_animate_in_children">
@@ -573,9 +573,9 @@
                                         </div>
                                     </div>
                                 </div>
-                                <a href="http://127.0.0.1:8069/app/accounting-features" class="display-5 d-block mt-4">
+                                <a href="http://127.0.0.1:8090/app/accounting-features" class="display-5 d-block mt-4">
                                     See all features
-                                    <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Fsecondary_arrow_sm_03.svg" width="40px" class="align-baseline o_rtl_flip ms-3" alt="" loading="lazy"/>
+                                    <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Fsecondary_arrow_sm_03.svg" width="40px" class="align-baseline o_rtl_flip ms-3" alt="" loading="lazy"/>
                                 </a>
                             </div>
                         </section>
@@ -588,9 +588,9 @@
                 <div class="row g-4">
                     
         <div class="o_app_icon_entry col-lg-6 col-xl-4">
-            <a href="http://127.0.0.1:8069/app/sales" class="x_wd_app_entry x_wd_app_entry_small rounded-1 fw-normal p-3 h-100 d-flex flex-column gap-3">
+            <a href="http://127.0.0.1:8090/app/sales" class="x_wd_app_entry x_wd_app_entry_small rounded-1 fw-normal p-3 h-100 d-flex flex-column gap-3">
                 <div class="d-flex align-items-center gap-3 ">
-                    <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale%2Fstatic%2Fdescription%2Ficon.svg" alt="Odoo Sales icon" class="x_wd_app_entry_icon bg-white rounded-1 shadow-sm p-2" width="68" height="68" loading="lazy"/>
+                    <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale%2Fstatic%2Fdescription%2Ficon.svg" alt="Odoo Sales icon" class="x_wd_app_entry_icon bg-white rounded-1 shadow-sm p-2" width="68" height="68" loading="lazy"/>
                     <div class="flex-grow-1 ">
                         <h5 class="mb-1">Sales</h5>
                         <small class="d-block text-muted">Generate invoices</small>
@@ -599,9 +599,9 @@
             </a>
         </div>
         <div class="o_app_icon_entry col-lg-6 col-xl-4">
-            <a href="http://127.0.0.1:8069/app/purchase" class="x_wd_app_entry x_wd_app_entry_small rounded-1 fw-normal p-3 h-100 d-flex flex-column gap-3">
+            <a href="http://127.0.0.1:8090/app/purchase" class="x_wd_app_entry x_wd_app_entry_small rounded-1 fw-normal p-3 h-100 d-flex flex-column gap-3">
                 <div class="d-flex align-items-center gap-3 ">
-                    <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpurchase%2Fstatic%2Fdescription%2Ficon.svg" alt="Odoo Purchase icon" class="x_wd_app_entry_icon bg-white rounded-1 shadow-sm p-2" width="68" height="68" loading="lazy"/>
+                    <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpurchase%2Fstatic%2Fdescription%2Ficon.svg" alt="Odoo Purchase icon" class="x_wd_app_entry_icon bg-white rounded-1 shadow-sm p-2" width="68" height="68" loading="lazy"/>
                     <div class="flex-grow-1 ">
                         <h5 class="mb-1">Purchase</h5>
                         <small class="d-block text-muted">Control bills</small>
@@ -610,9 +610,9 @@
             </a>
         </div>
         <div class="o_app_icon_entry col-lg-6 col-xl-4">
-            <a href="http://127.0.0.1:8069/app/expenses" class="x_wd_app_entry x_wd_app_entry_small rounded-1 fw-normal p-3 h-100 d-flex flex-column gap-3">
+            <a href="http://127.0.0.1:8090/app/expenses" class="x_wd_app_entry x_wd_app_entry_small rounded-1 fw-normal p-3 h-100 d-flex flex-column gap-3">
                 <div class="d-flex align-items-center gap-3 ">
-                    <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_expense%2Fstatic%2Fdescription%2Ficon.svg" alt="Odoo Expenses icon" class="x_wd_app_entry_icon bg-white rounded-1 shadow-sm p-2" width="68" height="68" loading="lazy"/>
+                    <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_expense%2Fstatic%2Fdescription%2Ficon.svg" alt="Odoo Expenses icon" class="x_wd_app_entry_icon bg-white rounded-1 shadow-sm p-2" width="68" height="68" loading="lazy"/>
                     <div class="flex-grow-1 ">
                         <h5 class="mb-1">Expenses</h5>
                         <small class="d-block text-muted">Track and re-invoice</small>
@@ -621,9 +621,9 @@
             </a>
         </div>
         <div class="o_app_icon_entry col-lg-6 col-xl-4">
-            <a href="http://127.0.0.1:8069/app/inventory" class="x_wd_app_entry x_wd_app_entry_small rounded-1 fw-normal p-3 h-100 d-flex flex-column gap-3">
+            <a href="http://127.0.0.1:8090/app/inventory" class="x_wd_app_entry x_wd_app_entry_small rounded-1 fw-normal p-3 h-100 d-flex flex-column gap-3">
                 <div class="d-flex align-items-center gap-3 ">
-                    <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fstock%2Fstatic%2Fdescription%2Ficon.svg" alt="Odoo Inventory icon" class="x_wd_app_entry_icon bg-white rounded-1 shadow-sm p-2" width="68" height="68" loading="lazy"/>
+                    <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fstock%2Fstatic%2Fdescription%2Ficon.svg" alt="Odoo Inventory icon" class="x_wd_app_entry_icon bg-white rounded-1 shadow-sm p-2" width="68" height="68" loading="lazy"/>
                     <div class="flex-grow-1 ">
                         <h5 class="mb-1">Inventory</h5>
                         <small class="d-block text-muted">Real-time valuation</small>
@@ -632,9 +632,9 @@
             </a>
         </div>
         <div class="o_app_icon_entry col-lg-6 col-xl-4">
-            <a href="http://127.0.0.1:8069/app/documents" class="x_wd_app_entry x_wd_app_entry_small rounded-1 fw-normal p-3 h-100 d-flex flex-column gap-3">
+            <a href="http://127.0.0.1:8090/app/documents" class="x_wd_app_entry x_wd_app_entry_small rounded-1 fw-normal p-3 h-100 d-flex flex-column gap-3">
                 <div class="d-flex align-items-center gap-3 ">
-                    <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fdocuments%2Fstatic%2Fdescription%2Ficon.svg" alt="Odoo Documents icon" class="x_wd_app_entry_icon bg-white rounded-1 shadow-sm p-2" width="68" height="68" loading="lazy"/>
+                    <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fdocuments%2Fstatic%2Fdescription%2Ficon.svg" alt="Odoo Documents icon" class="x_wd_app_entry_icon bg-white rounded-1 shadow-sm p-2" width="68" height="68" loading="lazy"/>
                     <div class="flex-grow-1 ">
                         <h5 class="mb-1">Documents</h5>
                         <small class="d-block text-muted">Management</small>
@@ -644,7 +644,7 @@
         </div>
                         
                 </div>
-                <a href="http://127.0.0.1:8069/page/all-apps" class="display-5 d-block mt-5">See all Apps<img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Fsecondary_arrow_sm_03.svg" width="40px" class="align-baseline o_rtl_flip ms-3" alt="" loading="lazy"/></a>
+                <a href="http://127.0.0.1:8090/page/all-apps" class="display-5 d-block mt-5">See all Apps<img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Fsecondary_arrow_sm_03.svg" width="40px" class="align-baseline o_rtl_flip ms-3" alt="" loading="lazy"/></a>
             </div>
         </section>
 
@@ -656,7 +656,7 @@
                         <h6 class="display-2 position-relative mb-2">
                             Join 28 million
                             <span class="x_wd_display_sup d-none d-md-inline text-o-color-7">
-                                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fgraphics%2Farrow_circular_down_left.svg" height="40px" class="mt-4 ms-n2 me-2" alt="" loading="lazy"/>happy
+                                <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fgraphics%2Farrow_circular_down_left.svg" height="40px" class="mt-4 ms-n2 me-2" alt="" loading="lazy"/>happy
                             </span>
                             users
                         </h6>
@@ -670,7 +670,7 @@
                         
         <section class="s_wd_testimonial">
             <div class="container">
-                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Fgrey_arrow_loop_02.svg" width="150px" class="d-none d-md-block rotate-350 mt-n5 me-6 mb-5 ms-auto" alt="" loading="lazy"/>
+                <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Fgrey_arrow_loop_02.svg" width="150px" class="d-none d-md-block rotate-350 mt-n5 me-6 mb-5 ms-auto" alt="" loading="lazy"/>
                 <i class="x_wd_icon z-1 mb-n4 ms-5 d-none d-lg-block" data-wd-icon="quotation_marks" data-wd-icon-color="o-color-7" data-wd-icon-size="4" aria-hidden="true"></i>
                 <div class="row g-0 justify-content-between bg-200 rounded-2 p-4 p-md-6 position-relative">
                     <div class="col-lg-8 pb-3 pb-lg-0">
@@ -679,11 +679,11 @@
                         </blockquote>
                     </div>
                     <div class="col-lg-4 d-sm-flex flex-lg-column align-items-center align-items-lg-end">
-                        <img height="90px" class="d-none d-sm-block rounded-circle mt-lg-n7 mb-lg-3 me-3 me-lg-0" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_testimonials%2Favatar%2Fwim_van_den_brande.webp" alt="Wim Van den Brande picture" loading="lazy"/>
+                        <img height="90px" class="d-none d-sm-block rounded-circle mt-lg-n7 mb-lg-3 me-3 me-lg-0" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_testimonials%2Favatar%2Fwim_van_den_brande.webp" alt="Wim Van den Brande picture" loading="lazy"/>
                         <div class="flex-grow-1 text-lg-end">
                             <b>Wim Van den Brande</b><br/><small>Head of KPMG Tax, Legal &amp; Accountancy</small>
                         </div>
-                        <img width="100px" class="img-thumbnail rounded-1 mt-3 mt-sm-0 mt-lg-3" alt="" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_testimonials%2Flogo%2Fkpmg_logo.svg" loading="lazy"/>
+                        <img width="100px" class="img-thumbnail rounded-1 mt-3 mt-sm-0 mt-lg-3" alt="" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Fsnippets%2Fs_wd_testimonials%2Flogo%2Fkpmg_logo.svg" loading="lazy"/>
                     </div>
                 </div>
             </div>
@@ -695,8 +695,8 @@
                 <h3 class="display-1 mb-5">
                             <span class="x_wd_display_fireworks_01">Unleash</span><br/>your <span class="text-o-color-9">growth potential</span>
                         </h3>
-                <a class="btn btn-lg btn-primary mb-3" href="http://127.0.0.1:8069/trial?selected_app=accountant">Start now - It's free</a>
-                <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Fgreen_arrow_sm_01.svg" class="d-block mx-auto mb-2" alt="" loading="lazy"/>
+                <a class="btn btn-lg btn-primary mb-3" href="http://127.0.0.1:8090/trial?selected_app=accountant">Start now - It's free</a>
+                <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2Farrows%2Fgreen_arrow_sm_01.svg" class="d-block mx-auto mb-2" alt="" loading="lazy"/>
                 <small>No credit card required <br/> Instant access</small>
             </div>
         </section>
@@ -715,16 +715,16 @@
                                     <div class="col-6 col-md-12">
                                         <span class="o_footer_title">Community</span>
                                         <ul class="o_footer_links list-unstyled">
-                                            <li><a href="http://127.0.0.1:8069/slides/all/tag/odoo-tutorials-9">Tutorials</a></li>
-                                            <li><a href="http://127.0.0.1:8069/page/docs">Documentation</a></li>
-                                            <li><a href="http://127.0.0.1:8069/forum/help-1">Forum</a></li>
+                                            <li><a href="http://127.0.0.1:8090/slides/all/tag/odoo-tutorials-9">Tutorials</a></li>
+                                            <li><a href="http://127.0.0.1:8090/page/docs">Documentation</a></li>
+                                            <li><a href="http://127.0.0.1:8090/forum/help-1">Forum</a></li>
                                             
                                         </ul>
                                     </div>
                                     <div class="col-6 col-md-12">
                                         <span class="o_footer_title">Open Source</span>
                                         <ul class="o_footer_links list-unstyled">
-                                            <li><a href="http://127.0.0.1:8069/page/download">Download</a></li>
+                                            <li><a href="http://127.0.0.1:8090/page/download">Download</a></li>
                                             <li class="divider"></li>
                                             <li><a href="https://github.com/odoo/odoo">Github</a></li>
                                             <li><a href="https://runbot.odoo.com/">Runbot</a></li>
@@ -738,32 +738,32 @@
                                 <ul class="o_footer_links list-unstyled">
                                     <li><a href="https://www.odoo.sh">Odoo.sh Hosting</a></li>
                                     <li class="divider"></li>
-                                    <li><a href="http://127.0.0.1:8069/help">Support</a></li>
+                                    <li><a href="http://127.0.0.1:8090/help">Support</a></li>
                                     <li><a href="https://upgrade.odoo.com">Upgrade</a></li>
-                                    <li><a href="http://127.0.0.1:8069/page/developers-on-demand">Custom Developments</a></li>
-                                    <li><a href="http://127.0.0.1:8069/education/program">Education</a></li>
+                                    <li><a href="http://127.0.0.1:8090/page/developers-on-demand">Custom Developments</a></li>
+                                    <li><a href="http://127.0.0.1:8090/education/program">Education</a></li>
                                     <li class="divider"></li>
-                                    <li><a href="http://127.0.0.1:8069/accounting-firms">Find an Accountant</a></li>
+                                    <li><a href="http://127.0.0.1:8090/accounting-firms">Find an Accountant</a></li>
                                     <li class="divider"></li>
-                                    <li><a href="http://127.0.0.1:8069/partners">Find a Partner</a></li>
-                                    <li><a href="http://127.0.0.1:8069/become-a-partner">Become a Partner</a></li>
+                                    <li><a href="http://127.0.0.1:8090/partners">Find a Partner</a></li>
+                                    <li><a href="http://127.0.0.1:8090/become-a-partner">Become a Partner</a></li>
                                 </ul>
                             </div>
                             <div class="col-6 col-md-4 mb-4">
                                 <span class="o_footer_title">About us</span>
                                 <ul class="o_footer_links list-unstyled">
-                                    <li><a href="http://127.0.0.1:8069/page/about-us">Our company</a></li>
-                                    <li><a href="http://127.0.0.1:8069/page/brand-assets">Brand Assets</a></li>
-                                    <li><a href="http://127.0.0.1:8069/contactus">Contact us</a></li>
-                                    <li><a href="http://127.0.0.1:8069/jobs">Jobs</a></li>
+                                    <li><a href="http://127.0.0.1:8090/page/about-us">Our company</a></li>
+                                    <li><a href="http://127.0.0.1:8090/page/brand-assets">Brand Assets</a></li>
+                                    <li><a href="http://127.0.0.1:8090/contactus">Contact us</a></li>
+                                    <li><a href="http://127.0.0.1:8090/jobs">Jobs</a></li>
                                     <li class="divider"></li>
-                                    <li><a href="http://127.0.0.1:8069/events">Events</a></li>
+                                    <li><a href="http://127.0.0.1:8090/events">Events</a></li>
                                     <li><a href="https://podcast.odoo.com">Podcast</a></li>
-                                    <li><a href="http://127.0.0.1:8069/blog">Blog</a></li>
-                                    <li><a href="http://127.0.0.1:8069/blog/6">Customers</a></li>
+                                    <li><a href="http://127.0.0.1:8090/blog">Blog</a></li>
+                                    <li><a href="http://127.0.0.1:8090/blog/6">Customers</a></li>
                                     <li class="divider"></li>
-                                    <li><a href="http://127.0.0.1:8069/legal">Legal</a> <span class="small text-muted">•</span> <a href="http://127.0.0.1:8069/privacy">Privacy</a></li>
-                                    <li><a href="http://127.0.0.1:8069/security">Security</a></li>
+                                    <li><a href="http://127.0.0.1:8090/legal">Legal</a> <span class="small text-muted">•</span> <a href="http://127.0.0.1:8090/privacy">Privacy</a></li>
+                                    <li><a href="http://127.0.0.1:8090/security">Security</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -772,132 +772,132 @@
                         <div class="d-flex align-items-center justify-content-between">
         <div class="js_language_selector o_language_selector dropdown d-print-none">
             <button type="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="true" class="border-0 dropdown-toggle btn btn-sm btn-outline-secondary">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fus.png%3Fheight%3D25" alt="" loading="lazy"/>
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fus.png%3Fheight%3D25" alt="" loading="lazy"/>
                 <span class="">English</span>
             </button>
             <div role="menu" class="dropdown-menu ">
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ar/app/accounting" data-url_code="ar" title=" الْعَرَبيّة">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fres.lang%2F23%2Fflag_image%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ar/app/accounting" data-url_code="ar" title=" الْعَرَبيّة">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fres.lang%2F23%2Fflag_image%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> الْعَرَبيّة</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ca_ES/app/accounting" data-url_code="ca_ES" title=" Català">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fres.lang%2F30%2Fflag_image%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ca_ES/app/accounting" data-url_code="ca_ES" title=" Català">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fres.lang%2F30%2Fflag_image%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Català</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/zh_CN/app/accounting" data-url_code="zh_CN" title=" 简体中文">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fcn.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/zh_CN/app/accounting" data-url_code="zh_CN" title=" 简体中文">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fcn.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> 简体中文</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/zh_TW/app/accounting" data-url_code="zh_TW" title=" 繁體中文 (台灣)">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ftw.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/zh_TW/app/accounting" data-url_code="zh_TW" title=" 繁體中文 (台灣)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ftw.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> 繁體中文 (台灣)</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/cs_CZ/app/accounting" data-url_code="cs_CZ" title=" Čeština">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fcz.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/cs_CZ/app/accounting" data-url_code="cs_CZ" title=" Čeština">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fcz.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Čeština</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/da_DK/app/accounting" data-url_code="da_DK" title=" Dansk">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fdk.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/da_DK/app/accounting" data-url_code="da_DK" title=" Dansk">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fdk.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Dansk</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/nl_NL/app/accounting" data-url_code="nl_NL" title=" Nederlands">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fnl.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/nl_NL/app/accounting" data-url_code="nl_NL" title=" Nederlands">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fnl.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Nederlands</span>
                     </a>
-                    <a class="dropdown-item js_change_lang active" role="menuitem" href="http://127.0.0.1:8069/app/accounting" data-url_code="en_US" title="English">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fus.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang active" role="menuitem" href="http://127.0.0.1:8090/app/accounting" data-url_code="en_US" title="English">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fus.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class="">English</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/fi_FI/app/accounting" data-url_code="fi_FI" title=" Suomi">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ffi.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/fi_FI/app/accounting" data-url_code="fi_FI" title=" Suomi">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ffi.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Suomi</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/fr_FR/app/accounting" data-url_code="fr_FR" title=" Français">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ffr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/fr_FR/app/accounting" data-url_code="fr_FR" title=" Français">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ffr.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Français</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/de_DE/app/accounting" data-url_code="de_DE" title=" Deutsch">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fde.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/de_DE/app/accounting" data-url_code="de_DE" title=" Deutsch">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fde.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Deutsch</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/hi_IN/app/accounting" data-url_code="hi_IN" title=" हिंदी">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fin.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/hi_IN/app/accounting" data-url_code="hi_IN" title=" हिंदी">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fin.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> हिंदी</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/id_ID/app/accounting" data-url_code="id_ID" title=" Bahasa Indonesia">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fid.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/id_ID/app/accounting" data-url_code="id_ID" title=" Bahasa Indonesia">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fid.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Bahasa Indonesia</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/it_IT/app/accounting" data-url_code="it_IT" title=" Italiano">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fit.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/it_IT/app/accounting" data-url_code="it_IT" title=" Italiano">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fit.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Italiano</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ja_JP/app/accounting" data-url_code="ja_JP" title=" 日本語">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fjp.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ja_JP/app/accounting" data-url_code="ja_JP" title=" 日本語">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fjp.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> 日本語</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ko_KR/app/accounting" data-url_code="ko_KR" title=" 한국어 (KR)">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fkr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ko_KR/app/accounting" data-url_code="ko_KR" title=" 한국어 (KR)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fkr.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> 한국어 (KR)</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/lt_LT/app/accounting" data-url_code="lt_LT" title=" Lietuvių kalba">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Flt.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/lt_LT/app/accounting" data-url_code="lt_LT" title=" Lietuvių kalba">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Flt.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Lietuvių kalba</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/pl_PL/app/accounting" data-url_code="pl_PL" title=" Język polski">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fpl.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/pl_PL/app/accounting" data-url_code="pl_PL" title=" Język polski">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fpl.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Język polski</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/pt_BR/app/accounting" data-url_code="pt_BR" title=" Português (BR)">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fbr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/pt_BR/app/accounting" data-url_code="pt_BR" title=" Português (BR)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fbr.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Português (BR)</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/pt_PT/app/accounting" data-url_code="pt_PT" title=" Português">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fpt.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/pt_PT/app/accounting" data-url_code="pt_PT" title=" Português">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fpt.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Português</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ro_RO/app/accounting" data-url_code="ro_RO" title=" română">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fro.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ro_RO/app/accounting" data-url_code="ro_RO" title=" română">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fro.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> română</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ru_RU/app/accounting" data-url_code="ru_RU" title=" русский язык">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fru.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ru_RU/app/accounting" data-url_code="ru_RU" title=" русский язык">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fru.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> русский язык</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/sk_SK/app/accounting" data-url_code="sk_SK" title=" Slovenský jazyk">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fsk.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/sk_SK/app/accounting" data-url_code="sk_SK" title=" Slovenský jazyk">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fsk.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Slovenský jazyk</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/sl_SI/app/accounting" data-url_code="sl_SI" title=" Slovenščina">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fsi.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/sl_SI/app/accounting" data-url_code="sl_SI" title=" Slovenščina">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fsi.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Slovenščina</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/es/app/accounting" data-url_code="es" title=" Español (América Latina)">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2F419.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/es/app/accounting" data-url_code="es" title=" Español (América Latina)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2F419.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Español (América Latina)</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/es_ES/app/accounting" data-url_code="es_ES" title=" Español">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fes.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/es_ES/app/accounting" data-url_code="es_ES" title=" Español">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fes.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Español</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/sv_SE/app/accounting" data-url_code="sv_SE" title=" Svenska">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fse.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/sv_SE/app/accounting" data-url_code="sv_SE" title=" Svenska">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fse.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Svenska</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/th_TH/app/accounting" data-url_code="th_TH" title=" ภาษาไทย">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fth.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/th_TH/app/accounting" data-url_code="th_TH" title=" ภาษาไทย">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fth.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> ภาษาไทย</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/tr_TR/app/accounting" data-url_code="tr_TR" title=" Türkçe">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ftr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/tr_TR/app/accounting" data-url_code="tr_TR" title=" Türkçe">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ftr.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Türkçe</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/uk_UA/app/accounting" data-url_code="uk_UA" title=" українська">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fua.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/uk_UA/app/accounting" data-url_code="uk_UA" title=" українська">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fua.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> українська</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/vi_VN/app/accounting" data-url_code="vi_VN" title=" Tiếng Việt">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fvn.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/vi_VN/app/accounting" data-url_code="vi_VN" title=" Tiếng Việt">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fvn.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Tiếng Việt</span>
                     </a>
             </div>
@@ -920,7 +920,7 @@
             </div>
         <div class="o_footer_copyright o_not_editable">
                 <div class="container py-3 text-center">
-                    <a class="small" href="http://127.0.0.1:8069/app/website">Website made with <span class="o_logo" data-wd-logo-variant="inverse" data-wd-logo-size="15"></span></a>
+                    <a class="small" href="http://127.0.0.1:8090/app/website">Website made with <span class="o_logo" data-wd-logo-variant="inverse" data-wd-logo-size="15"></span></a>
                 </div>
             </div>
     </footer>
@@ -962,10 +962,10 @@
                             </p>
                         </div>
                         <div class="modal-body bg-200">
-                            <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2F2016%2Flive-support%2Finfo.gif" class="img img-fluid" alt="Live support on Youtube" loading="lazy"/>
+                            <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2F2016%2Flive-support%2Finfo.gif" class="img img-fluid" alt="Live support on Youtube" loading="lazy"/>
                         </div>
                         <div class="modal-footer">
-                            <a class="btn btn-primary btn-lg" target="_blank" href="http://127.0.0.1:8069/event/odoo-experience-2026-9099/track">Watch now<i class="fa fa-1x fa-long-arrow-right ms-1"></i></a>
+                            <a class="btn btn-primary btn-lg" target="_blank" href="http://127.0.0.1:8090/event/odoo-experience-2026-9099/track">Watch now<i class="fa fa-1x fa-long-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>

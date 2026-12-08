@@ -39,49 +39,49 @@
             
         <meta name="twitter:card" content="summary_large_image"/>
         
-        <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8069/ar/trial"/>
-        <link rel="alternate" hreflang="ca" href="http://127.0.0.1:8069/ca_ES/trial"/>
-        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8069/zh_CN/trial"/>
-        <link rel="alternate" hreflang="zh-tw" href="http://127.0.0.1:8069/zh_TW/trial"/>
-        <link rel="alternate" hreflang="cs" href="http://127.0.0.1:8069/cs_CZ/trial"/>
-        <link rel="alternate" hreflang="da" href="http://127.0.0.1:8069/da_DK/trial"/>
-        <link rel="alternate" hreflang="nl" href="http://127.0.0.1:8069/nl_NL/trial"/>
-        <link rel="alternate" hreflang="en" href="http://127.0.0.1:8069/trial"/>
-        <link rel="alternate" hreflang="fi" href="http://127.0.0.1:8069/fi_FI/trial"/>
-        <link rel="alternate" hreflang="fr" href="http://127.0.0.1:8069/fr_FR/trial"/>
-        <link rel="alternate" hreflang="de" href="http://127.0.0.1:8069/de_DE/trial"/>
-        <link rel="alternate" hreflang="hi" href="http://127.0.0.1:8069/hi_IN/trial"/>
-        <link rel="alternate" hreflang="id" href="http://127.0.0.1:8069/id_ID/trial"/>
-        <link rel="alternate" hreflang="it" href="http://127.0.0.1:8069/it_IT/trial"/>
-        <link rel="alternate" hreflang="ja" href="http://127.0.0.1:8069/ja_JP/trial"/>
-        <link rel="alternate" hreflang="ko" href="http://127.0.0.1:8069/ko_KR/trial"/>
-        <link rel="alternate" hreflang="lt" href="http://127.0.0.1:8069/lt_LT/trial"/>
-        <link rel="alternate" hreflang="pl" href="http://127.0.0.1:8069/pl_PL/trial"/>
-        <link rel="alternate" hreflang="pt" href="http://127.0.0.1:8069/pt_BR/trial"/>
-        <link rel="alternate" hreflang="pt-pt" href="http://127.0.0.1:8069/pt_PT/trial"/>
-        <link rel="alternate" hreflang="ro" href="http://127.0.0.1:8069/ro_RO/trial"/>
-        <link rel="alternate" hreflang="ru" href="http://127.0.0.1:8069/ru_RU/trial"/>
-        <link rel="alternate" hreflang="sk" href="http://127.0.0.1:8069/sk_SK/trial"/>
-        <link rel="alternate" hreflang="sl" href="http://127.0.0.1:8069/sl_SI/trial"/>
-        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8069/es/trial"/>
-        <link rel="alternate" hreflang="es-es" href="http://127.0.0.1:8069/es_ES/trial"/>
-        <link rel="alternate" hreflang="sv" href="http://127.0.0.1:8069/sv_SE/trial"/>
-        <link rel="alternate" hreflang="th" href="http://127.0.0.1:8069/th_TH/trial"/>
-        <link rel="alternate" hreflang="tr" href="http://127.0.0.1:8069/tr_TR/trial"/>
-        <link rel="alternate" hreflang="uk" href="http://127.0.0.1:8069/uk_UA/trial"/>
-        <link rel="alternate" hreflang="vi" href="http://127.0.0.1:8069/vi_VN/trial"/>
-        <link rel="alternate" hreflang="x-default" href="http://127.0.0.1:8069/trial"/>
-        <link rel="canonical" href="http://127.0.0.1:8069/trial"/>
+        <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8090/ar/trial"/>
+        <link rel="alternate" hreflang="ca" href="http://127.0.0.1:8090/ca_ES/trial"/>
+        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8090/zh_CN/trial"/>
+        <link rel="alternate" hreflang="zh-tw" href="http://127.0.0.1:8090/zh_TW/trial"/>
+        <link rel="alternate" hreflang="cs" href="http://127.0.0.1:8090/cs_CZ/trial"/>
+        <link rel="alternate" hreflang="da" href="http://127.0.0.1:8090/da_DK/trial"/>
+        <link rel="alternate" hreflang="nl" href="http://127.0.0.1:8090/nl_NL/trial"/>
+        <link rel="alternate" hreflang="en" href="http://127.0.0.1:8090/trial"/>
+        <link rel="alternate" hreflang="fi" href="http://127.0.0.1:8090/fi_FI/trial"/>
+        <link rel="alternate" hreflang="fr" href="http://127.0.0.1:8090/fr_FR/trial"/>
+        <link rel="alternate" hreflang="de" href="http://127.0.0.1:8090/de_DE/trial"/>
+        <link rel="alternate" hreflang="hi" href="http://127.0.0.1:8090/hi_IN/trial"/>
+        <link rel="alternate" hreflang="id" href="http://127.0.0.1:8090/id_ID/trial"/>
+        <link rel="alternate" hreflang="it" href="http://127.0.0.1:8090/it_IT/trial"/>
+        <link rel="alternate" hreflang="ja" href="http://127.0.0.1:8090/ja_JP/trial"/>
+        <link rel="alternate" hreflang="ko" href="http://127.0.0.1:8090/ko_KR/trial"/>
+        <link rel="alternate" hreflang="lt" href="http://127.0.0.1:8090/lt_LT/trial"/>
+        <link rel="alternate" hreflang="pl" href="http://127.0.0.1:8090/pl_PL/trial"/>
+        <link rel="alternate" hreflang="pt" href="http://127.0.0.1:8090/pt_BR/trial"/>
+        <link rel="alternate" hreflang="pt-pt" href="http://127.0.0.1:8090/pt_PT/trial"/>
+        <link rel="alternate" hreflang="ro" href="http://127.0.0.1:8090/ro_RO/trial"/>
+        <link rel="alternate" hreflang="ru" href="http://127.0.0.1:8090/ru_RU/trial"/>
+        <link rel="alternate" hreflang="sk" href="http://127.0.0.1:8090/sk_SK/trial"/>
+        <link rel="alternate" hreflang="sl" href="http://127.0.0.1:8090/sl_SI/trial"/>
+        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8090/es/trial"/>
+        <link rel="alternate" hreflang="es-es" href="http://127.0.0.1:8090/es_ES/trial"/>
+        <link rel="alternate" hreflang="sv" href="http://127.0.0.1:8090/sv_SE/trial"/>
+        <link rel="alternate" hreflang="th" href="http://127.0.0.1:8090/th_TH/trial"/>
+        <link rel="alternate" hreflang="tr" href="http://127.0.0.1:8090/tr_TR/trial"/>
+        <link rel="alternate" hreflang="uk" href="http://127.0.0.1:8090/uk_UA/trial"/>
+        <link rel="alternate" hreflang="vi" href="http://127.0.0.1:8090/vi_VN/trial"/>
+        <link rel="alternate" hreflang="x-default" href="http://127.0.0.1:8090/trial"/>
+        <link rel="canonical" href="http://127.0.0.1:8090/trial"/>
         
         <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin=""/>
-        <link rel="apple-touch-icon" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
+        <link rel="apple-touch-icon" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
         <title>Odoo Online Trial | Odoo</title>
-        <link type="image/x-icon" rel="shortcut icon" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
-                <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F8fb6908%2Fsocial_push_notifications.assets_push_notifications.min.css"/>
-        <link rel="preload" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F0f8a7f3%2Fweb.fontawesome.min.woff2" as="font" crossorigin=""/>
-        <link rel="preload" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2Fef84e3c%2Fweb.odoo_ui_icons.min.woff2" as="font" crossorigin=""/>
-        <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F00d8416%2Fweb.assets_frontend.min.css"/>
-        <script type="text/javascript" src="http://127.0.0.1:8069/odoo_com_my/static/src/js/livechat_cors_shim.js"></script>
+        <link type="image/x-icon" rel="shortcut icon" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
+                <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F8fb6908%2Fsocial_push_notifications.assets_push_notifications.min.css"/>
+        <link rel="preload" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F0f8a7f3%2Fweb.fontawesome.min.woff2" as="font" crossorigin=""/>
+        <link rel="preload" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2Fef84e3c%2Fweb.odoo_ui_icons.min.woff2" as="font" crossorigin=""/>
+        <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F00d8416%2Fweb.assets_frontend.min.css"/>
+        <script type="text/javascript" src="http://127.0.0.1:8090/odoo_com_my/static/src/js/livechat_cors_shim.js"></script>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
                 csrf_token: "48fda9189e02cfe141b8045df1cde78f6ec1562bo1827599833",
@@ -95,9 +95,9 @@
                 document.cookie = `tz=${userTZ}; path=/`;
             }
         </script>
-        <script type="text/javascript" defer="defer" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F7adc926%2Fweb.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
-        <script type="text/javascript" data-src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F89ad562%2Fweb.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
-                <script type="text/javascript" data-src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F18f4340%2Fsocial_push_notifications.assets_push_notifications.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F7adc926%2Fweb.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" data-src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F89ad562%2Fweb.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
+                <script type="text/javascript" data-src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F18f4340%2Fsocial_push_notifications.assets_push_notifications.min.js" onerror="__odooAssetError=1"></script>
         
             
             <script type="application/ld+json">{
@@ -160,20 +160,20 @@
             <a class="o_skip_to_content btn btn-primary rounded-0 visually-hidden-focusable position-absolute start-0" href="#wrap">Skip to Content</a>
                 <header id="top" data-anchor="true" data-name="Header" data-extra-items-toggle-aria-label="Extra items button" class="   o_no_autohide_menu o_affix_enabled o_header_fixed o_header_fade_out o_main_header o_not_editable" style=" ">
     <span id="o_fake_header_disclaimer"></span><div class="o_main_header_main top_menu" id="top_menu">
-                <a class="float-start o_logo" href="http://127.0.0.1:8069/"><span class="visually-hidden">Odoo</span></a>
+                <a class="float-start o_logo" href="http://127.0.0.1:8090/"><span class="visually-hidden">Odoo</span></a>
                 <a href="#" role="button" class="o_mobile_menu_toggle d-inline-block d-lg-none">
                     <i class="fa fa-bars" focusable="false"></i><span class="visually-hidden">Menu</span>
                 </a>
                 <ul class="o_header_buttons list-unstyled">
             <li class="o_wsale_my_cart nav-item me-lg-0 d-none">
-                <a href="http://127.0.0.1:8069/shop/cart" class="nav-link px-1" aria-label="Shopping Cart">
+                <a href="http://127.0.0.1:8090/shop/cart" class="nav-link px-1" aria-label="Shopping Cart">
                     <i class="fa fa-shopping-cart"></i><sup class="my_cart_quantity rounded-pill bg-o-color-1 ms-1 py-1 px-2"></sup>
                 </a>
             </li>
             <li class="nav-item o_no_autohide_item">
-                <a href="http://127.0.0.1:8069/web/login" class="nav-link">Sign in</a>
+                <a href="http://127.0.0.1:8090/web/login" class="nav-link">Sign in</a>
             </li>
-        <li class="nav-item o_no_autohide_item"><a class="btn btn-primary btn-sm text-nowrap trial_link" href="http://127.0.0.1:8069/trial">Try it free</a>
+        <li class="nav-item o_no_autohide_item"><a class="btn btn-primary btn-sm text-nowrap trial_link" href="http://127.0.0.1:8090/trial">Try it free</a>
         </li>
                 </ul>
                 <ul class="o_primary_nav">
@@ -185,45 +185,45 @@
                                     <div class="col-lg-3 o_finance_apps ">
                                         <div class="o_nav_app_family">Finance</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/accounting">Accounting</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/invoicing">Invoicing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/expenses">Expenses</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sign">Sign</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/spreadsheet">Spreadsheet</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/esg">ESG</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/accounting">Accounting</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/invoicing">Invoicing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/expenses">Expenses</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/sign">Sign</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/spreadsheet">Spreadsheet</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/esg">ESG</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_sale_apps ">
                                         <div class="o_nav_app_family">Sales</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/crm">CRM</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sales">Sales</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/subscriptions">Subscriptions</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/point-of-sale-shop">POS Shop</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/point-of-sale-restaurant">POS Restaurant</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/rental">Rental</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/crm">CRM</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/sales">Sales</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/subscriptions">Subscriptions</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/point-of-sale-shop">POS Shop</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/point-of-sale-restaurant">POS Restaurant</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/rental">Rental</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_website_apps ">
                                         <div class="o_nav_app_family">Websites</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/website">Website Builder</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/ecommerce">eCommerce</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/events">Events</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/blog">Blog</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/elearning">eLearning</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/forum">Forum</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/website">Website Builder</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/ecommerce">eCommerce</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/events">Events</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/blog">Blog</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/elearning">eLearning</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/forum">Forum</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_inventory_apps ">
                                         <div class="o_nav_app_family">Supply Chain</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/inventory">Inventory</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/manufacturing">Manufacturing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/maintenance">Maintenance</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/plm">PLM</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/quality">Quality</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/purchase">Purchase</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/inventory">Inventory</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/manufacturing">Manufacturing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/maintenance">Maintenance</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/plm">PLM</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/quality">Quality</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/purchase">Purchase</a></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -231,52 +231,52 @@
                                     <div class="col-lg-3 o_hr_apps ">
                                         <div class="o_nav_app_family">Human Resources</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/employees">Employees</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/payroll">Payroll</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/recruitment">Recruitment</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/time-off">Time Off</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/appraisals">Appraisals</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/fleet">Fleet</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/employees">Employees</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/payroll">Payroll</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/recruitment">Recruitment</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/time-off">Time Off</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/appraisals">Appraisals</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/fleet">Fleet</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_marketing_apps ">
                                         <div class="o_nav_app_family">Marketing</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/social-marketing">Social Marketing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/email-marketing">Email Marketing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sms-marketing">SMS Marketing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/marketing-automation">Marketing Automation</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/whatsapp">WhatsApp</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/surveys">Surveys</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/social-marketing">Social Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/email-marketing">Email Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/sms-marketing">SMS Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/marketing-automation">Marketing Automation</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/whatsapp">WhatsApp</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/surveys">Surveys</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_services_apps ">
                                         <div class="o_nav_app_family">Services</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/project">Project</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/timesheet">Timesheets</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/planning">Planning</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/appointments">Appointments</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/live-chat">Live Chat</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/helpdesk">Helpdesk</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/project">Project</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/timesheet">Timesheets</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/planning">Planning</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/appointments">Appointments</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/live-chat">Live Chat</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/helpdesk">Helpdesk</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_productivity_apps ">
                                         <div class="o_nav_app_family">Productivity</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/artificial-intelligence">Artificial Intelligence</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/discuss">Discuss</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/voip">Phone</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/iot">IoT</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/documents">Documents</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/knowledge">Knowledge</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/artificial-intelligence">Artificial Intelligence</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/discuss">Discuss</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/voip">Phone</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/iot">IoT</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/documents">Documents</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/knowledge">Knowledge</a></li>
                                         </ul>
                                     </div>
                                 </div>
                             </div>
                             <span class="o_store_link d-md-flex justify-content-md-center">
                                 <a class="mx-md-3 px-3 dropdown-item" href="https://apps.odoo.com/apps/modules"><i class="fa fa-cube fa-fw me-2"></i>Third party apps</a>
-                                <a class="mx-md-3 px-3 dropdown-item" href="http://127.0.0.1:8069/app/studio"><i class="fa fa-pencil fa-fw me-2"></i>Odoo Studio</a>
+                                <a class="mx-md-3 px-3 dropdown-item" href="http://127.0.0.1:8090/app/studio"><i class="fa fa-pencil fa-fw me-2"></i>Odoo Studio</a>
                                 <a href="https://www.odoo.sh" class="mx-md-3 px-3"><i class="fa fa-cloud fa-fw me-2"></i>Odoo Cloud Platform</a>
                             </span>
                         </div>
@@ -290,46 +290,46 @@
                                         <div class="col-lg-3 o_retail_industries ">
                                             <div class="o_nav_app_family">Retail</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/book-store">Book Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/clothing-store">Clothing Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/furniture-store">Furniture Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/grocery-store">Grocery Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/hardware-store">Hardware Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/toy-store">Toy Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/book-store">Book Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/clothing-store">Clothing Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/furniture-store">Furniture Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/grocery-store">Grocery Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/hardware-store">Hardware Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/toy-store">Toy Store</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_food_industries ">
                                             <div class="o_nav_app_family">Food & Hospitality</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/bar-pub">Bar and Pub</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/restaurant">Restaurant</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/fast-food">Fast Food</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/guest-house">Guest House</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/beverage-distributor">Beverage Distributor</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/hotel">Hotel</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/bar-pub">Bar and Pub</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/restaurant">Restaurant</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/fast-food">Fast Food</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/guest-house">Guest House</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/beverage-distributor">Beverage Distributor</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/hotel">Hotel</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_real_estate_industries ">
                                             <div class="o_nav_app_family">Real Estate</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/real-estate-agency">Real Estate Agency</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/architecture-firm">Architecture Firm</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/construction/general-contractor">Construction</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/property-management">Property Management</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/gardening">Gardening</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/property-owner-association">Property Owner Association</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/real-estate-agency">Real Estate Agency</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/architecture-firm">Architecture Firm</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/construction/general-contractor">Construction</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/property-management">Property Management</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/gardening">Gardening</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/property-owner-association">Property Owner Association</a></li>
 
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_consulting_industries ">
                                             <div class="o_nav_app_family">Consulting</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/accounting-firm">Accounting Firm </a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/odoo-partner">Odoo Partner</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/marketing-agency">Marketing Agency</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/law-firm">Law firm</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/talent-acquisition">Talent Acquisition</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/audit-certification">Audit & Certification</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/accounting-firm">Accounting Firm </a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/odoo-partner">Odoo Partner</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/marketing-agency">Marketing Agency</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/law-firm">Law firm</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/talent-acquisition">Talent Acquisition</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/audit-certification">Audit & Certification</a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -337,53 +337,53 @@
                                         <div class="col-lg-3 o_manufacturing_industries ">
                                             <div class="o_nav_app_family">Manufacturing</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/textile-manufacturing">Textile</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/metal-fabricator">Metal</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/custom-furniture-production">Furnitures</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/food-distribution">Food</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/micro-brewery">Brewery</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/corporate-gifts">Corporate Gifts</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/textile-manufacturing">Textile</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/metal-fabricator">Metal</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/custom-furniture-production">Furnitures</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/food-distribution">Food</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/micro-brewery">Brewery</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/corporate-gifts">Corporate Gifts</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_health_industries ">
                                             <div class="o_nav_app_family">Health & Fitness</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/sports-club">Sports Facilities</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/eyewear-store">Eyewear Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/fitness-center">Fitness Center</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/personal-trainer">Personal Trainer</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/pharmacy">Pharmacy</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/hair-salon">Hair Salon</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/sports-club">Sports Facilities</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/eyewear-store">Eyewear Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/fitness-center">Fitness Center</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/personal-trainer">Personal Trainer</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/pharmacy">Pharmacy</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/hair-salon">Hair Salon</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_trades_industries ">
                                             <div class="o_nav_app_family">Trades</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/handyman">Handyman</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/it-hardware-support">IT Hardware & Support</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/solar-energy">Solar Energy Systems</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/electronics-store">Electronic Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/cleaning-services">Cleaning Services</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/hvac-services">HVAC Services</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/handyman">Handyman</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/it-hardware-support">IT Hardware & Support</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/solar-energy">Solar Energy Systems</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/electronics-store">Electronic Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/cleaning-services">Cleaning Services</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/hvac-services">HVAC Services</a></li>
 
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_others_industries ">
                                             <div class="o_nav_app_family">Others</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/nonprofit-organization">Nonprofit Organization</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/environmental-agency">Environmental Agency</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/billboard-rental">Billboard Rental</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/photography">Photography</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/bike-leasing">Bike Leasing</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/software-reseller">Software Reseller</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/nonprofit-organization">Nonprofit Organization</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/environmental-agency">Environmental Agency</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/billboard-rental">Billboard Rental</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/photography">Photography</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/bike-leasing">Bike Leasing</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/software-reseller">Software Reseller</a></li>
                                             </ul>
                                         </div>
                                     </div>
                                 </div>
                                 
                                 <span class="o_store_link d-md-flex justify-content-center text-center">
-                                    <a class="fs-6 fw-bold px-3" href="http://127.0.0.1:8069/all-industries">Browse all Industries &#10230</a>
+                                    <a class="fs-6 fw-bold px-3" href="http://127.0.0.1:8090/all-industries">Browse all Industries &#10230</a>
                                 </span>
                             </div>
                         </li>
@@ -396,66 +396,66 @@
                                         <div class="col-lg-3 o_learn_com">
                                             <div class="o_nav_com_family">Learn</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/slides/all/tag/odoo-tutorials-9">Tutorials</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/page/docs">Documentation</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/slides/all?slide_category=certification">Certifications</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/training-events">Training</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/blog">Blog</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/slides/all/tag/odoo-tutorials-9">Tutorials</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/page/docs">Documentation</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/slides/all?slide_category=certification">Certifications</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/training-events">Training</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/blog">Blog</a></li>
                                                 <li><a class="dropdown-item" href="https://www.odoo.fm" target="_blank">Podcast<span class="visually-hidden"> (Open in new tab)</span></a></li>
                                             </ul>
                                             <div class="o_nav_com_family mt-lg-5">Empower Education</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/education/program">Education Program</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/education/scale-up-business-game">Scale Up! Business Game</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/education/visit-odoo">Visit Odoo</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/education/program">Education Program</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/education/scale-up-business-game">Scale Up! Business Game</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/education/visit-odoo">Visit Odoo</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_software_com">
                                             <div class="o_nav_com_family">Get the Software</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/page/download">Download</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/page/editions">Compare Editions</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/page/release-notes">Releases</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/page/download">Download</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/page/editions">Compare Editions</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/page/release-notes">Releases</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_collab_com">
                                             <div class="o_nav_com_family">Collaborate</div>
                                             <ul>
                                                 <li><a class="dropdown-item" href="https://github.com/odoo">Github</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/forum/help-1">Forum</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/events">Events</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/forum/help-1">Forum</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/events">Events</a></li>
                                                 <li><a class="dropdown-item" href="https://github.com/odoo/odoo/wiki/Translations">Translations</a></li>
                                             </ul>
                                             <ul class="pt-lg-3">
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/become-a-partner">Become a Partner</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/services/partners">Services for Partners</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/accounting-firms/register">Register your Accounting Firm</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/become-a-partner">Become a Partner</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/services/partners">Services for Partners</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/accounting-firms/register">Register your Accounting Firm</a></li>
                                             </ul>
                                             <ul class="pt-lg-3">
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/affiliate">Affiliate Program</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/affiliate">Affiliate Program</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_services_com">
                                             <div class="o_nav_com_family">Get Services</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/partners">Find a Partner</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/accounting-firms">Find an Accountant</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/partners">Find a Partner</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/accounting-firms">Find an Accountant</a></li>
                                             </ul>
                                             <ul class="pt-lg-3">
                                                 <li>
                 <div class="o_schedule_demo ">
                     
-                        <a target="_blank" href="http://127.0.0.1:8069/appointment?filter_appointment_type_ids=%255B7440%252C%2B181%252C%2B6865%252C%2B10498%252C%2B1481%252C%2B7511%252C%2B1113%255D" class="dropdown-item text-start">
+                        <a target="_blank" href="http://127.0.0.1:8090/appointment?filter_appointment_type_ids=%255B7440%252C%2B181%252C%2B6865%252C%2B10498%252C%2B1481%252C%2B7511%252C%2B1113%255D" class="dropdown-item text-start">
                             Meet an advisor
                         </a>
                     
                 </div>
                                                 </li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/pricing-packs">Implementation Services</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/blog/customer-reviews-6">Customer References</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/pricing-packs">Implementation Services</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/blog/customer-reviews-6">Customer References</a></li>
                                             </ul>
                                             <ul class="pt-lg-3">
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/help">Support</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/help">Support</a></li>
                                                 <li><a class="dropdown-item" href="https://upgrade.odoo.com">Upgrades</a></li>
                                             </ul>
                                         </div>
@@ -478,7 +478,7 @@
                                         <a class="d-inline dropdown-item" href="tel:+1(650)691-3277"><i class="fa fa-phone text-muted me-1"></i>+1 (650) 691-3277</a>
                 <div class="o_schedule_demo w-auto">
                     
-                        <a target="_blank" href="http://127.0.0.1:8069/appointment?filter_appointment_type_ids=%255B7440%252C%2B181%252C%2B6865%252C%2B10498%252C%2B1481%252C%2B7511%252C%2B1113%255D" class="dropdown-item d-inline text-start">
+                        <a target="_blank" href="http://127.0.0.1:8090/appointment?filter_appointment_type_ids=%255B7440%252C%2B181%252C%2B6865%252C%2B10498%252C%2B1481%252C%2B7511%252C%2B1113%255D" class="dropdown-item d-inline text-start">
                             <i class="fa fa-calendar text-muted"></i> Get a demo
                         </a>
                     
@@ -487,8 +487,8 @@
                                 </span>
                             </div>
                         </li>
-                        <li><a href="http://127.0.0.1:8069/pricing">Pricing</a></li>
-                        <li><a href="http://127.0.0.1:8069/help">Help</a></li>
+                        <li><a href="http://127.0.0.1:8090/pricing">Pricing</a></li>
+                        <li><a href="http://127.0.0.1:8090/help">Help</a></li>
 
 
                 </ul>
@@ -544,7 +544,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_website" id="app_website" data-app="website" data-app-name="website" data-app-depends="mail,website" data-appcateg="website" data-title="Website" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="website" for="app_website">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Website icon" alt="Odoo Website icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Website icon" alt="Odoo Website icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Website</div>
                 </label>
             </div>
@@ -555,7 +555,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_website_sale" id="app_website_sale" data-app="website_sale" data-app-name="website_sale" data-app-depends="website_sale,account,mail,website" data-appcateg="website" data-title="eCommerce" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_sale/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="website_sale" for="app_website_sale">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_sale%2Fstatic%2Fdescription%2Ficon.png" title="Odoo eCommerce icon" alt="Odoo eCommerce icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_sale%2Fstatic%2Fdescription%2Ficon.png" title="Odoo eCommerce icon" alt="Odoo eCommerce icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">eCommerce</div>
                 </label>
             </div>
@@ -566,7 +566,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_website_blog" id="app_website_blog" data-app="website_blog" data-app-name="website_blog" data-app-depends="website_blog,mail,website" data-appcateg="website" data-title="Blog" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_blog/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="website_blog" for="app_website_blog">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_blog%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Blog icon" alt="Odoo Blog icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_blog%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Blog icon" alt="Odoo Blog icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Blog</div>
                 </label>
             </div>
@@ -577,7 +577,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_website_forum" id="app_website_forum" data-app="website_forum" data-app-name="website_forum" data-app-depends="mail,website_forum,website" data-appcateg="website" data-title="Forum" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_forum/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="website_forum" for="app_website_forum">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_forum%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Forum icon" alt="Odoo Forum icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_forum%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Forum icon" alt="Odoo Forum icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Forum</div>
                 </label>
             </div>
@@ -588,7 +588,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_website_slides" id="app_website_slides" data-app="website_slides" data-app-name="website_slides" data-app-depends="mail,website_slides,website" data-appcateg="website" data-title="eLearning" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_slides/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="website_slides" for="app_website_slides">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_slides%2Fstatic%2Fdescription%2Ficon.png" title="Odoo eLearning icon" alt="Odoo eLearning icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_slides%2Fstatic%2Fdescription%2Ficon.png" title="Odoo eLearning icon" alt="Odoo eLearning icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">eLearning</div>
                 </label>
             </div>
@@ -599,7 +599,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_website_event" id="app_website_event" data-app="website_event" data-app-name="website_event" data-app-depends="mail,website_event,website" data-appcateg="website" data-title="Events" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_event/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="website_event" for="app_website_event">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_event%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Events icon" alt="Odoo Events icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fwebsite_event%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Events icon" alt="Odoo Events icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Events</div>
                 </label>
             </div>
@@ -613,7 +613,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_crm" id="app_crm" data-app="crm" data-app-name="crm" data-app-depends="contacts,calendar,mail,crm" data-appcateg="sales" data-title="CRM" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fcrm/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="crm" for="app_crm">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fcrm%2Fstatic%2Fdescription%2Ficon.png" title="Odoo CRM icon" alt="Odoo CRM icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fcrm%2Fstatic%2Fdescription%2Ficon.png" title="Odoo CRM icon" alt="Odoo CRM icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">CRM</div>
                 </label>
             </div>
@@ -624,7 +624,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_sale_management" id="app_sale_management" data-app="sale_management" data-app-name="sale_management" data-app-depends="account,sale_management,mail" data-appcateg="sales" data-title="Sales" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale_management/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="sale_management" for="app_sale_management">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale_management%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Sales icon" alt="Odoo Sales icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale_management%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Sales icon" alt="Odoo Sales icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Sales</div>
                 </label>
             </div>
@@ -635,7 +635,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_point_of_sale" id="app_point_of_sale" data-app="point_of_sale" data-app-name="point_of_sale" data-app-depends="account,mail,point_of_sale" data-appcateg="sales" data-title="Point of Sale" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpoint_of_sale/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="point_of_sale" for="app_point_of_sale">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpoint_of_sale%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Point of Sale icon" alt="Odoo Point of Sale icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpoint_of_sale%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Point of Sale icon" alt="Odoo Point of Sale icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Point of Sale</div>
                 </label>
             </div>
@@ -646,7 +646,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_pos_restaurant" id="app_pos_restaurant" data-app="pos_restaurant" data-app-name="pos_restaurant" data-app-depends="account,mail,point_of_sale,pos_restaurant" data-appcateg="sales" data-title="Restaurant" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpos_restaurant/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="pos_restaurant" for="app_pos_restaurant">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpos_restaurant%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Restaurant icon" alt="Odoo Restaurant icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpos_restaurant%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Restaurant icon" alt="Odoo Restaurant icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Restaurant</div>
                 </label>
             </div>
@@ -657,7 +657,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_sale_subscription" id="app_sale_subscription" data-app="sale_subscription" data-app-name="sale_subscription" data-app-depends="account,sale_management,mail,sale_subscription" data-appcateg="sales" data-title="Subscriptions" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale_subscription/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="sale_subscription" for="app_sale_subscription">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale_subscription%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Subscriptions icon" alt="Odoo Subscriptions icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale_subscription%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Subscriptions icon" alt="Odoo Subscriptions icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Subscriptions</div>
                 </label>
             </div>
@@ -668,7 +668,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_sale_renting" id="app_sale_renting" data-app="sale_renting" data-app-name="sale_renting" data-app-depends="account,mail,sale_renting" data-appcateg="sales" data-title="Rental" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale_renting/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="sale_renting" for="app_sale_renting">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale_renting%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Rental icon" alt="Odoo Rental icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsale_renting%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Rental icon" alt="Odoo Rental icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Rental</div>
                 </label>
             </div>
@@ -682,7 +682,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_account" id="app_account" data-app="account" data-app-name="account" data-app-depends="account,mail" data-appcateg="finance" data-title="Invoicing" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Faccount/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="account" for="app_account">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Faccount%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Invoicing icon" alt="Odoo Invoicing icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Faccount%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Invoicing icon" alt="Odoo Invoicing icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Invoicing</div>
                 </label>
             </div>
@@ -693,7 +693,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_accountant" id="app_accountant" data-app="accountant" data-app-name="accountant" data-app-depends="account,mail,accountant" data-appcateg="finance" data-title="Accounting" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Faccountant/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="accountant" for="app_accountant">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Faccountant%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Accounting icon" alt="Odoo Accounting icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Faccountant%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Accounting icon" alt="Odoo Accounting icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Accounting</div>
                 </label>
             </div>
@@ -704,7 +704,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_hr_expense" id="app_hr_expense" data-app="hr_expense" data-app-name="hr_expense" data-app-depends="account,hr_skills,hr_expense,hr,mail" data-appcateg="finance" data-title="Expenses" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_expense/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="hr_expense" for="app_hr_expense">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_expense%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Expenses icon" alt="Odoo Expenses icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_expense%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Expenses icon" alt="Odoo Expenses icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Expenses</div>
                 </label>
             </div>
@@ -715,7 +715,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_sign" id="app_sign" data-app="sign" data-app-name="sign" data-app-depends="sign,mail" data-appcateg="finance" data-title="Sign" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsign/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="sign" for="app_sign">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsign%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Sign icon" alt="Odoo Sign icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsign%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Sign icon" alt="Odoo Sign icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Sign</div>
                 </label>
             </div>
@@ -726,7 +726,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_equity" id="app_equity" data-app="equity" data-app-name="equity" data-app-depends="mail,equity" data-appcateg="finance" data-title="Equity" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fequity/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="equity" for="app_equity">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fequity%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Equity icon" alt="Odoo Equity icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fequity%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Equity icon" alt="Odoo Equity icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Equity</div>
                 </label>
             </div>
@@ -737,7 +737,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_esg" id="app_esg" data-app="esg" data-app-name="esg" data-app-depends="account,survey,esg,mail,accountant,knowledge" data-appcateg="finance" data-title="ESG" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fesg/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="esg" for="app_esg">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fesg%2Fstatic%2Fdescription%2Ficon.png" title="Odoo ESG icon" alt="Odoo ESG icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fesg%2Fstatic%2Fdescription%2Ficon.png" title="Odoo ESG icon" alt="Odoo ESG icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">ESG</div>
                 </label>
             </div>
@@ -751,7 +751,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_project" id="app_project" data-app="project" data-app-name="project" data-app-depends="project_todo,mail,project" data-appcateg="services" data-title="Project" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fproject/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="project" for="app_project">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fproject%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Project icon" alt="Odoo Project icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fproject%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Project icon" alt="Odoo Project icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Project</div>
                 </label>
             </div>
@@ -762,7 +762,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_timesheet_grid" id="app_timesheet_grid" data-app="timesheet_grid" data-app-name="timesheet_grid" data-app-depends="project_todo,hr_skills,project,hr,mail,timesheet_grid" data-appcateg="services" data-title="Timesheets" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Ftimesheet_grid/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="timesheet_grid" for="app_timesheet_grid">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Ftimesheet_grid%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Timesheets icon" alt="Odoo Timesheets icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Ftimesheet_grid%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Timesheets icon" alt="Odoo Timesheets icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Timesheets</div>
                 </label>
             </div>
@@ -773,7 +773,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_planning_field_service" id="app_planning_field_service" data-app="planning_field_service" data-app-name="planning_field_service" data-app-depends="planning,hr_skills,planning_field_service,hr,mail" data-appcateg="services" data-title="Field Service" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fplanning_field_service/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="planning_field_service" for="app_planning_field_service">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fplanning_field_service%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Field Service icon" alt="Odoo Field Service icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fplanning_field_service%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Field Service icon" alt="Odoo Field Service icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Field Service</div>
                 </label>
             </div>
@@ -784,7 +784,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_helpdesk" id="app_helpdesk" data-app="helpdesk" data-app-name="helpdesk" data-app-depends="mail,helpdesk" data-appcateg="services" data-title="Helpdesk" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhelpdesk/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="helpdesk" for="app_helpdesk">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhelpdesk%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Helpdesk icon" alt="Odoo Helpdesk icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhelpdesk%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Helpdesk icon" alt="Odoo Helpdesk icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Helpdesk</div>
                 </label>
             </div>
@@ -795,7 +795,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_appointment" id="app_appointment" data-app="appointment" data-app-name="appointment" data-app-depends="appointment,calendar,mail" data-appcateg="services" data-title="Appointments" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fappointment/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="appointment" for="app_appointment">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fappointment%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Appointments icon" alt="Odoo Appointments icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fappointment%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Appointments icon" alt="Odoo Appointments icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Appointments</div>
                 </label>
             </div>
@@ -806,7 +806,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_planning" id="app_planning" data-app="planning" data-app-name="planning" data-app-depends="hr,mail,hr_skills,planning" data-appcateg="services" data-title="Planning" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fplanning/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="planning" for="app_planning">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fplanning%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Planning icon" alt="Odoo Planning icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fplanning%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Planning icon" alt="Odoo Planning icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Planning</div>
                 </label>
             </div>
@@ -820,7 +820,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_documents" id="app_documents" data-app="documents" data-app-name="documents" data-app-depends="mail,documents" data-appcateg="productivity" data-title="Documents" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fdocuments/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="documents" for="app_documents">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fdocuments%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Documents icon" alt="Odoo Documents icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fdocuments%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Documents icon" alt="Odoo Documents icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Documents</div>
                 </label>
             </div>
@@ -831,7 +831,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_approvals" id="app_approvals" data-app="approvals" data-app-name="approvals" data-app-depends="hr,mail,hr_skills,approvals" data-appcateg="productivity" data-title="Approvals" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fapprovals/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="approvals" for="app_approvals">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fapprovals%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Approvals icon" alt="Odoo Approvals icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fapprovals%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Approvals icon" alt="Odoo Approvals icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Approvals</div>
                 </label>
             </div>
@@ -842,7 +842,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_knowledge" id="app_knowledge" data-app="knowledge" data-app-name="knowledge" data-app-depends="mail,knowledge" data-appcateg="productivity" data-title="Knowledge" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fknowledge/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="knowledge" for="app_knowledge">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fknowledge%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Knowledge icon" alt="Odoo Knowledge icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fknowledge%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Knowledge icon" alt="Odoo Knowledge icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Knowledge</div>
                 </label>
             </div>
@@ -856,7 +856,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_stock" id="app_stock" data-app="stock" data-app-name="stock" data-app-depends="mail,stock,stock_barcode" data-appcateg="supply_chain" data-title="Inventory" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fstock/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="stock" for="app_stock">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fstock%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Inventory icon" alt="Odoo Inventory icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fstock%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Inventory icon" alt="Odoo Inventory icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Inventory</div>
                 </label>
             </div>
@@ -867,7 +867,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_mrp" id="app_mrp" data-app="mrp" data-app-name="mrp" data-app-depends="hr_skills,stock_barcode,mrp,hr,mail,stock" data-appcateg="supply_chain" data-title="Manufacturing" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmrp/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="mrp" for="app_mrp">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmrp%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Manufacturing icon" alt="Odoo Manufacturing icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmrp%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Manufacturing icon" alt="Odoo Manufacturing icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Manufacturing</div>
                 </label>
             </div>
@@ -878,7 +878,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_purchase" id="app_purchase" data-app="purchase" data-app-name="purchase" data-app-depends="purchase,account,mail" data-appcateg="supply_chain" data-title="Purchase" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpurchase/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="purchase" for="app_purchase">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpurchase%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Purchase icon" alt="Odoo Purchase icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fpurchase%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Purchase icon" alt="Odoo Purchase icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Purchase</div>
                 </label>
             </div>
@@ -889,7 +889,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_maintenance" id="app_maintenance" data-app="maintenance" data-app-name="maintenance" data-app-depends="maintenance,mail" data-appcateg="supply_chain" data-title="Maintenance" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmaintenance/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="maintenance" for="app_maintenance">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmaintenance%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Maintenance icon" alt="Odoo Maintenance icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmaintenance%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Maintenance icon" alt="Odoo Maintenance icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Maintenance</div>
                 </label>
             </div>
@@ -900,7 +900,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_quality_control" id="app_quality_control" data-app="quality_control" data-app-name="quality_control" data-app-depends="quality_control,mail,stock,stock_barcode" data-appcateg="supply_chain" data-title="Quality" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fquality_control/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="quality_control" for="app_quality_control">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fquality_control%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Quality icon" alt="Odoo Quality icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fquality_control%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Quality icon" alt="Odoo Quality icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Quality</div>
                 </label>
             </div>
@@ -911,7 +911,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_repair" id="app_repair" data-app="repair" data-app-name="repair" data-app-depends="account,stock_barcode,repair,mail,stock,sale_management" data-appcateg="supply_chain" data-title="Repair" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Frepair/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="repair" for="app_repair">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Frepair%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Repair icon" alt="Odoo Repair icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Frepair%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Repair icon" alt="Odoo Repair icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Repair</div>
                 </label>
             </div>
@@ -925,7 +925,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_mass_mailing" id="app_mass_mailing" data-app="mass_mailing" data-app-name="mass_mailing" data-app-depends="contacts,mail,mass_mailing" data-appcateg="marketing" data-title="Email Marketing" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmass_mailing/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="mass_mailing" for="app_mass_mailing">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmass_mailing%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Email Marketing icon" alt="Odoo Email Marketing icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmass_mailing%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Email Marketing icon" alt="Odoo Email Marketing icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Email Marketing</div>
                 </label>
             </div>
@@ -936,7 +936,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_mass_mailing_sms" id="app_mass_mailing_sms" data-app="mass_mailing_sms" data-app-name="mass_mailing_sms" data-app-depends="mass_mailing_sms,contacts,mail,mass_mailing" data-appcateg="marketing" data-title="SMS Marketing" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmass_mailing_sms/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="mass_mailing_sms" for="app_mass_mailing_sms">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmass_mailing_sms%2Fstatic%2Fdescription%2Ficon.png" title="Odoo SMS Marketing icon" alt="Odoo SMS Marketing icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fmass_mailing_sms%2Fstatic%2Fdescription%2Ficon.png" title="Odoo SMS Marketing icon" alt="Odoo SMS Marketing icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">SMS Marketing</div>
                 </label>
             </div>
@@ -947,7 +947,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_survey" id="app_survey" data-app="survey" data-app-name="survey" data-app-depends="mail,survey" data-appcateg="marketing" data-title="Survey" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsurvey/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="survey" for="app_survey">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsurvey%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Survey icon" alt="Odoo Survey icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsurvey%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Survey icon" alt="Odoo Survey icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Survey</div>
                 </label>
             </div>
@@ -958,7 +958,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_social" id="app_social" data-app="social" data-app-name="social" data-app-depends="social,mail,im_livechat" data-appcateg="marketing" data-title="Social Marketing" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsocial/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="social" for="app_social">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsocial%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Social Marketing icon" alt="Odoo Social Marketing icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fsocial%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Social Marketing icon" alt="Odoo Social Marketing icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Social Marketing</div>
                 </label>
             </div>
@@ -972,7 +972,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_hr" id="app_hr" data-app="hr" data-app-name="hr" data-app-depends="hr,mail,hr_skills" data-appcateg="hr" data-title="Employees" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="hr" for="app_hr">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Employees icon" alt="Odoo Employees icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Employees icon" alt="Odoo Employees icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Employees</div>
                 </label>
             </div>
@@ -983,7 +983,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_hr_attendance" id="app_hr_attendance" data-app="hr_attendance" data-app-name="hr_attendance" data-app-depends="hr,mail,hr_skills,hr_attendance" data-appcateg="hr" data-title="Attendances" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_attendance/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="hr_attendance" for="app_hr_attendance">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_attendance%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Attendances icon" alt="Odoo Attendances icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_attendance%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Attendances icon" alt="Odoo Attendances icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Attendances</div>
                 </label>
             </div>
@@ -994,7 +994,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_hr_recruitment" id="app_hr_recruitment" data-app="hr_recruitment" data-app-name="hr_recruitment" data-app-depends="hr_skills,hr_recruitment,hr,mail,calendar" data-appcateg="hr" data-title="Recruitment" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_recruitment/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="hr_recruitment" for="app_hr_recruitment">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_recruitment%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Recruitment icon" alt="Odoo Recruitment icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_recruitment%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Recruitment icon" alt="Odoo Recruitment icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Recruitment</div>
                 </label>
             </div>
@@ -1005,7 +1005,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_hr_holidays" id="app_hr_holidays" data-app="hr_holidays" data-app-name="hr_holidays" data-app-depends="hr_holidays,hr_skills,hr,mail,calendar" data-appcateg="hr" data-title="Time Off" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_holidays/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="hr_holidays" for="app_hr_holidays">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_holidays%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Time Off icon" alt="Odoo Time Off icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_holidays%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Time Off icon" alt="Odoo Time Off icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Time Off</div>
                 </label>
             </div>
@@ -1016,7 +1016,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_hr_appraisal" id="app_hr_appraisal" data-app="hr_appraisal" data-app-name="hr_appraisal" data-app-depends="hr_appraisal,hr_skills,hr,mail,calendar" data-appcateg="hr" data-title="Appraisals" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_appraisal/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="hr_appraisal" for="app_hr_appraisal">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_appraisal%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Appraisals icon" alt="Odoo Appraisals icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_appraisal%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Appraisals icon" alt="Odoo Appraisals icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Appraisals</div>
                 </label>
             </div>
@@ -1027,7 +1027,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_fleet" id="app_fleet" data-app="fleet" data-app-name="fleet" data-app-depends="fleet,mail" data-appcateg="hr" data-title="Fleet" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Ffleet/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="fleet" for="app_fleet">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Ffleet%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Fleet icon" alt="Odoo Fleet icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Ffleet%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Fleet icon" alt="Odoo Fleet icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Fleet</div>
                 </label>
             </div>
@@ -1038,7 +1038,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_hr_payroll" id="app_hr_payroll" data-app="hr_payroll" data-app-name="hr_payroll" data-app-depends="hr_holidays,hr_skills,hr,mail,hr_payroll,calendar" data-appcateg="hr" data-title="Payroll" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_payroll/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="hr_payroll" for="app_hr_payroll">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_payroll%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Payroll icon" alt="Odoo Payroll icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fhr_payroll%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Payroll icon" alt="Odoo Payroll icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Payroll</div>
                 </label>
             </div>
@@ -1052,7 +1052,7 @@
                 <input type="checkbox" class="openerp_enterprise_trial_app_checkbox form-check-input d-none" name="app_web_studio" id="app_web_studio" data-app="web_studio" data-app-name="web_studio" data-app-depends="mail,web_studio" data-appcateg="customizations" data-title="Studio" data-icon="/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fweb_studio/static/description/icon.png"/>
                 
                 <label class="form-check-label d-flex align-items-center h-100 rounded-1 shadow-sm p-3" data-app="web_studio" for="app_web_studio">
-                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fweb_studio%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Studio icon" alt="Odoo Studio icon" loading="lazy"/>
+                    <img onerror="this.src = &#39;/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fbase/static/description/icon.png&#39;" width="32px" class="me-3" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fdownload.odoocdn.com%2Ficons%2Fweb_studio%2Fstatic%2Fdescription%2Ficon.png" title="Odoo Studio icon" alt="Odoo Studio icon" loading="lazy"/>
                     <div class="openerp_enterprise_pricing_app_name fs-6 fw-bold">Studio</div>
                 </label>
             </div>
@@ -1977,7 +1977,7 @@
                                     <input type="hidden" id="verification_otp" name="verification_otp" value="" autocomplete="off"/>
 
                                     <div class="small text-center mb-4" role="alert">
-                                        By clicking on <b>Start Now</b>, you accept our <a href="http://127.0.0.1:8069/terms" class="text-decoration-underline" target="_blank">Subscription Agreement</a> and <a href="http://127.0.0.1:8069/privacy" class="text-decoration-underline" target="_blank">Privacy Policy</a>
+                                        By clicking on <b>Start Now</b>, you accept our <a href="http://127.0.0.1:8090/terms" class="text-decoration-underline" target="_blank">Subscription Agreement</a> and <a href="http://127.0.0.1:8090/privacy" class="text-decoration-underline" target="_blank">Privacy Policy</a>
                                     </div>
                                     <div class="o_trial_step_2_button text-center">
                                         <button type="submit" value="Start Now" class="btn btn-lg btn-primary">Start Now</button>
@@ -2062,10 +2062,10 @@
                             </p>
                         </div>
                         <div class="modal-body bg-200">
-                            <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2F2016%2Flive-support%2Finfo.gif" class="img img-fluid" alt="Live support on Youtube" loading="lazy"/>
+                            <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2F2016%2Flive-support%2Finfo.gif" class="img img-fluid" alt="Live support on Youtube" loading="lazy"/>
                         </div>
                         <div class="modal-footer">
-                            <a class="btn btn-primary btn-lg" target="_blank" href="http://127.0.0.1:8069/event/odoo-experience-2026-9099/track">Watch now<i class="fa fa-1x fa-long-arrow-right ms-1"></i></a>
+                            <a class="btn btn-primary btn-lg" target="_blank" href="http://127.0.0.1:8090/event/odoo-experience-2026-9099/track">Watch now<i class="fa fa-1x fa-long-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>

@@ -1,0 +1,29 @@
+2026-12-08 20:00:50.316 GMT [13200] LOG:  starting PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+2026-12-08 20:00:50.316 GMT [13200] LOG:  listening on IPv4 address "127.0.0.1", port 5434
+2026-12-08 20:00:50.484 GMT [18272] LOG:  database system was shut down at 2026-12-08 19:39:03 GMT
+2026-12-08 20:00:50.537 GMT [13200] LOG:  database system is ready to accept connections
+2026-12-08 20:05:50.359 GMT [16276] LOG:  checkpoint starting: time
+2026-12-08 20:05:50.535 GMT [16276] LOG:  checkpoint complete: wrote 2 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.012 s, sync=0.015 s, total=0.178 s; sync files=3, longest=0.007 s, average=0.005 s; distance=0 kB, estimate=0 kB; lsn=0/BEC17000, redo lsn=0/BEC16FC8
+2026-12-08 20:08:14.590 GMT [3512] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-08 20:08:14.591 GMT [4712] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-08 20:08:14.591 GMT [20804] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-08 20:08:14.591 GMT [21588] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-08 20:08:17.725 GMT [16276] LOG:  checkpoint starting: immediate force wait
+2026-12-08 20:08:18.039 GMT [16276] LOG:  checkpoint complete: wrote 28 buffers (0.2%); 0 WAL file(s) added, 0 removed, 2 recycled; write=0.011 s, sync=0.258 s, total=0.314 s; sync files=9, longest=0.227 s, average=0.029 s; distance=30022 kB, estimate=30022 kB; lsn=0/C0968930, redo lsn=0/C09688F8
+2026-12-08 20:13:17.041 GMT [16276] LOG:  checkpoint starting: time
+2026-12-08 20:13:20.440 GMT [16276] LOG:  checkpoint complete: wrote 32 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.333 s, sync=0.048 s, total=3.400 s; sync files=13, longest=0.012 s, average=0.004 s; distance=120 kB, estimate=27032 kB; lsn=0/C0986CB8, redo lsn=0/C0986C80
+2026-12-08 20:24:05.809 GMT [10496] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-08 20:24:05.809 GMT [19608] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-08 20:24:05.829 GMT [13200] LOG:  received fast shutdown request
+2026-12-08 20:24:05.834 GMT [13200] LOG:  aborting any active transactions
+2026-12-08 20:24:05.853 GMT [13200] LOG:  background worker "logical replication launcher" (PID 3976) exited with exit code 1
+2026-12-08 20:24:05.854 GMT [16276] LOG:  shutting down
+2026-12-08 20:24:05.858 GMT [16276] LOG:  checkpoint starting: shutdown immediate
+2026-12-08 20:24:05.876 GMT [16276] LOG:  checkpoint complete: wrote 0 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.023 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=24328 kB; lsn=0/C0986D68, redo lsn=0/C0986D68
+2026-12-08 20:24:05.892 GMT [13200] LOG:  database system is shut down

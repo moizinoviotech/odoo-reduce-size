@@ -1,0 +1,13 @@
+2026-12-07 18:12:52.023 GMT [17876] LOG:  starting PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+2026-12-07 18:12:52.024 GMT [17876] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-07 18:12:52.099 GMT [13644] LOG:  database system was shut down at 2026-12-07 18:02:16 GMT
+2026-12-07 18:12:52.100 GMT [13644] LOG:  starting backup recovery with redo LSN 0/90000028, checkpoint LSN 0/90000060, on timeline ID 1
+2026-12-07 18:12:52.100 GMT [13644] LOG:  invalid checkpoint record
+2026-12-07 18:12:52.100 GMT [13644] FATAL:  could not locate required checkpoint record
+2026-12-07 18:12:52.100 GMT [13644] HINT:  If you are restoring from a backup, touch "C:/Users/Moiz Ahmed/Desktop/odoo/pgdata_salvage/recovery.signal" and add required recovery options.
+	If you are not restoring from a backup, try removing the file "C:/Users/Moiz Ahmed/Desktop/odoo/pgdata_salvage/backup_label".
+	Be careful: removing "C:/Users/Moiz Ahmed/Desktop/odoo/pgdata_salvage/backup_label" will result in a corrupt cluster if restoring from a backup.
+2026-12-07 18:12:52.116 GMT [17876] LOG:  startup process (PID 13644) exited with exit code 1
+2026-12-07 18:12:52.116 GMT [17876] LOG:  terminating any other active server processes
+2026-12-07 18:12:52.216 GMT [17876] LOG:  shutting down due to startup process failure
+2026-12-07 18:12:52.219 GMT [17876] LOG:  database system is shut down

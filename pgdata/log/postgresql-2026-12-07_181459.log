@@ -1,0 +1,842 @@
+2026-12-07 18:14:59.569 GMT [8676] LOG:  starting PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+2026-12-07 18:14:59.570 GMT [8676] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-07 18:14:59.636 GMT [16520] LOG:  database system was shut down at 2026-12-07 18:14:01 GMT
+2026-12-07 18:14:59.658 GMT [8676] LOG:  database system is ready to accept connections
+2026-12-07 18:19:59.647 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 18:19:59.690 GMT [9984] LOG:  checkpoint complete: wrote 2 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.008 s, total=0.044 s; sync files=3, longest=0.005 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/910001F8, redo lsn=0/910001C0
+2026-12-07 18:43:02.335 GMT [12296] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:43:02.336 GMT [12776] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:43:02.336 GMT [9760] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:44:59.730 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 18:46:34.646 GMT [9984] LOG:  checkpoint complete: wrote 883 buffers (5.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=93.888 s, sync=0.999 s, total=94.917 s; sync files=371, longest=0.010 s, average=0.003 s; distance=5115 kB, estimate=5115 kB; lsn=0/9154BF08, redo lsn=0/914FEEA8
+2026-12-07 18:49:59.676 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 18:50:07.790 GMT [9984] LOG:  checkpoint complete: wrote 75 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.911 s, sync=0.178 s, total=8.115 s; sync files=57, longest=0.006 s, average=0.004 s; distance=345 kB, estimate=4638 kB; lsn=0/91555418, redo lsn=0/915553E0
+2026-12-07 18:54:39.596 GMT [7000] ERROR:  could not serialize access due to concurrent update
+2026-12-07 18:54:39.596 GMT [7000] STATEMENT:  
+	            WITH last_cron_progress AS (
+	                SELECT id as progress_id, cron_id, timed_out_counter, done, remaining
+	                FROM ir_cron_progress
+	                WHERE cron_id = 15
+	                ORDER BY id DESC
+	                LIMIT 1
+	            )
+	            SELECT *
+	            FROM ir_cron
+	            LEFT JOIN last_cron_progress lcp ON lcp.cron_id = ir_cron.id
+	            WHERE id = 15 AND 
+	            active IS TRUE
+	            AND (nextcall <= '2026-12-07T18:54:39.567884'::timestamp
+	                OR id IN (
+	                    SELECT cron_id
+	                    FROM ir_cron_trigger
+	                    WHERE call_at <= '2026-12-07T18:54:39.567884'::timestamp
+	                )
+	            )
+	        
+	            FOR NO KEY UPDATE SKIP LOCKED
+	        
+2026-12-07 18:54:46.248 GMT [6628] ERROR:  could not serialize access due to concurrent update
+2026-12-07 18:54:46.248 GMT [6628] STATEMENT:  
+	            WITH last_cron_progress AS (
+	                SELECT id as progress_id, cron_id, timed_out_counter, done, remaining
+	                FROM ir_cron_progress
+	                WHERE cron_id = 15
+	                ORDER BY id DESC
+	                LIMIT 1
+	            )
+	            SELECT *
+	            FROM ir_cron
+	            LEFT JOIN last_cron_progress lcp ON lcp.cron_id = ir_cron.id
+	            WHERE id = 15 AND 
+	            active IS TRUE
+	            AND (nextcall <= '2026-12-07T18:54:46.231988'::timestamp
+	                OR id IN (
+	                    SELECT cron_id
+	                    FROM ir_cron_trigger
+	                    WHERE call_at <= '2026-12-07T18:54:46.231988'::timestamp
+	                )
+	            )
+	        
+	            FOR NO KEY UPDATE SKIP LOCKED
+	        
+2026-12-07 18:54:49.158 GMT [16816] ERROR:  could not serialize access due to concurrent update
+2026-12-07 18:54:49.158 GMT [16816] STATEMENT:  
+	            WITH last_cron_progress AS (
+	                SELECT id as progress_id, cron_id, timed_out_counter, done, remaining
+	                FROM ir_cron_progress
+	                WHERE cron_id = 20
+	                ORDER BY id DESC
+	                LIMIT 1
+	            )
+	            SELECT *
+	            FROM ir_cron
+	            LEFT JOIN last_cron_progress lcp ON lcp.cron_id = ir_cron.id
+	            WHERE id = 20 AND 
+	            active IS TRUE
+	            AND (nextcall <= '2026-12-07T18:54:49.148166'::timestamp
+	                OR id IN (
+	                    SELECT cron_id
+	                    FROM ir_cron_trigger
+	                    WHERE call_at <= '2026-12-07T18:54:49.148166'::timestamp
+	                )
+	            )
+	        
+	            FOR NO KEY UPDATE SKIP LOCKED
+	        
+2026-12-07 18:54:52.995 GMT [16816] ERROR:  could not serialize access due to concurrent update
+2026-12-07 18:54:52.995 GMT [16816] STATEMENT:  
+	            WITH last_cron_progress AS (
+	                SELECT id as progress_id, cron_id, timed_out_counter, done, remaining
+	                FROM ir_cron_progress
+	                WHERE cron_id = 15
+	                ORDER BY id DESC
+	                LIMIT 1
+	            )
+	            SELECT *
+	            FROM ir_cron
+	            LEFT JOIN last_cron_progress lcp ON lcp.cron_id = ir_cron.id
+	            WHERE id = 15 AND 
+	            active IS TRUE
+	            AND (nextcall <= '2026-12-07T18:54:52.976847'::timestamp
+	                OR id IN (
+	                    SELECT cron_id
+	                    FROM ir_cron_trigger
+	                    WHERE call_at <= '2026-12-07T18:54:52.976847'::timestamp
+	                )
+	            )
+	        
+	            FOR NO KEY UPDATE SKIP LOCKED
+	        
+2026-12-07 18:54:59.800 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 18:55:52.908 GMT [9984] LOG:  checkpoint complete: wrote 464 buffers (2.8%); 0 WAL file(s) added, 0 removed, 0 recycled; write=51.647 s, sync=1.444 s, total=53.108 s; sync files=847, longest=0.013 s, average=0.002 s; distance=3500 kB, estimate=4524 kB; lsn=0/9194A588, redo lsn=0/918C0420
+2026-12-07 18:58:31.914 GMT [13568] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:58:31.914 GMT [16116] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:58:31.914 GMT [584] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:58:31.914 GMT [8764] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:58:31.914 GMT [16356] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:58:31.914 GMT [18280] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:58:31.914 GMT [16500] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:58:31.914 GMT [7156] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 18:59:59.913 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:00:01.902 GMT [14076] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:00:01.902 GMT [5056] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:00:01.902 GMT [9640] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:00:01.902 GMT [17780] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:00:01.903 GMT [2636] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:00:01.904 GMT [14588] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:00:01.904 GMT [17148] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:00:01.904 GMT [7552] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:00:21.993 GMT [9984] LOG:  checkpoint complete: wrote 201 buffers (1.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=21.705 s, sync=0.357 s, total=22.081 s; sync files=102, longest=0.010 s, average=0.004 s; distance=689 kB, estimate=4140 kB; lsn=0/9196CB20, redo lsn=0/9196CAB0
+2026-12-07 19:01:43.353 GMT [3976] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:01:43.353 GMT [5072] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:01:43.353 GMT [16476] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:04:59.997 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:05:19.971 GMT [9984] LOG:  checkpoint complete: wrote 182 buffers (1.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=19.439 s, sync=0.494 s, total=19.975 s; sync files=87, longest=0.136 s, average=0.006 s; distance=905 kB, estimate=3817 kB; lsn=0/91A4EF58, redo lsn=0/91A4EEE8
+2026-12-07 19:06:57.632 GMT [15188] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.632 GMT [5276] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.632 GMT [11944] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.632 GMT [8900] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.632 GMT [16832] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.632 GMT [16332] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.632 GMT [14932] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.632 GMT [16232] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.632 GMT [3016] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.632 GMT [15612] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.634 GMT [8532] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.634 GMT [13508] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.635 GMT [10096] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.635 GMT [9412] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:06:57.635 GMT [4656] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:09:59.977 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:10:11.318 GMT [9984] LOG:  checkpoint complete: wrote 102 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=11.086 s, sync=0.229 s, total=11.341 s; sync files=84, longest=0.006 s, average=0.003 s; distance=753 kB, estimate=3510 kB; lsn=0/91B27900, redo lsn=0/91B0B500
+2026-12-07 19:11:46.434 GMT [7288] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.434 GMT [1136] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.434 GMT [5016] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.434 GMT [2392] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.434 GMT [10844] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.434 GMT [16756] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.435 GMT [5624] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.435 GMT [1468] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.435 GMT [9228] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.435 GMT [17828] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.435 GMT [8152] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.436 GMT [15344] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.436 GMT [3064] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.436 GMT [17832] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:11:46.436 GMT [12452] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:13:31.548 GMT [16328] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:13:31.548 GMT [10800] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:13:31.548 GMT [18360] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:13:31.549 GMT [12472] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:13:31.549 GMT [12776] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:13:31.549 GMT [11500] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:13:31.549 GMT [7552] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:13:31.549 GMT [11156] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:13:31.549 GMT [1272] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:13:31.550 GMT [8020] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:14:59.330 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:15:04.180 GMT [9984] LOG:  checkpoint complete: wrote 46 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.716 s, sync=0.115 s, total=4.851 s; sync files=44, longest=0.009 s, average=0.003 s; distance=121 kB, estimate=3172 kB; lsn=0/91B29B28, redo lsn=0/91B29AF0
+2026-12-07 19:15:17.371 GMT [1780] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:15:17.371 GMT [1544] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:15:17.371 GMT [17192] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:15:17.371 GMT [11872] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:15:17.371 GMT [13784] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:15:17.371 GMT [13268] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:15:17.372 GMT [17548] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:15:17.372 GMT [7388] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:15:17.372 GMT [14524] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:15:17.372 GMT [8912] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:16:23.451 GMT [11168] ERROR:  could not serialize access due to concurrent update
+2026-12-07 19:16:23.451 GMT [11168] STATEMENT:  
+	            WITH last_cron_progress AS (
+	                SELECT id as progress_id, cron_id, timed_out_counter, done, remaining
+	                FROM ir_cron_progress
+	                WHERE cron_id = 44
+	                ORDER BY id DESC
+	                LIMIT 1
+	            )
+	            SELECT *
+	            FROM ir_cron
+	            LEFT JOIN last_cron_progress lcp ON lcp.cron_id = ir_cron.id
+	            WHERE id = 44 AND 
+	            active IS TRUE
+	            AND (nextcall <= '2026-12-07T19:16:23.442182'::timestamp
+	                OR id IN (
+	                    SELECT cron_id
+	                    FROM ir_cron_trigger
+	                    WHERE call_at <= '2026-12-07T19:16:23.442182'::timestamp
+	                )
+	            )
+	        
+	            FOR NO KEY UPDATE SKIP LOCKED
+	        
+2026-12-07 19:19:59.182 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:20:22.846 GMT [9984] LOG:  checkpoint complete: wrote 218 buffers (1.3%); 1 WAL file(s) added, 0 removed, 0 recycled; write=23.066 s, sync=0.462 s, total=23.664 s; sync files=203, longest=0.010 s, average=0.003 s; distance=1024 kB, estimate=2957 kB; lsn=0/91C29D18, redo lsn=0/91C29CE0
+2026-12-07 19:24:59.851 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:25:12.610 GMT [9984] LOG:  checkpoint complete: wrote 118 buffers (0.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=12.506 s, sync=0.216 s, total=12.759 s; sync files=81, longest=0.005 s, average=0.003 s; distance=368 kB, estimate=2698 kB; lsn=0/91C8DB28, redo lsn=0/91C85E20
+2026-12-07 19:27:53.232 GMT [12480] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:27:53.232 GMT [16868] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:27:53.232 GMT [14576] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:27:53.232 GMT [5864] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:27:53.232 GMT [18100] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:27:53.232 GMT [17572] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:27:53.233 GMT [5952] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:27:53.233 GMT [11480] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.144 GMT [15016] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.146 GMT [16740] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.146 GMT [10264] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.146 GMT [13204] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.146 GMT [17252] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.146 GMT [4832] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.147 GMT [6064] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.147 GMT [11360] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.148 GMT [14980] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.148 GMT [2100] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.150 GMT [5228] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.150 GMT [18184] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.150 GMT [15944] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.152 GMT [9664] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:28:44.161 GMT [11312] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 19:29:59.625 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:30:08.791 GMT [9984] LOG:  checkpoint complete: wrote 86 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=8.951 s, sync=0.193 s, total=9.167 s; sync files=61, longest=0.011 s, average=0.004 s; distance=255 kB, estimate=2454 kB; lsn=0/91CC5DF8, redo lsn=0/91CC5DC0
+2026-12-07 19:34:59.808 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:35:04.974 GMT [9984] LOG:  checkpoint complete: wrote 49 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.043 s, sync=0.102 s, total=5.167 s; sync files=42, longest=0.004 s, average=0.003 s; distance=104 kB, estimate=2219 kB; lsn=0/91CDFE30, redo lsn=0/91CDFDF8
+2026-12-07 19:39:59.983 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:40:03.935 GMT [9984] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.837 s, sync=0.091 s, total=3.952 s; sync files=38, longest=0.004 s, average=0.003 s; distance=86 kB, estimate=2005 kB; lsn=0/91CF57A8, redo lsn=0/91CF5770
+2026-12-07 19:44:59.952 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:45:03.880 GMT [9984] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.771 s, sync=0.135 s, total=3.928 s; sync files=38, longest=0.005 s, average=0.004 s; distance=93 kB, estimate=1814 kB; lsn=0/91D0CEE0, redo lsn=0/91D0CEA8
+2026-12-07 19:49:59.887 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:50:03.843 GMT [9984] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.834 s, sync=0.095 s, total=3.957 s; sync files=38, longest=0.004 s, average=0.003 s; distance=93 kB, estimate=1642 kB; lsn=0/91D244E0, redo lsn=0/91D24470
+2026-12-07 19:54:59.841 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 19:55:02.967 GMT [9984] LOG:  checkpoint complete: wrote 31 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.017 s, sync=0.081 s, total=3.127 s; sync files=26, longest=0.012 s, average=0.004 s; distance=77 kB, estimate=1486 kB; lsn=0/91D519E8, redo lsn=0/91D37A08
+2026-12-07 19:59:59.960 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 20:00:05.573 GMT [9984] LOG:  checkpoint complete: wrote 53 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.449 s, sync=0.135 s, total=5.613 s; sync files=48, longest=0.005 s, average=0.003 s; distance=116 kB, estimate=1349 kB; lsn=0/91D6E230, redo lsn=0/91D54AD0
+2026-12-07 20:09:59.611 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 20:10:07.815 GMT [9984] LOG:  checkpoint complete: wrote 76 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=8.011 s, sync=0.166 s, total=8.205 s; sync files=58, longest=0.005 s, average=0.003 s; distance=353 kB, estimate=1249 kB; lsn=0/91DCFBA0, redo lsn=0/91DAD238
+2026-12-07 20:14:59.823 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 20:15:05.243 GMT [9984] LOG:  checkpoint complete: wrote 51 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.310 s, sync=0.083 s, total=5.421 s; sync files=27, longest=0.005 s, average=0.004 s; distance=231 kB, estimate=1147 kB; lsn=0/91E02FD8, redo lsn=0/91DE6E50
+2026-12-07 20:19:59.259 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 20:20:02.706 GMT [9984] LOG:  checkpoint complete: wrote 33 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.273 s, sync=0.144 s, total=3.447 s; sync files=33, longest=0.056 s, average=0.005 s; distance=112 kB, estimate=1044 kB; lsn=0/91E03278, redo lsn=0/91E03240
+2026-12-07 20:24:59.710 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 20:25:05.919 GMT [9984] LOG:  checkpoint complete: wrote 59 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.063 s, sync=0.121 s, total=6.210 s; sync files=47, longest=0.004 s, average=0.003 s; distance=189 kB, estimate=958 kB; lsn=0/91E4C278, redo lsn=0/91E326F8
+2026-12-07 20:29:59.935 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 20:30:04.917 GMT [9984] LOG:  checkpoint complete: wrote 46 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.824 s, sync=0.141 s, total=4.983 s; sync files=39, longest=0.006 s, average=0.004 s; distance=137 kB, estimate=876 kB; lsn=0/91E54DF0, redo lsn=0/91E54D80
+2026-12-07 20:35:05.388 GMT [4572] ERROR:  could not serialize access due to concurrent update
+2026-12-07 20:35:05.388 GMT [4572] STATEMENT:  
+	            WITH last_cron_progress AS (
+	                SELECT id as progress_id, cron_id, timed_out_counter, done, remaining
+	                FROM ir_cron_progress
+	                WHERE cron_id = 43
+	                ORDER BY id DESC
+	                LIMIT 1
+	            )
+	            SELECT *
+	            FROM ir_cron
+	            LEFT JOIN last_cron_progress lcp ON lcp.cron_id = ir_cron.id
+	            WHERE id = 43 AND 
+	            active IS TRUE
+	            AND (nextcall <= '2026-12-07T20:35:05.379583'::timestamp
+	                OR id IN (
+	                    SELECT cron_id
+	                    FROM ir_cron_trigger
+	                    WHERE call_at <= '2026-12-07T20:35:05.379583'::timestamp
+	                )
+	            )
+	        
+	            FOR NO KEY UPDATE SKIP LOCKED
+	        
+2026-12-07 20:39:59.924 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 20:40:04.696 GMT [9984] LOG:  checkpoint complete: wrote 46 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.610 s, sync=0.136 s, total=4.772 s; sync files=38, longest=0.005 s, average=0.004 s; distance=110 kB, estimate=799 kB; lsn=0/91E70870, redo lsn=0/91E70838
+2026-12-07 20:44:59.703 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 20:45:03.942 GMT [9984] LOG:  checkpoint complete: wrote 42 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.104 s, sync=0.106 s, total=4.239 s; sync files=38, longest=0.005 s, average=0.003 s; distance=98 kB, estimate=729 kB; lsn=0/91E892E0, redo lsn=0/91E892A8
+2026-12-07 20:49:59.947 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 20:50:03.876 GMT [9984] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.744 s, sync=0.161 s, total=3.930 s; sync files=38, longest=0.032 s, average=0.005 s; distance=105 kB, estimate=667 kB; lsn=0/91EA3AC8, redo lsn=0/91EA3A90
+2026-12-07 20:54:59.891 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 20:55:06.092 GMT [9984] LOG:  checkpoint complete: wrote 59 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.028 s, sync=0.148 s, total=6.201 s; sync files=55, longest=0.005 s, average=0.003 s; distance=163 kB, estimate=617 kB; lsn=0/91ECCAA0, redo lsn=0/91ECCA68
+2026-12-07 21:17:29.267 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 21:17:35.646 GMT [9984] LOG:  checkpoint complete: wrote 57 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.919 s, sync=0.428 s, total=6.379 s; sync files=46, longest=0.122 s, average=0.010 s; distance=161 kB, estimate=571 kB; lsn=0/91EF4EE8, redo lsn=0/91EF4EB0
+2026-12-07 21:22:29.653 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 21:22:34.830 GMT [9984] LOG:  checkpoint complete: wrote 49 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.017 s, sync=0.134 s, total=5.178 s; sync files=47, longest=0.005 s, average=0.003 s; distance=128 kB, estimate=527 kB; lsn=0/91F152A0, redo lsn=0/91F15268
+2026-12-07 21:27:29.852 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 21:27:35.774 GMT [9984] LOG:  checkpoint complete: wrote 56 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.799 s, sync=0.101 s, total=5.923 s; sync files=38, longest=0.004 s, average=0.003 s; distance=211 kB, estimate=495 kB; lsn=0/91F4A1C0, redo lsn=0/91F4A188
+2026-12-07 21:32:29.781 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 21:32:33.838 GMT [9984] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.897 s, sync=0.134 s, total=4.057 s; sync files=38, longest=0.033 s, average=0.004 s; distance=111 kB, estimate=457 kB; lsn=0/91F65FF0, redo lsn=0/91F65FB8
+2026-12-07 21:37:29.842 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 21:37:37.784 GMT [9984] LOG:  checkpoint complete: wrote 74 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.771 s, sync=0.145 s, total=7.942 s; sync files=53, longest=0.004 s, average=0.003 s; distance=345 kB, estimate=446 kB; lsn=0/91FBC798, redo lsn=0/91FBC760
+2026-12-07 21:42:29.791 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 21:42:38.400 GMT [9984] LOG:  checkpoint complete: wrote 81 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=8.397 s, sync=0.182 s, total=8.609 s; sync files=49, longest=0.006 s, average=0.004 s; distance=267 kB, estimate=428 kB; lsn=0/91FFF4D0, redo lsn=0/91FFF498
+2026-12-07 21:47:29.406 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 21:47:33.447 GMT [9984] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 1 recycled; write=3.861 s, sync=0.137 s, total=4.041 s; sync files=38, longest=0.005 s, average=0.004 s; distance=112 kB, estimate=396 kB; lsn=0/9201B890, redo lsn=0/9201B858
+2026-12-07 21:55:30.887 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 21:55:38.032 GMT [9984] LOG:  checkpoint complete: wrote 58 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.050 s, sync=0.774 s, total=7.146 s; sync files=54, longest=0.147 s, average=0.015 s; distance=165 kB, estimate=373 kB; lsn=0/92044E20, redo lsn=0/92044DE8
+2026-12-07 21:55:45.541 GMT [18828] ERROR:  could not serialize access due to concurrent update
+2026-12-07 21:55:45.541 GMT [18828] STATEMENT:  
+	            WITH last_cron_progress AS (
+	                SELECT id as progress_id, cron_id, timed_out_counter, done, remaining
+	                FROM ir_cron_progress
+	                WHERE cron_id = 43
+	                ORDER BY id DESC
+	                LIMIT 1
+	            )
+	            SELECT *
+	            FROM ir_cron
+	            LEFT JOIN last_cron_progress lcp ON lcp.cron_id = ir_cron.id
+	            WHERE id = 43 AND 
+	            active IS TRUE
+	            AND (nextcall <= '2026-12-07T21:55:45.522943'::timestamp
+	                OR id IN (
+	                    SELECT cron_id
+	                    FROM ir_cron_trigger
+	                    WHERE call_at <= '2026-12-07T21:55:45.522943'::timestamp
+	                )
+	            )
+	        
+	            FOR NO KEY UPDATE SKIP LOCKED
+	        
+2026-12-07 21:59:49.718 GMT [9984] LOG:  checkpoint starting: force wait
+2026-12-07 21:59:55.375 GMT [9984] LOG:  checkpoint complete: wrote 53 buffers (0.3%); 0 WAL file(s) added, 0 removed, 1 recycled; write=5.441 s, sync=0.182 s, total=5.658 s; sync files=46, longest=0.022 s, average=0.004 s; distance=16108 kB, estimate=16108 kB; lsn=0/93000098, redo lsn=0/93000028
+2026-12-07 22:04:49.382 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:04:53.815 GMT [9984] LOG:  checkpoint complete: wrote 42 buffers (0.3%); 0 WAL file(s) added, 0 removed, 1 recycled; write=4.301 s, sync=0.095 s, total=4.434 s; sync files=38, longest=0.004 s, average=0.003 s; distance=16504 kB, estimate=16504 kB; lsn=0/9401E090, redo lsn=0/9401E058
+2026-12-07 22:09:49.817 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:09:53.873 GMT [9984] LOG:  checkpoint complete: wrote 40 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.937 s, sync=0.097 s, total=4.057 s; sync files=38, longest=0.004 s, average=0.003 s; distance=128 kB, estimate=14866 kB; lsn=0/9403E0B8, redo lsn=0/9403E080
+2026-12-07 22:14:49.898 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:14:53.790 GMT [9984] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.738 s, sync=0.127 s, total=3.892 s; sync files=38, longest=0.005 s, average=0.004 s; distance=115 kB, estimate=13391 kB; lsn=0/9405ACF8, redo lsn=0/9405ACC0
+2026-12-07 22:19:08.882 GMT [1144] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 22:19:08.883 GMT [16240] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 22:19:08.883 GMT [9648] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 22:19:08.883 GMT [3364] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 22:19:08.884 GMT [8752] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 22:19:08.884 GMT [19132] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 22:19:08.884 GMT [15744] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 22:19:08.885 GMT [17572] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 22:19:49.806 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:19:54.897 GMT [9984] LOG:  checkpoint complete: wrote 47 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.905 s, sync=0.164 s, total=5.092 s; sync files=47, longest=0.006 s, average=0.004 s; distance=144 kB, estimate=12066 kB; lsn=0/9407EFE0, redo lsn=0/9407EFA8
+2026-12-07 22:24:49.894 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:24:59.211 GMT [9984] LOG:  checkpoint complete: wrote 89 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=9.144 s, sync=0.143 s, total=9.317 s; sync files=57, longest=0.004 s, average=0.003 s; distance=303 kB, estimate=10890 kB; lsn=0/940CAFD0, redo lsn=0/940CAF98
+2026-12-07 22:29:49.227 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:29:54.971 GMT [9984] LOG:  checkpoint complete: wrote 54 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.556 s, sync=0.167 s, total=5.744 s; sync files=47, longest=0.006 s, average=0.004 s; distance=157 kB, estimate=9817 kB; lsn=0/940F2448, redo lsn=0/940F2410
+2026-12-07 22:34:49.977 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:34:53.969 GMT [9984] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.847 s, sync=0.129 s, total=3.993 s; sync files=38, longest=0.005 s, average=0.004 s; distance=113 kB, estimate=8846 kB; lsn=0/9410E870, redo lsn=0/9410E838
+2026-12-07 22:36:05.712 GMT [19328] FATAL:  terminating connection due to administrator command
+2026-12-07 22:36:05.712 GMT [16280] FATAL:  terminating connection due to administrator command
+2026-12-07 22:39:49.326 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:44:23.393 GMT [9984] LOG:  checkpoint complete: wrote 1313 buffers (8.0%); 0 WAL file(s) added, 0 removed, 3 recycled; write=269.713 s, sync=4.297 s, total=274.068 s; sync files=5956, longest=0.016 s, average=0.001 s; distance=60628 kB, estimate=60628 kB; lsn=0/97C64650, redo lsn=0/97C439D0
+2026-12-07 22:49:49.435 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:49:55.936 GMT [9984] LOG:  checkpoint complete: wrote 61 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.331 s, sync=0.141 s, total=6.501 s; sync files=50, longest=0.010 s, average=0.003 s; distance=160 kB, estimate=54581 kB; lsn=0/97C6BBE8, redo lsn=0/97C6BBB0
+2026-12-07 22:54:49.939 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:54:58.067 GMT [9984] LOG:  checkpoint complete: wrote 75 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.931 s, sync=0.167 s, total=8.129 s; sync files=66, longest=0.004 s, average=0.003 s; distance=207 kB, estimate=49144 kB; lsn=0/97C9F938, redo lsn=0/97C9F900
+2026-12-07 22:59:49.072 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 22:59:56.565 GMT [9984] LOG:  checkpoint complete: wrote 60 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.318 s, sync=0.147 s, total=7.494 s; sync files=53, longest=0.004 s, average=0.003 s; distance=155 kB, estimate=44245 kB; lsn=0/97CC6878, redo lsn=0/97CC6840
+2026-12-07 23:04:49.585 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 23:04:55.132 GMT [9984] LOG:  checkpoint complete: wrote 52 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.352 s, sync=0.167 s, total=5.548 s; sync files=45, longest=0.006 s, average=0.004 s; distance=126 kB, estimate=39833 kB; lsn=0/97CE6448, redo lsn=0/97CE6410
+2026-12-07 23:09:27.316 GMT [7824] FATAL:  terminating connection due to administrator command
+2026-12-07 23:09:27.317 GMT [11892] FATAL:  terminating connection due to administrator command
+2026-12-07 23:09:49.491 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 23:14:22.223 GMT [9984] LOG:  checkpoint complete: wrote 1235 buffers (7.5%); 0 WAL file(s) added, 0 removed, 4 recycled; write=269.498 s, sync=3.181 s, total=272.732 s; sync files=5964, longest=0.030 s, average=0.001 s; distance=59961 kB, estimate=59961 kB; lsn=0/9B7C96E8, redo lsn=0/9B774B48
+2026-12-07 23:18:46.190 GMT [13472] ERROR:  function pg_terminate_backend(integer) does not exist at character 8
+2026-12-07 23:18:46.190 GMT [13472] HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+2026-12-07 23:18:46.190 GMT [13472] STATEMENT:  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='demo-website-co' AND pid <> pg_backend_pid();
+2026-12-07 23:18:46.305 GMT [19472] ERROR:  function pg_terminate_backend(integer) does not exist at character 8
+2026-12-07 23:18:46.305 GMT [19472] HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+2026-12-07 23:18:46.305 GMT [19472] STATEMENT:  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='enttest4' AND pid <> pg_backend_pid();
+2026-12-07 23:18:46.356 GMT [8900] ERROR:  function pg_terminate_backend(integer) does not exist at character 8
+2026-12-07 23:18:46.356 GMT [8900] HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+2026-12-07 23:18:46.356 GMT [8900] STATEMENT:  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='sdfc' AND pid <> pg_backend_pid();
+2026-12-07 23:18:46.407 GMT [19904] ERROR:  function pg_terminate_backend(integer) does not exist at character 8
+2026-12-07 23:18:46.407 GMT [19904] HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+2026-12-07 23:18:46.407 GMT [19904] STATEMENT:  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='wertyre1254' AND pid <> pg_backend_pid();
+2026-12-07 23:19:05.229 GMT [12016] ERROR:  unterminated quoted identifier at or near "" demo-website-co\;" at character 25
+2026-12-07 23:19:05.229 GMT [12016] STATEMENT:  DROP DATABASE IF EXISTS " demo-website-co\;
+2026-12-07 23:19:05.307 GMT [13492] ERROR:  unterminated quoted identifier at or near "" enttest4\;" at character 25
+2026-12-07 23:19:05.307 GMT [13492] STATEMENT:  DROP DATABASE IF EXISTS " enttest4\;
+2026-12-07 23:19:05.354 GMT [18036] ERROR:  unterminated quoted identifier at or near "" sdfc\;" at character 25
+2026-12-07 23:19:05.354 GMT [18036] STATEMENT:  DROP DATABASE IF EXISTS " sdfc\;
+2026-12-07 23:19:05.401 GMT [776] ERROR:  unterminated quoted identifier at or near "" wertyre1254\;" at character 25
+2026-12-07 23:19:05.401 GMT [776] STATEMENT:  DROP DATABASE IF EXISTS " wertyre1254\;
+2026-12-07 23:19:05.448 GMT [13172] ERROR:  unterminated quoted identifier at or near "" q3w4w13\;" at character 25
+2026-12-07 23:19:05.448 GMT [13172] STATEMENT:  DROP DATABASE IF EXISTS " q3w4w13\;
+2026-12-07 23:19:05.501 GMT [8460] ERROR:  unterminated quoted identifier at or near "" q3w4w134556\;" at character 25
+2026-12-07 23:19:05.501 GMT [8460] STATEMENT:  DROP DATABASE IF EXISTS " q3w4w134556\;
+2026-12-07 23:19:11.393 GMT [11700] ERROR:  unterminated quoted identifier at or near "" demo-website-co\;" at character 25
+2026-12-07 23:19:11.393 GMT [11700] STATEMENT:  DROP DATABASE IF EXISTS " demo-website-co\;
+2026-12-07 23:19:19.910 GMT [1468] ERROR:  unterminated quoted identifier at or near "" demo-website-co\;" at character 25
+2026-12-07 23:19:19.910 GMT [1468] STATEMENT:  DROP DATABASE IF EXISTS " demo-website-co\;
+2026-12-07 23:19:19.985 GMT [19652] ERROR:  unterminated quoted identifier at or near "" enttest4\;" at character 25
+2026-12-07 23:19:19.985 GMT [19652] STATEMENT:  DROP DATABASE IF EXISTS " enttest4\;
+2026-12-07 23:19:20.034 GMT [19188] ERROR:  unterminated quoted identifier at or near "" sdfc\;" at character 25
+2026-12-07 23:19:20.034 GMT [19188] STATEMENT:  DROP DATABASE IF EXISTS " sdfc\;
+2026-12-07 23:19:20.086 GMT [10948] ERROR:  unterminated quoted identifier at or near "" wertyre1254\;" at character 25
+2026-12-07 23:19:20.086 GMT [10948] STATEMENT:  DROP DATABASE IF EXISTS " wertyre1254\;
+2026-12-07 23:19:20.136 GMT [2632] ERROR:  unterminated quoted identifier at or near "" q3w4w13\;" at character 25
+2026-12-07 23:19:20.136 GMT [2632] STATEMENT:  DROP DATABASE IF EXISTS " q3w4w13\;
+2026-12-07 23:19:20.189 GMT [18948] ERROR:  unterminated quoted identifier at or near "" q3w4w134556\;" at character 25
+2026-12-07 23:19:20.189 GMT [18948] STATEMENT:  DROP DATABASE IF EXISTS " q3w4w134556\;
+2026-12-07 23:19:32.696 GMT [14368] ERROR:  database "demo-website-co" is being accessed by other users
+2026-12-07 23:19:32.696 GMT [14368] DETAIL:  There is 1 other session using the database.
+2026-12-07 23:19:32.696 GMT [14368] STATEMENT:  DROP DATABASE IF EXISTS "demo-website-co";
+2026-12-07 23:19:38.074 GMT [14368] ERROR:  database "enttest4" is being accessed by other users
+2026-12-07 23:19:38.074 GMT [14368] DETAIL:  There is 1 other session using the database.
+2026-12-07 23:19:38.074 GMT [14368] STATEMENT:  DROP DATABASE IF EXISTS "enttest4";
+2026-12-07 23:19:43.369 GMT [14368] ERROR:  database "sdfc" is being accessed by other users
+2026-12-07 23:19:43.369 GMT [14368] DETAIL:  There is 1 other session using the database.
+2026-12-07 23:19:43.369 GMT [14368] STATEMENT:  DROP DATABASE IF EXISTS "sdfc";
+2026-12-07 23:19:48.730 GMT [14368] ERROR:  database "wertyre1254" is being accessed by other users
+2026-12-07 23:19:48.730 GMT [14368] DETAIL:  There are 2 other sessions using the database.
+2026-12-07 23:19:48.730 GMT [14368] STATEMENT:  DROP DATABASE IF EXISTS "wertyre1254";
+2026-12-07 23:19:49.246 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 23:19:54.076 GMT [14368] ERROR:  database "q3w4w13" is being accessed by other users
+2026-12-07 23:19:54.076 GMT [14368] DETAIL:  There is 1 other session using the database.
+2026-12-07 23:19:54.076 GMT [14368] STATEMENT:  DROP DATABASE IF EXISTS "q3w4w13";
+2026-12-07 23:19:59.458 GMT [9984] LOG:  checkpoint complete: wrote 95 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=10.027 s, sync=0.167 s, total=10.212 s; sync files=67, longest=0.004 s, average=0.003 s; distance=421 kB, estimate=54007 kB; lsn=0/9B7DE2C8, redo lsn=0/9B7DE290
+2026-12-07 23:19:59.471 GMT [14368] ERROR:  database "q3w4w134556" is being accessed by other users
+2026-12-07 23:19:59.471 GMT [14368] DETAIL:  There is 1 other session using the database.
+2026-12-07 23:19:59.471 GMT [14368] STATEMENT:  DROP DATABASE IF EXISTS "q3w4w134556";
+2026-12-07 23:20:11.699 GMT [15356] ERROR:  function pg_terminate_backend(integer) does not exist at character 8
+2026-12-07 23:20:11.699 GMT [15356] HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+2026-12-07 23:20:11.699 GMT [15356] STATEMENT:  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='demo-website-co' AND pid <> pg_backend_pid();
+2026-12-07 23:20:11.699 GMT [15356] ERROR:  function pg_terminate_backend(integer) does not exist at character 8
+2026-12-07 23:20:11.699 GMT [15356] HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+2026-12-07 23:20:11.699 GMT [15356] STATEMENT:  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='enttest4' AND pid <> pg_backend_pid();
+2026-12-07 23:20:11.700 GMT [15356] ERROR:  function pg_terminate_backend(integer) does not exist at character 8
+2026-12-07 23:20:11.700 GMT [15356] HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+2026-12-07 23:20:11.700 GMT [15356] STATEMENT:  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='sdfc' AND pid <> pg_backend_pid();
+2026-12-07 23:20:11.700 GMT [15356] ERROR:  function pg_terminate_backend(integer) does not exist at character 8
+2026-12-07 23:20:11.700 GMT [15356] HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+2026-12-07 23:20:11.700 GMT [15356] STATEMENT:  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='wertyre1254' AND pid <> pg_backend_pid();
+2026-12-07 23:20:11.701 GMT [15356] ERROR:  function pg_terminate_backend(integer) does not exist at character 8
+2026-12-07 23:20:11.701 GMT [15356] HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+2026-12-07 23:20:11.701 GMT [15356] STATEMENT:  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='q3w4w13' AND pid <> pg_backend_pid();
+2026-12-07 23:20:11.701 GMT [15356] ERROR:  function pg_terminate_backend(integer) does not exist at character 8
+2026-12-07 23:20:11.701 GMT [15356] HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+2026-12-07 23:20:11.701 GMT [15356] STATEMENT:  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='q3w4w134556' AND pid <> pg_backend_pid();
+2026-12-07 23:20:17.137 GMT [15356] ERROR:  database "demo-website-co" is being accessed by other users
+2026-12-07 23:20:17.137 GMT [15356] DETAIL:  There is 1 other session using the database.
+2026-12-07 23:20:17.137 GMT [15356] STATEMENT:  DROP DATABASE IF EXISTS "demo-website-co";
+2026-12-07 23:20:22.467 GMT [15356] ERROR:  database "enttest4" is being accessed by other users
+2026-12-07 23:20:22.467 GMT [15356] DETAIL:  There is 1 other session using the database.
+2026-12-07 23:20:22.467 GMT [15356] STATEMENT:  DROP DATABASE IF EXISTS "enttest4";
+2026-12-07 23:20:26.372 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:20:26.502 GMT [9984] LOG:  checkpoint complete: wrote 46 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.019 s, sync=0.094 s, total=0.131 s; sync files=29, longest=0.005 s, average=0.004 s; distance=301 kB, estimate=48637 kB; lsn=0/9B830A40, redo lsn=0/9B8297E0
+2026-12-07 23:20:28.033 GMT [16504] FATAL:  database "sdfc" does not exist
+2026-12-07 23:20:28.033 GMT [16504] DETAIL:  It seems to have just been dropped or renamed.
+2026-12-07 23:20:28.150 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:20:28.236 GMT [9984] LOG:  checkpoint complete: wrote 31 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.015 s, sync=0.053 s, total=0.087 s; sync files=16, longest=0.005 s, average=0.004 s; distance=266 kB, estimate=43800 kB; lsn=0/9B872300, redo lsn=0/9B86C3B8
+2026-12-07 23:20:29.497 GMT [13796] FATAL:  database "wertyre1254" does not exist
+2026-12-07 23:20:29.497 GMT [13796] DETAIL:  It seems to have just been dropped or renamed.
+2026-12-07 23:20:34.872 GMT [15356] ERROR:  database "q3w4w13" is being accessed by other users
+2026-12-07 23:20:34.872 GMT [15356] DETAIL:  There are 2 other sessions using the database.
+2026-12-07 23:20:34.872 GMT [15356] STATEMENT:  DROP DATABASE IF EXISTS "q3w4w13";
+2026-12-07 23:20:40.315 GMT [15356] ERROR:  database "q3w4w134556" is being accessed by other users
+2026-12-07 23:20:40.315 GMT [15356] DETAIL:  There are 2 other sessions using the database.
+2026-12-07 23:20:40.315 GMT [15356] STATEMENT:  DROP DATABASE IF EXISTS "q3w4w134556";
+2026-12-07 23:20:51.394 GMT [6300] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.395 GMT [10412] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.395 GMT [11392] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.395 GMT [14904] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.396 GMT [16012] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.396 GMT [14144] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.396 GMT [14792] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.397 GMT [19192] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.397 GMT [16132] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.398 GMT [9292] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.398 GMT [11356] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.399 GMT [1896] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.401 GMT [7352] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.401 GMT [5028] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:20:51.402 GMT [12488] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:21:00.041 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:21:00.143 GMT [9984] LOG:  checkpoint complete: wrote 91 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.014 s, sync=0.070 s, total=0.102 s; sync files=20, longest=0.005 s, average=0.004 s; distance=517 kB, estimate=39471 kB; lsn=0/9B8ED840, redo lsn=0/9B8ED808
+2026-12-07 23:21:01.436 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:21:01.472 GMT [9984] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.014 s, total=0.036 s; sync files=4, longest=0.004 s, average=0.004 s; distance=228 kB, estimate=35547 kB; lsn=0/9B926AE0, redo lsn=0/9B926AA8
+2026-12-07 23:21:02.955 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:21:02.991 GMT [9984] LOG:  checkpoint complete: wrote 28 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.015 s, total=0.037 s; sync files=4, longest=0.005 s, average=0.004 s; distance=301 kB, estimate=32022 kB; lsn=0/9B971FA8, redo lsn=0/9B971F70
+2026-12-07 23:21:05.040 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:21:05.113 GMT [9984] LOG:  checkpoint complete: wrote 81 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.040 s, total=0.074 s; sync files=11, longest=0.005 s, average=0.004 s; distance=525 kB, estimate=28873 kB; lsn=0/9B9F5520, redo lsn=0/9B9F54E8
+2026-12-07 23:26:05.113 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 23:26:15.675 GMT [9984] LOG:  checkpoint complete: wrote 104 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=10.448 s, sync=0.097 s, total=10.563 s; sync files=31, longest=0.011 s, average=0.004 s; distance=416 kB, estimate=26027 kB; lsn=0/9BA5D768, redo lsn=0/9BA5D6F8
+2026-12-07 23:27:14.998 GMT [10948] ERROR:  insert or update on table "website_track" violates foreign key constraint "website_track_page_id_fkey"
+2026-12-07 23:27:14.998 GMT [10948] DETAIL:  Key (page_id)=(380) is not present in table "website_page".
+2026-12-07 23:27:14.998 GMT [10948] STATEMENT:  
+	                WITH visitor AS (
+	                    
+	            INSERT INTO website_visitor (
+	                partner_id, access_token, last_connection_datetime, visit_count, lang_id,
+	                website_id, timezone, write_uid, create_uid, write_date, create_date, country_id)
+	            VALUES (
+	                10, 10, now() at time zone 'UTC', 1, 1,
+	                1, 'Asia/Karachi', 9, 9,
+	                now() at time zone 'UTC', now() at time zone 'UTC', (
+	                    SELECT id FROM res_country WHERE code = NULL
+	                )
+	            )
+	            ON CONFLICT (access_token)
+	            DO UPDATE SET
+	                last_connection_datetime=excluded.last_connection_datetime,
+	                write_date = excluded.write_date,
+	                visit_count = CASE WHEN website_visitor.last_connection_datetime < NOW() AT TIME ZONE 'UTC' - INTERVAL '8 hours'
+	                                    THEN website_visitor.visit_count + 1
+	                                    ELSE website_visitor.visit_count
+	                                END
+	            RETURNING id, CASE WHEN create_date = write_date THEN 'inserted' ELSE 'updated' END AS upsert
+	        
+	                ), track AS (
+	                    INSERT INTO website_track (visitor_id, url, visit_datetime , "page_id")
+	                    SELECT id, 'http://127.0.0.1:8069/app/spreadsheet', now() at time zone 'UTC' , '380' FROM visitor
+	                )
+	                SELECT id, upsert from visitor;
+	                
+2026-12-07 23:29:49.208 GMT [19936] FATAL:  terminating connection due to administrator command
+2026-12-07 23:29:49.208 GMT [5056] FATAL:  terminating connection due to administrator command
+2026-12-07 23:30:42.690 GMT [16976] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:42.690 GMT [12912] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:42.690 GMT [16308] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:42.690 GMT [18908] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:42.690 GMT [15072] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:42.690 GMT [16004] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:42.691 GMT [11472] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:42.691 GMT [12416] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:42.691 GMT [1056] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:42.691 GMT [18148] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:42.691 GMT [17080] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:30:44.760 GMT [10312] ERROR:  syntax error at end of input at character 25
+2026-12-07 23:30:44.760 GMT [10312] STATEMENT:  DROP DATABASE IF EXISTS 
+2026-12-07 23:30:53.058 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:30:53.254 GMT [9984] LOG:  checkpoint complete: wrote 56 buffers (0.3%); 0 WAL file(s) added, 0 removed, 4 recycled; write=0.015 s, sync=0.132 s, total=0.197 s; sync files=40, longest=0.021 s, average=0.004 s; distance=60020 kB, estimate=60020 kB; lsn=0/9F4FA8E8, redo lsn=0/9F4FA8B0
+2026-12-07 23:35:53.251 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 23:35:59.455 GMT [9984] LOG:  checkpoint complete: wrote 59 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.125 s, sync=0.061 s, total=6.205 s; sync files=20, longest=0.006 s, average=0.004 s; distance=221 kB, estimate=54040 kB; lsn=0/9F532038, redo lsn=0/9F531FE8
+2026-12-07 23:37:33.859 GMT [11948] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.859 GMT [16820] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.859 GMT [14308] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.859 GMT [19888] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.859 GMT [12576] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.860 GMT [13212] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.860 GMT [12716] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.862 GMT [19164] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.871 GMT [10948] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.872 GMT [2600] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.872 GMT [6420] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.872 GMT [19676] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.872 GMT [2816] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.873 GMT [7104] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.874 GMT [4668] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:37:33.874 GMT [3472] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:40:53.453 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 23:40:53.692 GMT [9984] LOG:  checkpoint complete: wrote 2 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.215 s, sync=0.007 s, total=0.240 s; sync files=2, longest=0.004 s, average=0.004 s; distance=4 kB, estimate=48636 kB; lsn=0/9F5331A8, redo lsn=0/9F533170
+2026-12-07 23:42:56.096 GMT [19304] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:42:56.096 GMT [15352] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:42:56.096 GMT [18120] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:42:56.096 GMT [17708] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:42:56.097 GMT [8664] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:42:56.097 GMT [13480] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:42:56.097 GMT [6664] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:42:56.099 GMT [18772] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:42:56.112 GMT [18872] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:42:56.112 GMT [8460] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:42:56.112 GMT [3564] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:44:15.018 GMT [4968] FATAL:  terminating connection due to administrator command
+2026-12-07 23:44:39.658 GMT [18588] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:44:39.658 GMT [10496] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:44:39.663 GMT [19344] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:44:39.666 GMT [16468] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:44:39.666 GMT [18472] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:45:04.970 GMT [18412] LOG:  could not send data to client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:45:04.970 GMT [18412] FATAL:  connection to client lost
+2026-12-07 23:45:05.543 GMT [12704] LOG:  could not send data to client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:45:05.543 GMT [12704] FATAL:  connection to client lost
+2026-12-07 23:45:05.847 GMT [6064] LOG:  could not send data to client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:45:05.847 GMT [6064] FATAL:  connection to client lost
+2026-12-07 23:45:05.960 GMT [16444] LOG:  could not send data to client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:45:05.960 GMT [16444] FATAL:  connection to client lost
+2026-12-07 23:45:06.654 GMT [19324] LOG:  could not send data to client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:45:06.654 GMT [19324] FATAL:  connection to client lost
+2026-12-07 23:45:07.059 GMT [3828] LOG:  could not send data to client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:45:07.059 GMT [3828] FATAL:  connection to client lost
+2026-12-07 23:45:53.936 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 23:46:25.897 GMT [19840] ERROR:  could not serialize access due to concurrent update
+2026-12-07 23:46:25.897 GMT [19840] STATEMENT:  
+	            WITH last_cron_progress AS (
+	                SELECT id as progress_id, cron_id, timed_out_counter, done, remaining
+	                FROM ir_cron_progress
+	                WHERE cron_id = 44
+	                ORDER BY id DESC
+	                LIMIT 1
+	            )
+	            SELECT *
+	            FROM ir_cron
+	            LEFT JOIN last_cron_progress lcp ON lcp.cron_id = ir_cron.id
+	            WHERE id = 44 AND 
+	            active IS TRUE
+	            AND (nextcall <= '2026-12-07T23:46:25.892921'::timestamp
+	                OR id IN (
+	                    SELECT cron_id
+	                    FROM ir_cron_trigger
+	                    WHERE call_at <= '2026-12-07T23:46:25.892921'::timestamp
+	                )
+	            )
+	        
+	            FOR NO KEY UPDATE SKIP LOCKED
+	        
+2026-12-07 23:46:57.742 GMT [9984] LOG:  checkpoint complete: wrote 6407 buffers (39.1%); 0 WAL file(s) added, 0 removed, 22 recycled; write=33.204 s, sync=30.444 s, total=63.807 s; sync files=35368, longest=0.350 s, average=0.001 s; distance=357865 kB, estimate=357865 kB; lsn=0/B52E39B8, redo lsn=0/B52AD8A8
+2026-12-07 23:46:57.759 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:46:58.079 GMT [9984] LOG:  checkpoint complete: wrote 59 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.032 s, sync=0.164 s, total=0.321 s; sync files=52, longest=0.005 s, average=0.004 s; distance=216 kB, estimate=322100 kB; lsn=0/B52E3A68, redo lsn=0/B52E3A30
+2026-12-07 23:48:02.824 GMT [17068] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.824 GMT [7404] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.824 GMT [20128] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.825 GMT [11452] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.825 GMT [16328] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.825 GMT [4236] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.825 GMT [11076] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.825 GMT [9344] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.825 GMT [12896] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.825 GMT [18332] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.826 GMT [8772] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.826 GMT [18540] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.827 GMT [15184] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.828 GMT [7876] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:02.829 GMT [18936] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-07 23:48:05.009 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:48:05.059 GMT [9984] LOG:  checkpoint complete: wrote 30 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.005 s, sync=0.027 s, total=0.050 s; sync files=8, longest=0.005 s, average=0.004 s; distance=288 kB, estimate=289919 kB; lsn=0/B532BCF8, redo lsn=0/B532BCC0
+2026-12-07 23:48:06.515 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:48:06.575 GMT [9984] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.006 s, sync=0.020 s, total=0.060 s; sync files=4, longest=0.009 s, average=0.005 s; distance=232 kB, estimate=260950 kB; lsn=0/B5365F80, redo lsn=0/B5365F48
+2026-12-07 23:48:11.668 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:48:13.190 GMT [9984] LOG:  checkpoint complete: wrote 44 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.029 s, total=1.523 s; sync files=6, longest=0.006 s, average=0.005 s; distance=248 kB, estimate=234880 kB; lsn=0/B53A4378, redo lsn=0/B53A4340
+2026-12-07 23:48:16.696 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:48:20.185 GMT [9984] LOG:  checkpoint complete: wrote 95 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.180 s, sync=1.610 s, total=3.489 s; sync files=10, longest=0.967 s, average=0.161 s; distance=621 kB, estimate=211454 kB; lsn=0/B545EED0, redo lsn=0/B543F758
+2026-12-07 23:48:23.307 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:48:25.749 GMT [9984] LOG:  checkpoint complete: wrote 53 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.109 s, sync=0.700 s, total=2.443 s; sync files=10, longest=0.663 s, average=0.070 s; distance=343 kB, estimate=190343 kB; lsn=0/B5495608, redo lsn=0/B54955D0
+2026-12-07 23:48:28.846 GMT [9984] LOG:  checkpoint starting: immediate force wait
+2026-12-07 23:48:33.102 GMT [9984] LOG:  checkpoint complete: wrote 18 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.183 s, sync=1.797 s, total=4.257 s; sync files=4, longest=0.702 s, average=0.450 s; distance=214 kB, estimate=171330 kB; lsn=0/B54CAE80, redo lsn=0/B54CAE48
+2026-12-07 23:53:28.101 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 23:53:40.881 GMT [9984] LOG:  checkpoint complete: wrote 115 buffers (0.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=12.404 s, sync=0.356 s, total=12.781 s; sync files=44, longest=0.174 s, average=0.009 s; distance=491 kB, estimate=154246 kB; lsn=0/B5545C08, redo lsn=0/B5545BD0
+2026-12-07 23:58:28.882 GMT [9984] LOG:  checkpoint starting: time
+2026-12-07 23:58:30.662 GMT [9984] LOG:  checkpoint complete: wrote 18 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.653 s, sync=0.062 s, total=1.781 s; sync files=18, longest=0.005 s, average=0.004 s; distance=45 kB, estimate=138826 kB; lsn=0/B5551270, redo lsn=0/B5551238
+2026-12-08 00:03:28.672 GMT [9984] LOG:  checkpoint starting: time
+2026-12-08 00:03:29.500 GMT [9984] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.783 s, sync=0.025 s, total=0.829 s; sync files=10, longest=0.004 s, average=0.003 s; distance=31 kB, estimate=124947 kB; lsn=0/B5559138, redo lsn=0/B5559100
+2026-12-08 00:08:28.509 GMT [9984] LOG:  checkpoint starting: time
+2026-12-08 00:08:30.292 GMT [9984] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.698 s, sync=0.064 s, total=1.784 s; sync files=19, longest=0.005 s, average=0.004 s; distance=50 kB, estimate=112457 kB; lsn=0/B5565AA0, redo lsn=0/B5565A68
+2026-12-08 00:13:28.315 GMT [9984] LOG:  checkpoint starting: time
+2026-12-08 00:13:29.159 GMT [9984] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.787 s, sync=0.035 s, total=0.844 s; sync files=10, longest=0.005 s, average=0.004 s; distance=33 kB, estimate=101215 kB; lsn=0/B556DF10, redo lsn=0/B556DED8
+2026-12-08 00:18:28.165 GMT [9984] LOG:  checkpoint starting: time
+2026-12-08 00:18:29.030 GMT [9984] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.808 s, sync=0.036 s, total=0.865 s; sync files=10, longest=0.005 s, average=0.004 s; distance=34 kB, estimate=91097 kB; lsn=0/B5576A30, redo lsn=0/B55769F8

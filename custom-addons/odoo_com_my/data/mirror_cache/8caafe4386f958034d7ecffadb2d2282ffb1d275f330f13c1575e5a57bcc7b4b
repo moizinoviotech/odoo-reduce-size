@@ -34,49 +34,49 @@
             
         <meta name="twitter:card" content="summary_large_image"/>
         
-        <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8069/ar/blog"/>
-        <link rel="alternate" hreflang="ca" href="http://127.0.0.1:8069/ca_ES/blog"/>
-        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8069/zh_CN/blog"/>
-        <link rel="alternate" hreflang="zh-tw" href="http://127.0.0.1:8069/zh_TW/blog"/>
-        <link rel="alternate" hreflang="cs" href="http://127.0.0.1:8069/cs_CZ/blog"/>
-        <link rel="alternate" hreflang="da" href="http://127.0.0.1:8069/da_DK/blog"/>
-        <link rel="alternate" hreflang="nl" href="http://127.0.0.1:8069/nl_NL/blog"/>
-        <link rel="alternate" hreflang="en" href="http://127.0.0.1:8069/blog"/>
-        <link rel="alternate" hreflang="fi" href="http://127.0.0.1:8069/fi_FI/blog"/>
-        <link rel="alternate" hreflang="fr" href="http://127.0.0.1:8069/fr_FR/blog"/>
-        <link rel="alternate" hreflang="de" href="http://127.0.0.1:8069/de_DE/blog"/>
-        <link rel="alternate" hreflang="hi" href="http://127.0.0.1:8069/hi_IN/blog"/>
-        <link rel="alternate" hreflang="id" href="http://127.0.0.1:8069/id_ID/blog"/>
-        <link rel="alternate" hreflang="it" href="http://127.0.0.1:8069/it_IT/blog"/>
-        <link rel="alternate" hreflang="ja" href="http://127.0.0.1:8069/ja_JP/blog"/>
-        <link rel="alternate" hreflang="ko" href="http://127.0.0.1:8069/ko_KR/blog"/>
-        <link rel="alternate" hreflang="lt" href="http://127.0.0.1:8069/lt_LT/blog"/>
-        <link rel="alternate" hreflang="pl" href="http://127.0.0.1:8069/pl_PL/blog"/>
-        <link rel="alternate" hreflang="pt" href="http://127.0.0.1:8069/pt_BR/blog"/>
-        <link rel="alternate" hreflang="pt-pt" href="http://127.0.0.1:8069/pt_PT/blog"/>
-        <link rel="alternate" hreflang="ro" href="http://127.0.0.1:8069/ro_RO/blog"/>
-        <link rel="alternate" hreflang="ru" href="http://127.0.0.1:8069/ru_RU/blog"/>
-        <link rel="alternate" hreflang="sk" href="http://127.0.0.1:8069/sk_SK/blog"/>
-        <link rel="alternate" hreflang="sl" href="http://127.0.0.1:8069/sl_SI/blog"/>
-        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8069/es/blog"/>
-        <link rel="alternate" hreflang="es-es" href="http://127.0.0.1:8069/es_ES/blog"/>
-        <link rel="alternate" hreflang="sv" href="http://127.0.0.1:8069/sv_SE/blog"/>
-        <link rel="alternate" hreflang="th" href="http://127.0.0.1:8069/th_TH/blog"/>
-        <link rel="alternate" hreflang="tr" href="http://127.0.0.1:8069/tr_TR/blog"/>
-        <link rel="alternate" hreflang="uk" href="http://127.0.0.1:8069/uk_UA/blog"/>
-        <link rel="alternate" hreflang="vi" href="http://127.0.0.1:8069/vi_VN/blog"/>
-        <link rel="alternate" hreflang="x-default" href="http://127.0.0.1:8069/blog"/>
-        <link rel="canonical" href="http://127.0.0.1:8069/blog"/>
+        <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8090/ar/blog"/>
+        <link rel="alternate" hreflang="ca" href="http://127.0.0.1:8090/ca_ES/blog"/>
+        <link rel="alternate" hreflang="zh" href="http://127.0.0.1:8090/zh_CN/blog"/>
+        <link rel="alternate" hreflang="zh-tw" href="http://127.0.0.1:8090/zh_TW/blog"/>
+        <link rel="alternate" hreflang="cs" href="http://127.0.0.1:8090/cs_CZ/blog"/>
+        <link rel="alternate" hreflang="da" href="http://127.0.0.1:8090/da_DK/blog"/>
+        <link rel="alternate" hreflang="nl" href="http://127.0.0.1:8090/nl_NL/blog"/>
+        <link rel="alternate" hreflang="en" href="http://127.0.0.1:8090/blog"/>
+        <link rel="alternate" hreflang="fi" href="http://127.0.0.1:8090/fi_FI/blog"/>
+        <link rel="alternate" hreflang="fr" href="http://127.0.0.1:8090/fr_FR/blog"/>
+        <link rel="alternate" hreflang="de" href="http://127.0.0.1:8090/de_DE/blog"/>
+        <link rel="alternate" hreflang="hi" href="http://127.0.0.1:8090/hi_IN/blog"/>
+        <link rel="alternate" hreflang="id" href="http://127.0.0.1:8090/id_ID/blog"/>
+        <link rel="alternate" hreflang="it" href="http://127.0.0.1:8090/it_IT/blog"/>
+        <link rel="alternate" hreflang="ja" href="http://127.0.0.1:8090/ja_JP/blog"/>
+        <link rel="alternate" hreflang="ko" href="http://127.0.0.1:8090/ko_KR/blog"/>
+        <link rel="alternate" hreflang="lt" href="http://127.0.0.1:8090/lt_LT/blog"/>
+        <link rel="alternate" hreflang="pl" href="http://127.0.0.1:8090/pl_PL/blog"/>
+        <link rel="alternate" hreflang="pt" href="http://127.0.0.1:8090/pt_BR/blog"/>
+        <link rel="alternate" hreflang="pt-pt" href="http://127.0.0.1:8090/pt_PT/blog"/>
+        <link rel="alternate" hreflang="ro" href="http://127.0.0.1:8090/ro_RO/blog"/>
+        <link rel="alternate" hreflang="ru" href="http://127.0.0.1:8090/ru_RU/blog"/>
+        <link rel="alternate" hreflang="sk" href="http://127.0.0.1:8090/sk_SK/blog"/>
+        <link rel="alternate" hreflang="sl" href="http://127.0.0.1:8090/sl_SI/blog"/>
+        <link rel="alternate" hreflang="es" href="http://127.0.0.1:8090/es/blog"/>
+        <link rel="alternate" hreflang="es-es" href="http://127.0.0.1:8090/es_ES/blog"/>
+        <link rel="alternate" hreflang="sv" href="http://127.0.0.1:8090/sv_SE/blog"/>
+        <link rel="alternate" hreflang="th" href="http://127.0.0.1:8090/th_TH/blog"/>
+        <link rel="alternate" hreflang="tr" href="http://127.0.0.1:8090/tr_TR/blog"/>
+        <link rel="alternate" hreflang="uk" href="http://127.0.0.1:8090/uk_UA/blog"/>
+        <link rel="alternate" hreflang="vi" href="http://127.0.0.1:8090/vi_VN/blog"/>
+        <link rel="alternate" hreflang="x-default" href="http://127.0.0.1:8090/blog"/>
+        <link rel="canonical" href="http://127.0.0.1:8090/blog"/>
         
         <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin=""/>
-        <link rel="apple-touch-icon" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
+        <link rel="apple-touch-icon" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
         <title>Blog Posts | Odoo</title>
-        <link type="image/x-icon" rel="shortcut icon" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
-                <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F8fb6908%2Fsocial_push_notifications.assets_push_notifications.min.css"/>
-        <link rel="preload" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F0f8a7f3%2Fweb.fontawesome.min.woff2" as="font" crossorigin=""/>
-        <link rel="preload" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2Fef84e3c%2Fweb.odoo_ui_icons.min.woff2" as="font" crossorigin=""/>
-        <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F00d8416%2Fweb.assets_frontend.min.css"/>
-        <script type="text/javascript" src="http://127.0.0.1:8069/odoo_com_my/static/src/js/livechat_cors_shim.js"></script>
+        <link type="image/x-icon" rel="shortcut icon" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fwebsite%2F1%2Ffavicon%3Funique%3De00425c"/>
+                <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F8fb6908%2Fsocial_push_notifications.assets_push_notifications.min.css"/>
+        <link rel="preload" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F0f8a7f3%2Fweb.fontawesome.min.woff2" as="font" crossorigin=""/>
+        <link rel="preload" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2Fef84e3c%2Fweb.odoo_ui_icons.min.woff2" as="font" crossorigin=""/>
+        <link type="text/css" rel="stylesheet" href="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F00d8416%2Fweb.assets_frontend.min.css"/>
+        <script type="text/javascript" src="http://127.0.0.1:8090/odoo_com_my/static/src/js/livechat_cors_shim.js"></script>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
                 csrf_token: "5a5b67556e447b58b6ecd9f7f4b89754a9e048d8o1827599841",
@@ -90,9 +90,9 @@
                 document.cookie = `tz=${userTZ}; path=/`;
             }
         </script>
-        <script type="text/javascript" defer="defer" src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F7adc926%2Fweb.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
-        <script type="text/javascript" data-src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F89ad562%2Fweb.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
-                <script type="text/javascript" data-src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F18f4340%2Fsocial_push_notifications.assets_push_notifications.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F7adc926%2Fweb.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" data-src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F89ad562%2Fweb.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
+                <script type="text/javascript" data-src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fassets%2F1%2F18f4340%2Fsocial_push_notifications.assets_push_notifications.min.js" onerror="__odooAssetError=1"></script>
         
     
             
@@ -155,20 +155,20 @@
             <a class="o_skip_to_content btn btn-primary rounded-0 visually-hidden-focusable position-absolute start-0" href="#wrap">Skip to Content</a>
                 <header id="top" data-anchor="true" data-name="Header" data-extra-items-toggle-aria-label="Extra items button" class="   o_no_autohide_menu o_affix_enabled o_header_fixed o_header_fade_out o_main_header o_not_editable" style=" ">
     <span id="o_fake_header_disclaimer"></span><div class="o_main_header_main top_menu" id="top_menu">
-                <a class="float-start o_logo" href="http://127.0.0.1:8069/"><span class="visually-hidden">Odoo</span></a>
+                <a class="float-start o_logo" href="http://127.0.0.1:8090/"><span class="visually-hidden">Odoo</span></a>
                 <a href="#" role="button" class="o_mobile_menu_toggle d-inline-block d-lg-none">
                     <i class="fa fa-bars" focusable="false"></i><span class="visually-hidden">Menu</span>
                 </a>
                 <ul class="o_header_buttons list-unstyled">
             <li class="o_wsale_my_cart nav-item me-lg-0 d-none">
-                <a href="http://127.0.0.1:8069/shop/cart" class="nav-link px-1" aria-label="Shopping Cart">
+                <a href="http://127.0.0.1:8090/shop/cart" class="nav-link px-1" aria-label="Shopping Cart">
                     <i class="fa fa-shopping-cart"></i><sup class="my_cart_quantity rounded-pill bg-o-color-1 ms-1 py-1 px-2"></sup>
                 </a>
             </li>
             <li class="nav-item o_no_autohide_item">
-                <a href="http://127.0.0.1:8069/web/login" class="nav-link">Sign in</a>
+                <a href="http://127.0.0.1:8090/web/login" class="nav-link">Sign in</a>
             </li>
-        <li class="nav-item o_no_autohide_item"><a class="btn btn-primary btn-sm text-nowrap trial_link" href="http://127.0.0.1:8069/trial">Try it free</a>
+        <li class="nav-item o_no_autohide_item"><a class="btn btn-primary btn-sm text-nowrap trial_link" href="http://127.0.0.1:8090/trial">Try it free</a>
         </li>
                 </ul>
                 <ul class="o_primary_nav">
@@ -180,45 +180,45 @@
                                     <div class="col-lg-3 o_finance_apps ">
                                         <div class="o_nav_app_family">Finance</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/accounting">Accounting</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/invoicing">Invoicing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/expenses">Expenses</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sign">Sign</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/spreadsheet">Spreadsheet</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/esg">ESG</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/accounting">Accounting</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/invoicing">Invoicing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/expenses">Expenses</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/sign">Sign</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/spreadsheet">Spreadsheet</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/esg">ESG</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_sale_apps ">
                                         <div class="o_nav_app_family">Sales</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/crm">CRM</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sales">Sales</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/subscriptions">Subscriptions</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/point-of-sale-shop">POS Shop</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/point-of-sale-restaurant">POS Restaurant</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/rental">Rental</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/crm">CRM</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/sales">Sales</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/subscriptions">Subscriptions</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/point-of-sale-shop">POS Shop</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/point-of-sale-restaurant">POS Restaurant</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/rental">Rental</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_website_apps ">
                                         <div class="o_nav_app_family">Websites</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/website">Website Builder</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/ecommerce">eCommerce</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/events">Events</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/blog">Blog</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/elearning">eLearning</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/forum">Forum</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/website">Website Builder</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/ecommerce">eCommerce</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/events">Events</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/blog">Blog</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/elearning">eLearning</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/forum">Forum</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_inventory_apps ">
                                         <div class="o_nav_app_family">Supply Chain</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/inventory">Inventory</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/manufacturing">Manufacturing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/maintenance">Maintenance</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/plm">PLM</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/quality">Quality</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/purchase">Purchase</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/inventory">Inventory</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/manufacturing">Manufacturing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/maintenance">Maintenance</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/plm">PLM</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/quality">Quality</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/purchase">Purchase</a></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -226,52 +226,52 @@
                                     <div class="col-lg-3 o_hr_apps ">
                                         <div class="o_nav_app_family">Human Resources</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/employees">Employees</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/payroll">Payroll</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/recruitment">Recruitment</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/time-off">Time Off</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/appraisals">Appraisals</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/fleet">Fleet</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/employees">Employees</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/payroll">Payroll</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/recruitment">Recruitment</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/time-off">Time Off</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/appraisals">Appraisals</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/fleet">Fleet</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_marketing_apps ">
                                         <div class="o_nav_app_family">Marketing</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/social-marketing">Social Marketing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/email-marketing">Email Marketing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/sms-marketing">SMS Marketing</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/marketing-automation">Marketing Automation</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/whatsapp">WhatsApp</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/surveys">Surveys</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/social-marketing">Social Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/email-marketing">Email Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/sms-marketing">SMS Marketing</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/marketing-automation">Marketing Automation</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/whatsapp">WhatsApp</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/surveys">Surveys</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_services_apps ">
                                         <div class="o_nav_app_family">Services</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/project">Project</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/timesheet">Timesheets</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/planning">Planning</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/appointments">Appointments</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/live-chat">Live Chat</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/helpdesk">Helpdesk</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/project">Project</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/timesheet">Timesheets</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/planning">Planning</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/appointments">Appointments</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/live-chat">Live Chat</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/helpdesk">Helpdesk</a></li>
                                         </ul>
                                     </div>
                                     <div class="col-lg-3 o_productivity_apps ">
                                         <div class="o_nav_app_family">Productivity</div>
                                         <ul>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/artificial-intelligence">Artificial Intelligence</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/discuss">Discuss</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/voip">Phone</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/iot">IoT</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/documents">Documents</a></li>
-                                            <li><a class="dropdown-item" href="http://127.0.0.1:8069/app/knowledge">Knowledge</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/artificial-intelligence">Artificial Intelligence</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/discuss">Discuss</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/voip">Phone</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/iot">IoT</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/documents">Documents</a></li>
+                                            <li><a class="dropdown-item" href="http://127.0.0.1:8090/app/knowledge">Knowledge</a></li>
                                         </ul>
                                     </div>
                                 </div>
                             </div>
                             <span class="o_store_link d-md-flex justify-content-md-center">
                                 <a class="mx-md-3 px-3 dropdown-item" href="https://apps.odoo.com/apps/modules"><i class="fa fa-cube fa-fw me-2"></i>Third party apps</a>
-                                <a class="mx-md-3 px-3 dropdown-item" href="http://127.0.0.1:8069/app/studio"><i class="fa fa-pencil fa-fw me-2"></i>Odoo Studio</a>
+                                <a class="mx-md-3 px-3 dropdown-item" href="http://127.0.0.1:8090/app/studio"><i class="fa fa-pencil fa-fw me-2"></i>Odoo Studio</a>
                                 <a href="https://www.odoo.sh" class="mx-md-3 px-3"><i class="fa fa-cloud fa-fw me-2"></i>Odoo Cloud Platform</a>
                             </span>
                         </div>
@@ -285,46 +285,46 @@
                                         <div class="col-lg-3 o_retail_industries ">
                                             <div class="o_nav_app_family">Retail</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/book-store">Book Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/clothing-store">Clothing Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/furniture-store">Furniture Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/grocery-store">Grocery Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/hardware-store">Hardware Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/toy-store">Toy Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/book-store">Book Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/clothing-store">Clothing Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/furniture-store">Furniture Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/grocery-store">Grocery Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/hardware-store">Hardware Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/toy-store">Toy Store</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_food_industries ">
                                             <div class="o_nav_app_family">Food & Hospitality</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/bar-pub">Bar and Pub</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/restaurant">Restaurant</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/fast-food">Fast Food</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/guest-house">Guest House</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/beverage-distributor">Beverage Distributor</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/hotel">Hotel</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/bar-pub">Bar and Pub</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/restaurant">Restaurant</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/fast-food">Fast Food</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/guest-house">Guest House</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/beverage-distributor">Beverage Distributor</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/hotel">Hotel</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_real_estate_industries ">
                                             <div class="o_nav_app_family">Real Estate</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/real-estate-agency">Real Estate Agency</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/architecture-firm">Architecture Firm</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/construction/general-contractor">Construction</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/property-management">Property Management</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/gardening">Gardening</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/property-owner-association">Property Owner Association</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/real-estate-agency">Real Estate Agency</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/architecture-firm">Architecture Firm</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/construction/general-contractor">Construction</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/property-management">Property Management</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/gardening">Gardening</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/property-owner-association">Property Owner Association</a></li>
 
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_consulting_industries ">
                                             <div class="o_nav_app_family">Consulting</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/accounting-firm">Accounting Firm </a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/odoo-partner">Odoo Partner</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/marketing-agency">Marketing Agency</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/law-firm">Law firm</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/talent-acquisition">Talent Acquisition</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/audit-certification">Audit & Certification</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/accounting-firm">Accounting Firm </a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/odoo-partner">Odoo Partner</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/marketing-agency">Marketing Agency</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/law-firm">Law firm</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/talent-acquisition">Talent Acquisition</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/audit-certification">Audit & Certification</a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -332,53 +332,53 @@
                                         <div class="col-lg-3 o_manufacturing_industries ">
                                             <div class="o_nav_app_family">Manufacturing</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/textile-manufacturing">Textile</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/metal-fabricator">Metal</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/custom-furniture-production">Furnitures</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/food-distribution">Food</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/micro-brewery">Brewery</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/corporate-gifts">Corporate Gifts</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/textile-manufacturing">Textile</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/metal-fabricator">Metal</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/custom-furniture-production">Furnitures</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/food-distribution">Food</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/micro-brewery">Brewery</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/corporate-gifts">Corporate Gifts</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_health_industries ">
                                             <div class="o_nav_app_family">Health & Fitness</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/sports-club">Sports Facilities</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/eyewear-store">Eyewear Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/fitness-center">Fitness Center</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/personal-trainer">Personal Trainer</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/pharmacy">Pharmacy</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/hair-salon">Hair Salon</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/sports-club">Sports Facilities</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/eyewear-store">Eyewear Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/fitness-center">Fitness Center</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/personal-trainer">Personal Trainer</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/pharmacy">Pharmacy</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/hair-salon">Hair Salon</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_trades_industries ">
                                             <div class="o_nav_app_family">Trades</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/handyman">Handyman</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/it-hardware-support">IT Hardware & Support</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/solar-energy">Solar Energy Systems</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/electronics-store">Electronic Store</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/cleaning-services">Cleaning Services</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/hvac-services">HVAC Services</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/handyman">Handyman</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/it-hardware-support">IT Hardware & Support</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/solar-energy">Solar Energy Systems</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/electronics-store">Electronic Store</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/cleaning-services">Cleaning Services</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/hvac-services">HVAC Services</a></li>
 
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_others_industries ">
                                             <div class="o_nav_app_family">Others</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/nonprofit-organization">Nonprofit Organization</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/environmental-agency">Environmental Agency</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/billboard-rental">Billboard Rental</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/photography">Photography</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/bike-leasing">Bike Leasing</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/industries/software-reseller">Software Reseller</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/nonprofit-organization">Nonprofit Organization</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/environmental-agency">Environmental Agency</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/billboard-rental">Billboard Rental</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/photography">Photography</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/bike-leasing">Bike Leasing</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/industries/software-reseller">Software Reseller</a></li>
                                             </ul>
                                         </div>
                                     </div>
                                 </div>
                                 
                                 <span class="o_store_link d-md-flex justify-content-center text-center">
-                                    <a class="fs-6 fw-bold px-3" href="http://127.0.0.1:8069/all-industries">Browse all Industries &#10230</a>
+                                    <a class="fs-6 fw-bold px-3" href="http://127.0.0.1:8090/all-industries">Browse all Industries &#10230</a>
                                 </span>
                             </div>
                         </li>
@@ -391,66 +391,66 @@
                                         <div class="col-lg-3 o_learn_com">
                                             <div class="o_nav_com_family">Learn</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/slides/all/tag/odoo-tutorials-9">Tutorials</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/page/docs">Documentation</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/slides/all?slide_category=certification">Certifications</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/training-events">Training</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/blog">Blog</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/slides/all/tag/odoo-tutorials-9">Tutorials</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/page/docs">Documentation</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/slides/all?slide_category=certification">Certifications</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/training-events">Training</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/blog">Blog</a></li>
                                                 <li><a class="dropdown-item" href="https://www.odoo.fm" target="_blank">Podcast<span class="visually-hidden"> (Open in new tab)</span></a></li>
                                             </ul>
                                             <div class="o_nav_com_family mt-lg-5">Empower Education</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/education/program">Education Program</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/education/scale-up-business-game">Scale Up! Business Game</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/education/visit-odoo">Visit Odoo</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/education/program">Education Program</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/education/scale-up-business-game">Scale Up! Business Game</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/education/visit-odoo">Visit Odoo</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_software_com">
                                             <div class="o_nav_com_family">Get the Software</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/page/download">Download</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/page/editions">Compare Editions</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/page/release-notes">Releases</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/page/download">Download</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/page/editions">Compare Editions</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/page/release-notes">Releases</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_collab_com">
                                             <div class="o_nav_com_family">Collaborate</div>
                                             <ul>
                                                 <li><a class="dropdown-item" href="https://github.com/odoo">Github</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/forum/help-1">Forum</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/events">Events</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/forum/help-1">Forum</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/events">Events</a></li>
                                                 <li><a class="dropdown-item" href="https://github.com/odoo/odoo/wiki/Translations">Translations</a></li>
                                             </ul>
                                             <ul class="pt-lg-3">
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/become-a-partner">Become a Partner</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/services/partners">Services for Partners</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/accounting-firms/register">Register your Accounting Firm</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/become-a-partner">Become a Partner</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/services/partners">Services for Partners</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/accounting-firms/register">Register your Accounting Firm</a></li>
                                             </ul>
                                             <ul class="pt-lg-3">
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/affiliate">Affiliate Program</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/affiliate">Affiliate Program</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-lg-3 o_services_com">
                                             <div class="o_nav_com_family">Get Services</div>
                                             <ul>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/partners">Find a Partner</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/accounting-firms">Find an Accountant</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/partners">Find a Partner</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/accounting-firms">Find an Accountant</a></li>
                                             </ul>
                                             <ul class="pt-lg-3">
                                                 <li>
                 <div class="o_schedule_demo ">
                     
-                        <a target="_blank" href="http://127.0.0.1:8069/appointment?filter_appointment_type_ids=%255B7440%252C%2B181%252C%2B6865%252C%2B10498%252C%2B1481%252C%2B7511%252C%2B1113%255D" class="dropdown-item text-start">
+                        <a target="_blank" href="http://127.0.0.1:8090/appointment?filter_appointment_type_ids=%255B7440%252C%2B181%252C%2B6865%252C%2B10498%252C%2B1481%252C%2B7511%252C%2B1113%255D" class="dropdown-item text-start">
                             Meet an advisor
                         </a>
                     
                 </div>
                                                 </li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/pricing-packs">Implementation Services</a></li>
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/blog/customer-reviews-6">Customer References</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/pricing-packs">Implementation Services</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/blog/customer-reviews-6">Customer References</a></li>
                                             </ul>
                                             <ul class="pt-lg-3">
-                                                <li><a class="dropdown-item" href="http://127.0.0.1:8069/help">Support</a></li>
+                                                <li><a class="dropdown-item" href="http://127.0.0.1:8090/help">Support</a></li>
                                                 <li><a class="dropdown-item" href="https://upgrade.odoo.com">Upgrades</a></li>
                                             </ul>
                                         </div>
@@ -473,7 +473,7 @@
                                         <a class="d-inline dropdown-item" href="tel:+1(650)691-3277"><i class="fa fa-phone text-muted me-1"></i>+1 (650) 691-3277</a>
                 <div class="o_schedule_demo w-auto">
                     
-                        <a target="_blank" href="http://127.0.0.1:8069/appointment?filter_appointment_type_ids=%255B7440%252C%2B181%252C%2B6865%252C%2B10498%252C%2B1481%252C%2B7511%252C%2B1113%255D" class="dropdown-item d-inline text-start">
+                        <a target="_blank" href="http://127.0.0.1:8090/appointment?filter_appointment_type_ids=%255B7440%252C%2B181%252C%2B6865%252C%2B10498%252C%2B1481%252C%2B7511%252C%2B1113%255D" class="dropdown-item d-inline text-start">
                             <i class="fa fa-calendar text-muted"></i> Get a demo
                         </a>
                     
@@ -482,8 +482,8 @@
                                 </span>
                             </div>
                         </li>
-                        <li><a href="http://127.0.0.1:8069/pricing">Pricing</a></li>
-                        <li><a href="http://127.0.0.1:8069/help">Help</a></li>
+                        <li><a href="http://127.0.0.1:8090/pricing">Pricing</a></li>
+                        <li><a href="http://127.0.0.1:8090/help">Help</a></li>
 
 
                 </ul>
@@ -511,30 +511,30 @@
                     <span class="nav-link disabled ps-0">Blogs:</span>
                 </li>
                 <li class="nav-item">
-                    <a href="http://127.0.0.1:8069/blog" class="nav-link fw-bold active">All</a>
+                    <a href="http://127.0.0.1:8090/blog" class="nav-link fw-bold active">All</a>
                 </li>
                 <li class="nav-item">
-                    <a href="http://127.0.0.1:8069/blog/odoo-news-5" class="nav-link ">
+                    <a href="http://127.0.0.1:8090/blog/odoo-news-5" class="nav-link ">
                         <b>Odoo News</b>
                     </a>
                 </li><li class="nav-item">
-                    <a href="http://127.0.0.1:8069/blog/customer-reviews-6" class="nav-link ">
+                    <a href="http://127.0.0.1:8090/blog/customer-reviews-6" class="nav-link ">
                         <b>Customer Reviews</b>
                     </a>
                 </li><li class="nav-item">
-                    <a href="http://127.0.0.1:8069/blog/employee-testimonials-15" class="nav-link ">
+                    <a href="http://127.0.0.1:8090/blog/employee-testimonials-15" class="nav-link ">
                         <b>Employee Testimonials</b>
                     </a>
                 </li><li class="nav-item">
-                    <a href="http://127.0.0.1:8069/blog/partner-stories-8" class="nav-link ">
+                    <a href="http://127.0.0.1:8090/blog/partner-stories-8" class="nav-link ">
                         <b>Partner Stories</b>
                     </a>
                 </li><li class="nav-item">
-                    <a href="http://127.0.0.1:8069/blog/business-hacks-1" class="nav-link ">
+                    <a href="http://127.0.0.1:8090/blog/business-hacks-1" class="nav-link ">
                         <b>Business Hacks</b>
                     </a>
                 </li><li class="nav-item">
-                    <a href="http://127.0.0.1:8069/blog/success-stories-19" class="nav-link ">
+                    <a href="http://127.0.0.1:8090/blog/success-stories-19" class="nav-link ">
                         <b>Success Stories</b>
                     </a>
                 </li>
@@ -552,30 +552,30 @@
                         <div class="offcanvas-body">
                             <ul class="nav navbar-nav">
                                 <li class="nav-item">
-                                    <a href="http://127.0.0.1:8069/blog" class="nav-link active" title="All Blogs">All</a>
+                                    <a href="http://127.0.0.1:8090/blog" class="nav-link active" title="All Blogs">All</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a href="http://127.0.0.1:8069/blog/odoo-news-5" class="nav-link " title="Odoo News">
+                                    <a href="http://127.0.0.1:8090/blog/odoo-news-5" class="nav-link " title="Odoo News">
                                         <span>Odoo News</span>
                                     </a>
                                 </li><li class="nav-item">
-                                    <a href="http://127.0.0.1:8069/blog/customer-reviews-6" class="nav-link " title="Customer Reviews">
+                                    <a href="http://127.0.0.1:8090/blog/customer-reviews-6" class="nav-link " title="Customer Reviews">
                                         <span>Customer Reviews</span>
                                     </a>
                                 </li><li class="nav-item">
-                                    <a href="http://127.0.0.1:8069/blog/employee-testimonials-15" class="nav-link " title="Employee Testimonials">
+                                    <a href="http://127.0.0.1:8090/blog/employee-testimonials-15" class="nav-link " title="Employee Testimonials">
                                         <span>Employee Testimonials</span>
                                     </a>
                                 </li><li class="nav-item">
-                                    <a href="http://127.0.0.1:8069/blog/partner-stories-8" class="nav-link " title="Partner Stories">
+                                    <a href="http://127.0.0.1:8090/blog/partner-stories-8" class="nav-link " title="Partner Stories">
                                         <span>Partner Stories</span>
                                     </a>
                                 </li><li class="nav-item">
-                                    <a href="http://127.0.0.1:8069/blog/business-hacks-1" class="nav-link " title="Business Hacks">
+                                    <a href="http://127.0.0.1:8090/blog/business-hacks-1" class="nav-link " title="Business Hacks">
                                         <span>Business Hacks</span>
                                     </a>
                                 </li><li class="nav-item">
-                                    <a href="http://127.0.0.1:8069/blog/success-stories-19" class="nav-link " title="Success Stories">
+                                    <a href="http://127.0.0.1:8090/blog/success-stories-19" class="nav-link " title="Success Stories">
                                         <span>Success Stories</span>
                                     </a>
                                 </li>
@@ -585,7 +585,7 @@
             </div>
             
     
-        <form method="get" class="o_searchbar_form s_searchbar_input  flex-grow-1 flex-lg-grow-0 w-lg-50 w-xl-25" action="http://127.0.0.1:8069/blog" data-snippet="s_searchbar_input">
+        <form method="get" class="o_searchbar_form s_searchbar_input  flex-grow-1 flex-lg-grow-0 w-lg-50 w-xl-25" action="http://127.0.0.1:8090/blog" data-snippet="s_searchbar_input">
             <div role="search" class=" o_search_input_group input-group ">
         <input type="search" name="search" class="border-0 bg-light search-query form-control oe_search_box" placeholder="Search..." data-search-type="blog_post" data-limit="6" data-order-by="name asc"/>
         <button type="submit" aria-label="Search" title="Search" class=" btn btn-light oe_search_button">
@@ -636,7 +636,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/customer-reviews-6/i-grow-built-a-powerful-training-hub-and-saved-30-of-its-time-with-odoo-s-management-platform-2535" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/customer-reviews-6/i-grow-built-a-powerful-training-hub-and-saved-30-of-its-time-with-odoo-s-management-platform-2535" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2535" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc3   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140829506-de5cd618/Blog%20Post%20%27I-Grow%20built%20a%20powerful%20training%20hub%20and%20saved%2030%25%20of%20its%20time%20with%20Odoo%E2%80%99s%20management%20platform%27%20cover%20image.webp&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -646,7 +646,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/customer-reviews-6/i-grow-built-a-powerful-training-hub-and-saved-30-of-its-time-with-odoo-s-management-platform-2535" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">I-Grow built a powerful training hub and saved 30% of its time with Odoo’s management platform</a>
+    <a href="http://127.0.0.1:8090/blog/customer-reviews-6/i-grow-built-a-powerful-training-hub-and-saved-30-of-its-time-with-odoo-s-management-platform-2535" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">I-Grow built a powerful training hub and saved 30% of its time with Odoo’s management platform</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -655,7 +655,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 30, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/customer-reviews-6">Customer Reviews</a>
+                <a href="http://127.0.0.1:8090/blog/customer-reviews-6">Customer Reviews</a>
             </b>
         </div>
     </div>
@@ -670,7 +670,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/odoo-news-5/doo-signs-strategic-partnership-mou-with-hitachi-solutions-create-in-japan-2520" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/odoo-news-5/doo-signs-strategic-partnership-mou-with-hitachi-solutions-create-in-japan-2520" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2520" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc3   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140367505-3b1574a4/Blog%20Post%20%27Odoo%20Signs%20Strategic%20Partnership%20MOU%20with%20Hitachi%20Solutions%20Create%20in%20Japan%27%20cover%20image.webp&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -680,7 +680,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/odoo-news-5/doo-signs-strategic-partnership-mou-with-hitachi-solutions-create-in-japan-2520" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">Odoo Signs Strategic Partnership MOU with Hitachi Solutions Create in Japan</a>
+    <a href="http://127.0.0.1:8090/blog/odoo-news-5/doo-signs-strategic-partnership-mou-with-hitachi-solutions-create-in-japan-2520" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">Odoo Signs Strategic Partnership MOU with Hitachi Solutions Create in Japan</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -689,7 +689,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 25, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/odoo-news-5">Odoo News</a>
+                <a href="http://127.0.0.1:8090/blog/odoo-news-5">Odoo News</a>
             </b>
         </div>
     </div>
@@ -704,7 +704,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/business-hacks-1/what-odoo-20-means-for-philippine-businesses-2516" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/business-hacks-1/what-odoo-20-means-for-philippine-businesses-2516" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2516" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc3   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140001654-ffb769e0/Blog%20Post%20%27What%20Odoo%2020%20means%20for%20Philippine%20Businesses%27%20cover%20image.webp&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -714,7 +714,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/business-hacks-1/what-odoo-20-means-for-philippine-businesses-2516" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">What Odoo 20 Means for Philippine Businesses</a>
+    <a href="http://127.0.0.1:8090/blog/business-hacks-1/what-odoo-20-means-for-philippine-businesses-2516" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">What Odoo 20 Means for Philippine Businesses</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -723,7 +723,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 24, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/business-hacks-1">Business Hacks</a>
+                <a href="http://127.0.0.1:8090/blog/business-hacks-1">Business Hacks</a>
             </b>
         </div>
     </div>
@@ -738,7 +738,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/customer-reviews-6/dl-wholesale-streamlines-wholesale-distribution-with-odoo-real-time-inventory-and-integrated-operations-2533" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/customer-reviews-6/dl-wholesale-streamlines-wholesale-distribution-with-odoo-real-time-inventory-and-integrated-operations-2533" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2533" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc3   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140751033-9ca2c7f7/Blog%20Post%20%27DL%20Wholesale%20Streamlines%20Wholesale%20Distribution%20with%20Odoo%3A%20Real-Time%20Inventory%20and%20Integrated%20Operations%27%20cover%20image.webp&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -748,7 +748,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/customer-reviews-6/dl-wholesale-streamlines-wholesale-distribution-with-odoo-real-time-inventory-and-integrated-operations-2533" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">DL Wholesale Streamlines Wholesale Distribution with Odoo: Real-Time Inventory and Integrated Operations</a>
+    <a href="http://127.0.0.1:8090/blog/customer-reviews-6/dl-wholesale-streamlines-wholesale-distribution-with-odoo-real-time-inventory-and-integrated-operations-2533" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">DL Wholesale Streamlines Wholesale Distribution with Odoo: Real-Time Inventory and Integrated Operations</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -757,7 +757,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 23, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/customer-reviews-6">Customer Reviews</a>
+                <a href="http://127.0.0.1:8090/blog/customer-reviews-6">Customer Reviews</a>
             </b>
         </div>
     </div>
@@ -772,7 +772,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/customer-reviews-6/one-platform-multiple-functions-how-radial-consulting-runs-its-business-with-odoo-2532" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/customer-reviews-6/one-platform-multiple-functions-how-radial-consulting-runs-its-business-with-odoo-2532" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2532" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc3   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140749525-fa1ce09d/Blog%20Post%20%27One%20Platform%2C%20Multiple%20Functions%3A%20How%20Radial%20Consulting%20Runs%20Its%20Business%20with%20Odoo%27%20cover%20image.webp&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -782,7 +782,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/customer-reviews-6/one-platform-multiple-functions-how-radial-consulting-runs-its-business-with-odoo-2532" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">One Platform, Multiple Functions: How Radial Consulting Runs Its Business with Odoo</a>
+    <a href="http://127.0.0.1:8090/blog/customer-reviews-6/one-platform-multiple-functions-how-radial-consulting-runs-its-business-with-odoo-2532" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">One Platform, Multiple Functions: How Radial Consulting Runs Its Business with Odoo</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -791,7 +791,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 23, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/customer-reviews-6">Customer Reviews</a>
+                <a href="http://127.0.0.1:8090/blog/customer-reviews-6">Customer Reviews</a>
             </b>
         </div>
     </div>
@@ -806,7 +806,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/business-hacks-1/business-resilience-why-visibility-matters-2523" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/business-hacks-1/business-resilience-why-visibility-matters-2523" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2523" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc3   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140430563-9b996be8/Blog%20Post%20%27The%20New%20Business%20Resilience%3A%20Why%20Visibility%20Matters%20More%20Than%20Ever%27%20cover%20image.jpeg&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -816,7 +816,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/business-hacks-1/business-resilience-why-visibility-matters-2523" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">The New Business Resilience: Why Visibility Matters More Than Ever</a>
+    <a href="http://127.0.0.1:8090/blog/business-hacks-1/business-resilience-why-visibility-matters-2523" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">The New Business Resilience: Why Visibility Matters More Than Ever</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -825,7 +825,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 23, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/business-hacks-1">Business Hacks</a>
+                <a href="http://127.0.0.1:8090/blog/business-hacks-1">Business Hacks</a>
             </b>
         </div>
     </div>
@@ -840,7 +840,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/customer-reviews-6/how-ellgass-plastiline-paved-the-way-for-growth-by-transitioning-to-odoo-s-all-in-one-erp-2530" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/customer-reviews-6/how-ellgass-plastiline-paved-the-way-for-growth-by-transitioning-to-odoo-s-all-in-one-erp-2530" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2530" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc3   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140697126-721bf533/Blog%20Post%20%27How%20Ellgass%20-%20Plastiline%20paved%20the%20way%20for%20growth%20by%20transitioning%20to%20Odoo%E2%80%99s%20all-in-one%20ERP%27%20cover%20image.jpeg&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -850,7 +850,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/customer-reviews-6/how-ellgass-plastiline-paved-the-way-for-growth-by-transitioning-to-odoo-s-all-in-one-erp-2530" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">How Ellgass - Plastiline paved the way for growth by transitioning to Odoo’s all-in-one ERP</a>
+    <a href="http://127.0.0.1:8090/blog/customer-reviews-6/how-ellgass-plastiline-paved-the-way-for-growth-by-transitioning-to-odoo-s-all-in-one-erp-2530" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">How Ellgass - Plastiline paved the way for growth by transitioning to Odoo’s all-in-one ERP</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -859,7 +859,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 20, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/customer-reviews-6">Customer Reviews</a>
+                <a href="http://127.0.0.1:8090/blog/customer-reviews-6">Customer Reviews</a>
             </b>
         </div>
     </div>
@@ -874,7 +874,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/odoo-news-5/digital-cash-register-mandate-2028-what-german-businesses-should-know-2525" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/odoo-news-5/digital-cash-register-mandate-2028-what-german-businesses-should-know-2525" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2525" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc1   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140631387-cde6f28d/Blog%20Post%20%27Digital%20Cash%20Register%20Mandate%202028%3A%20What%20German%20Businesses%20Should%20Know%27%20cover%20image.webp&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -884,7 +884,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/odoo-news-5/digital-cash-register-mandate-2028-what-german-businesses-should-know-2525" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">Digital Cash Register Mandate 2028: What German Businesses Should Know</a>
+    <a href="http://127.0.0.1:8090/blog/odoo-news-5/digital-cash-register-mandate-2028-what-german-businesses-should-know-2525" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">Digital Cash Register Mandate 2028: What German Businesses Should Know</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -893,7 +893,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 20, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/odoo-news-5">Odoo News</a>
+                <a href="http://127.0.0.1:8090/blog/odoo-news-5">Odoo News</a>
             </b>
         </div>
     </div>
@@ -908,7 +908,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/business-hacks-1/how-to-prepare-your-e-commerce-store-for-black-friday-2526" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/business-hacks-1/how-to-prepare-your-e-commerce-store-for-black-friday-2526" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2526" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc3   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140600304-745f54a4/Blog%20Post%20%27How%20to%20Prepare%20Your%20E-Commerce%20Store%20for%20Black%20Friday%27%20cover%20image.webp&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -918,7 +918,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/business-hacks-1/how-to-prepare-your-e-commerce-store-for-black-friday-2526" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">How to Prepare Your E-Commerce Store for Black Friday</a>
+    <a href="http://127.0.0.1:8090/blog/business-hacks-1/how-to-prepare-your-e-commerce-store-for-black-friday-2526" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">How to Prepare Your E-Commerce Store for Black Friday</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -927,7 +927,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 20, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/business-hacks-1">Business Hacks</a>
+                <a href="http://127.0.0.1:8090/blog/business-hacks-1">Business Hacks</a>
             </b>
         </div>
     </div>
@@ -942,7 +942,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/business-hacks-1/how-to-upgrade-odoo-with-customizations-without-breaking-workflows-2528" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/business-hacks-1/how-to-upgrade-odoo-with-customizations-without-breaking-workflows-2528" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2528" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc1   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140653311-0e46e1ce/Blog%20Post%20%27How%20to%20Upgrade%20Odoo%20With%20Customizations%20Without%20Breaking%20Workflows%27%20cover%20image.webp&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -952,7 +952,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/business-hacks-1/how-to-upgrade-odoo-with-customizations-without-breaking-workflows-2528" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">How to Upgrade Odoo With Customizations Without Breaking Workflows</a>
+    <a href="http://127.0.0.1:8090/blog/business-hacks-1/how-to-upgrade-odoo-with-customizations-without-breaking-workflows-2528" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">How to Upgrade Odoo With Customizations Without Breaking Workflows</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -961,7 +961,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 20, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/business-hacks-1">Business Hacks</a>
+                <a href="http://127.0.0.1:8090/blog/business-hacks-1">Business Hacks</a>
             </b>
         </div>
     </div>
@@ -976,7 +976,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/odoo-news-5/what-if-you-chose-the-accounting-app-for-your-odoo-one-app-free-2527" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/odoo-news-5/what-if-you-chose-the-accounting-app-for-your-odoo-one-app-free-2527" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2527" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc3   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140615114-8427ed83/Blog%20Post%20%27What%20if%20you%20chose%20the%20Accounting%20app%20for%20your%20Odoo%20One%20App%20Free%3F%27%20cover%20image.webp&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -986,7 +986,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/odoo-news-5/what-if-you-chose-the-accounting-app-for-your-odoo-one-app-free-2527" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">What if you chose the Accounting app for your Odoo One App Free?</a>
+    <a href="http://127.0.0.1:8090/blog/odoo-news-5/what-if-you-chose-the-accounting-app-for-your-odoo-one-app-free-2527" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">What if you chose the Accounting app for your Odoo One App Free?</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -995,7 +995,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 19, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/odoo-news-5">Odoo News</a>
+                <a href="http://127.0.0.1:8090/blog/odoo-news-5">Odoo News</a>
             </b>
         </div>
     </div>
@@ -1010,7 +1010,7 @@
                         
                         
 
-    <a href="http://127.0.0.1:8069/blog/odoo-news-5/odoo-and-namirial-partner-to-secure-electronic-invoicing-in-france-2524" class="text-decoration-none d-block mb-2">
+    <a href="http://127.0.0.1:8090/blog/odoo-news-5/odoo-and-namirial-partner-to-secure-electronic-invoicing-in-france-2524" class="text-decoration-none d-block mb-2">
 
     <div data-name="Cover" style="" data-res-model="blog.post" data-res-id="2524" class="o_record_cover_container d-flex flex-column h-100 o_colored_level o_cc o_cc o_cc3   o_list_cover  rounded overflow-hidden shadow mb-3">
         <div style="background-image: url(&#34;https://odoocdn.com/web/image/140571005-142a8879/Blog%20Post%20%27Odoo%20and%20Namirial%20partner%20to%20secure%20electronic%20invoicing%20in%20France%27%20cover%20image.webp&#34;);" class="o_record_cover_component o_record_cover_image "></div>
@@ -1020,7 +1020,7 @@
     </div>
     </a>
                             <div>
-    <a href="http://127.0.0.1:8069/blog/odoo-news-5/odoo-and-namirial-partner-to-secure-electronic-invoicing-in-france-2524" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">Odoo and Namirial partner to secure electronic invoicing in France</a>
+    <a href="http://127.0.0.1:8090/blog/odoo-news-5/odoo-and-namirial-partner-to-secure-electronic-invoicing-in-france-2524" class="d-block text-reset text-decoration-none o_blog_post_title my-0 h6">Odoo and Namirial partner to secure electronic invoicing in France</a>
 
                             </div>
                             <div class="o_wblog_normalize_font pe-2 pb-2">
@@ -1029,7 +1029,7 @@
             <time class="text-nowrap fw-bold px-2">Nov 19, 2026</time>
             <b class="text-nowrap text-truncate px-2">
                 <i class="fa fa-folder-open text-muted"></i>
-                <a href="http://127.0.0.1:8069/blog/odoo-news-5">Odoo News</a>
+                <a href="http://127.0.0.1:8090/blog/odoo-news-5">Odoo News</a>
             </b>
         </div>
     </div>
@@ -1048,25 +1048,25 @@
                 </a>
             </li>
                 <li class="page-item active ">
-                    <a href="http://127.0.0.1:8069/blog" class="page-link post_link ">1</a>
+                    <a href="http://127.0.0.1:8090/blog" class="page-link post_link ">1</a>
                 </li>
                 <li class="page-item  ">
-                    <a href="http://127.0.0.1:8069/blog/page/2" class="page-link post_link ">2</a>
+                    <a href="http://127.0.0.1:8090/blog/page/2" class="page-link post_link ">2</a>
                 </li>
                 <li class="page-item  ">
-                    <a href="http://127.0.0.1:8069/blog/page/3" class="page-link post_link ">3</a>
+                    <a href="http://127.0.0.1:8090/blog/page/3" class="page-link post_link ">3</a>
                 </li>
                 <li class="page-item  ">
-                    <a href="http://127.0.0.1:8069/blog/page/4" class="page-link post_link ">4</a>
+                    <a href="http://127.0.0.1:8090/blog/page/4" class="page-link post_link ">4</a>
                 </li>
                 <li class="page-item  disabled">
                     <a class="page-link post_link px-0">…</a>
                 </li>
                 <li class="page-item  ">
-                    <a href="http://127.0.0.1:8069/blog/page/151" class="page-link post_link ">151</a>
+                    <a href="http://127.0.0.1:8090/blog/page/151" class="page-link post_link ">151</a>
                 </li>
             <li class="page-item ">
-                <a href="http://127.0.0.1:8069/blog/page/2" class="page-link post_link">
+                <a href="http://127.0.0.1:8090/blog/page/2" class="page-link post_link">
                     <span class="oi oi-chevron-right" role="img" aria-label="Next" title="Next"></span>
                 </a>
             </li>
@@ -1575,118 +1575,118 @@
             <div class="h5">
         <div class="text-muted mb-1 h6">Country</div>
     
-                <a href="http://127.0.0.1:8069/blog/tag/australia-411" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Australia</a>
-                <a href="http://127.0.0.1:8069/blog/tag/dach-region-414" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">DACH Region</a>
-                <a href="http://127.0.0.1:8069/blog/tag/indonesia-403" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Indonesia</a>
-                <a href="http://127.0.0.1:8069/blog/tag/italy-415" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Italy</a>
-                <a href="http://127.0.0.1:8069/blog/tag/japan-410" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Japan</a>
-                <a href="http://127.0.0.1:8069/blog/tag/new-zealand-412" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">New Zealand</a>
-                <a href="http://127.0.0.1:8069/blog/tag/philippines-421" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Philippines</a>
-                <a href="http://127.0.0.1:8069/blog/tag/singapore-418" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Singapore</a>
-                <a href="http://127.0.0.1:8069/blog/tag/spain-395" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Spain</a>
-                <a href="http://127.0.0.1:8069/blog/tag/sri-lanka-348" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Sri Lanka</a>
+                <a href="http://127.0.0.1:8090/blog/tag/australia-411" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Australia</a>
+                <a href="http://127.0.0.1:8090/blog/tag/dach-region-414" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">DACH Region</a>
+                <a href="http://127.0.0.1:8090/blog/tag/indonesia-403" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Indonesia</a>
+                <a href="http://127.0.0.1:8090/blog/tag/italy-415" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Italy</a>
+                <a href="http://127.0.0.1:8090/blog/tag/japan-410" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Japan</a>
+                <a href="http://127.0.0.1:8090/blog/tag/new-zealand-412" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">New Zealand</a>
+                <a href="http://127.0.0.1:8090/blog/tag/philippines-421" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Philippines</a>
+                <a href="http://127.0.0.1:8090/blog/tag/singapore-418" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Singapore</a>
+                <a href="http://127.0.0.1:8090/blog/tag/spain-395" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Spain</a>
+                <a href="http://127.0.0.1:8090/blog/tag/sri-lanka-348" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Sri Lanka</a>
         <div class="text-muted mb-1 h6">Hosting Type</div>
     
-                <a href="http://127.0.0.1:8069/blog/tag/odoo-online-250" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Odoo Online</a>
-                <a href="http://127.0.0.1:8069/blog/tag/odoo-sh-323" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Odoo.sh</a>
-                <a href="http://127.0.0.1:8069/blog/tag/on-premise-253" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">On-Premise</a>
+                <a href="http://127.0.0.1:8090/blog/tag/odoo-online-250" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Odoo Online</a>
+                <a href="http://127.0.0.1:8090/blog/tag/odoo-sh-323" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Odoo.sh</a>
+                <a href="http://127.0.0.1:8090/blog/tag/on-premise-253" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">On-Premise</a>
         <div class="text-muted mb-1 h6">Region</div>
     
-                <a href="http://127.0.0.1:8069/blog/tag/apac-385" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">APAC</a>
-                <a href="http://127.0.0.1:8069/blog/tag/africa-223" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Africa</a>
-                <a href="http://127.0.0.1:8069/blog/tag/asia-249" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Asia</a>
-                <a href="http://127.0.0.1:8069/blog/tag/brazil-413" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Brazil</a>
-                <a href="http://127.0.0.1:8069/blog/tag/caribbean-405" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Caribbean</a>
-                <a href="http://127.0.0.1:8069/blog/tag/europe-219" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Europe</a>
-                <a href="http://127.0.0.1:8069/blog/tag/hong-kong-417" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Hong Kong</a>
-                <a href="http://127.0.0.1:8069/blog/tag/middle-east-340" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Middle East</a>
-                <a href="http://127.0.0.1:8069/blog/tag/north-america-237" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">North America</a>
-                <a href="http://127.0.0.1:8069/blog/tag/oceania-252" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Oceania</a>
-                <a href="http://127.0.0.1:8069/blog/tag/south-america-254" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">South America</a>
+                <a href="http://127.0.0.1:8090/blog/tag/apac-385" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">APAC</a>
+                <a href="http://127.0.0.1:8090/blog/tag/africa-223" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Africa</a>
+                <a href="http://127.0.0.1:8090/blog/tag/asia-249" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Asia</a>
+                <a href="http://127.0.0.1:8090/blog/tag/brazil-413" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Brazil</a>
+                <a href="http://127.0.0.1:8090/blog/tag/caribbean-405" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Caribbean</a>
+                <a href="http://127.0.0.1:8090/blog/tag/europe-219" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Europe</a>
+                <a href="http://127.0.0.1:8090/blog/tag/hong-kong-417" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Hong Kong</a>
+                <a href="http://127.0.0.1:8090/blog/tag/middle-east-340" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Middle East</a>
+                <a href="http://127.0.0.1:8090/blog/tag/north-america-237" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">North America</a>
+                <a href="http://127.0.0.1:8090/blog/tag/oceania-252" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Oceania</a>
+                <a href="http://127.0.0.1:8090/blog/tag/south-america-254" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">South America</a>
         <div class="text-muted mb-1 h6">Sector</div>
     
-                <a href="http://127.0.0.1:8069/blog/tag/agriculture-227" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Agriculture</a>
-                <a href="http://127.0.0.1:8069/blog/tag/automotive-246" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Automotive</a>
-                <a href="http://127.0.0.1:8069/blog/tag/aviation-383" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Aviation</a>
-                <a href="http://127.0.0.1:8069/blog/tag/car-leasing-402" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Car Leasing</a>
-                <a href="http://127.0.0.1:8069/blog/tag/car-rental-400" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Car Rental</a>
-                <a href="http://127.0.0.1:8069/blog/tag/cleaning-hygiene-248" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Cleaning &amp; Hygiene</a>
-                <a href="http://127.0.0.1:8069/blog/tag/construction-228" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Construction</a>
-                <a href="http://127.0.0.1:8069/blog/tag/consumer-goods-238" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Consumer Goods</a>
-                <a href="http://127.0.0.1:8069/blog/tag/distribution-328" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Distribution</a>
-                <a href="http://127.0.0.1:8069/blog/tag/education-235" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Education</a>
-                <a href="http://127.0.0.1:8069/blog/tag/energy-255" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Energy</a>
-                <a href="http://127.0.0.1:8069/blog/tag/engineering-327" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Engineering</a>
-                <a href="http://127.0.0.1:8069/blog/tag/entertainment-240" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Entertainment</a>
-                <a href="http://127.0.0.1:8069/blog/tag/financial-services-247" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Financial Services</a>
-                <a href="http://127.0.0.1:8069/blog/tag/fleet-services-401" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Fleet Services</a>
-                <a href="http://127.0.0.1:8069/blog/tag/food-and-beverage-222" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Food and Beverage</a>
-                <a href="http://127.0.0.1:8069/blog/tag/hair-beauty-and-cosmetics-337" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Hair, Beauty and Cosmetics</a>
-                <a href="http://127.0.0.1:8069/blog/tag/health-and-life-sciences-236" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Health and Life Sciences</a>
-                <a href="http://127.0.0.1:8069/blog/tag/health-supplies-320" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Health supplies</a>
-                <a href="http://127.0.0.1:8069/blog/tag/hospitality-251" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Hospitality</a>
-                <a href="http://127.0.0.1:8069/blog/tag/it-technology-241" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">IT/Technology</a>
-                <a href="http://127.0.0.1:8069/blog/tag/industrial-repair-388" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Industrial repair</a>
-                <a href="http://127.0.0.1:8069/blog/tag/manufacturing-232" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Manufacturing</a>
-                <a href="http://127.0.0.1:8069/blog/tag/marketing-advertising-245" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Marketing &amp; Advertising</a>
-                <a href="http://127.0.0.1:8069/blog/tag/music-331" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Music</a>
-                <a href="http://127.0.0.1:8069/blog/tag/non-profit-224" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Non-profit</a>
-                <a href="http://127.0.0.1:8069/blog/tag/public-sector-243" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Public Sector</a>
-                <a href="http://127.0.0.1:8069/blog/tag/real-estate-230" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Real Estate</a>
-                <a href="http://127.0.0.1:8069/blog/tag/retail-221" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Retail</a>
-                <a href="http://127.0.0.1:8069/blog/tag/security-384" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Security</a>
-                <a href="http://127.0.0.1:8069/blog/tag/services-231" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Services</a>
-                <a href="http://127.0.0.1:8069/blog/tag/sports-329" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Sports</a>
-                <a href="http://127.0.0.1:8069/blog/tag/supplies-and-equipment-233" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Supplies and Equipment</a>
-                <a href="http://127.0.0.1:8069/blog/tag/telecommunication-244" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Telecommunication</a>
-                <a href="http://127.0.0.1:8069/blog/tag/transportation-logistics-226" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Transportation &amp; Logistics</a>
-                <a href="http://127.0.0.1:8069/blog/tag/water-purification-330" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Water Purification</a>
-                <a href="http://127.0.0.1:8069/blog/tag/ecommerce-339" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">eCommerce</a>
+                <a href="http://127.0.0.1:8090/blog/tag/agriculture-227" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Agriculture</a>
+                <a href="http://127.0.0.1:8090/blog/tag/automotive-246" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Automotive</a>
+                <a href="http://127.0.0.1:8090/blog/tag/aviation-383" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Aviation</a>
+                <a href="http://127.0.0.1:8090/blog/tag/car-leasing-402" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Car Leasing</a>
+                <a href="http://127.0.0.1:8090/blog/tag/car-rental-400" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Car Rental</a>
+                <a href="http://127.0.0.1:8090/blog/tag/cleaning-hygiene-248" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Cleaning &amp; Hygiene</a>
+                <a href="http://127.0.0.1:8090/blog/tag/construction-228" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Construction</a>
+                <a href="http://127.0.0.1:8090/blog/tag/consumer-goods-238" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Consumer Goods</a>
+                <a href="http://127.0.0.1:8090/blog/tag/distribution-328" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Distribution</a>
+                <a href="http://127.0.0.1:8090/blog/tag/education-235" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Education</a>
+                <a href="http://127.0.0.1:8090/blog/tag/energy-255" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Energy</a>
+                <a href="http://127.0.0.1:8090/blog/tag/engineering-327" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Engineering</a>
+                <a href="http://127.0.0.1:8090/blog/tag/entertainment-240" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Entertainment</a>
+                <a href="http://127.0.0.1:8090/blog/tag/financial-services-247" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Financial Services</a>
+                <a href="http://127.0.0.1:8090/blog/tag/fleet-services-401" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Fleet Services</a>
+                <a href="http://127.0.0.1:8090/blog/tag/food-and-beverage-222" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Food and Beverage</a>
+                <a href="http://127.0.0.1:8090/blog/tag/hair-beauty-and-cosmetics-337" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Hair, Beauty and Cosmetics</a>
+                <a href="http://127.0.0.1:8090/blog/tag/health-and-life-sciences-236" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Health and Life Sciences</a>
+                <a href="http://127.0.0.1:8090/blog/tag/health-supplies-320" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Health supplies</a>
+                <a href="http://127.0.0.1:8090/blog/tag/hospitality-251" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Hospitality</a>
+                <a href="http://127.0.0.1:8090/blog/tag/it-technology-241" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">IT/Technology</a>
+                <a href="http://127.0.0.1:8090/blog/tag/industrial-repair-388" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Industrial repair</a>
+                <a href="http://127.0.0.1:8090/blog/tag/manufacturing-232" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Manufacturing</a>
+                <a href="http://127.0.0.1:8090/blog/tag/marketing-advertising-245" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Marketing &amp; Advertising</a>
+                <a href="http://127.0.0.1:8090/blog/tag/music-331" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Music</a>
+                <a href="http://127.0.0.1:8090/blog/tag/non-profit-224" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Non-profit</a>
+                <a href="http://127.0.0.1:8090/blog/tag/public-sector-243" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Public Sector</a>
+                <a href="http://127.0.0.1:8090/blog/tag/real-estate-230" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Real Estate</a>
+                <a href="http://127.0.0.1:8090/blog/tag/retail-221" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Retail</a>
+                <a href="http://127.0.0.1:8090/blog/tag/security-384" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Security</a>
+                <a href="http://127.0.0.1:8090/blog/tag/services-231" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Services</a>
+                <a href="http://127.0.0.1:8090/blog/tag/sports-329" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Sports</a>
+                <a href="http://127.0.0.1:8090/blog/tag/supplies-and-equipment-233" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Supplies and Equipment</a>
+                <a href="http://127.0.0.1:8090/blog/tag/telecommunication-244" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Telecommunication</a>
+                <a href="http://127.0.0.1:8090/blog/tag/transportation-logistics-226" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Transportation &amp; Logistics</a>
+                <a href="http://127.0.0.1:8090/blog/tag/water-purification-330" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Water Purification</a>
+                <a href="http://127.0.0.1:8090/blog/tag/ecommerce-339" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">eCommerce</a>
         <div class="text-muted mb-1 h6">Size</div>
     
-                <a href="http://127.0.0.1:8069/blog/tag/large-organisation-250-220" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Large Organisation (250+)</a>
-                <a href="http://127.0.0.1:8069/blog/tag/micro-organisation-1-9-225" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Micro-organisation (1-9)</a>
-                <a href="http://127.0.0.1:8069/blog/tag/mid-sized-organisation-50-249-234" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Mid-sized Organisation (50-249)</a>
-                <a href="http://127.0.0.1:8069/blog/tag/small-organisation-10-49-229" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Small Organisation (10-49)</a>
+                <a href="http://127.0.0.1:8090/blog/tag/large-organisation-250-220" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Large Organisation (250+)</a>
+                <a href="http://127.0.0.1:8090/blog/tag/micro-organisation-1-9-225" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Micro-organisation (1-9)</a>
+                <a href="http://127.0.0.1:8090/blog/tag/mid-sized-organisation-50-249-234" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Mid-sized Organisation (50-249)</a>
+                <a href="http://127.0.0.1:8090/blog/tag/small-organisation-10-49-229" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Small Organisation (10-49)</a>
         <div class="text-muted mb-1 h6">Others</div>
     
-                <a href="http://127.0.0.1:8069/blog/tag/accounting-394" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Accounting</a>
-                <a href="http://127.0.0.1:8069/blog/tag/admin-444" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">admin</a>
-                <a href="http://127.0.0.1:8069/blog/tag/ai-440" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">AI</a>
-                <a href="http://127.0.0.1:8069/blog/tag/australian-smb-426" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Australian SMB</a>
-                <a href="http://127.0.0.1:8069/blog/tag/award-420" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Award</a>
-                <a href="http://127.0.0.1:8069/blog/tag/business-management-437" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Business&amp;Management</a>
-                <a href="http://127.0.0.1:8069/blog/tag/careeropportunities-439" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">CareerOpportunities</a>
-                <a href="http://127.0.0.1:8069/blog/tag/central-america-404" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Central America</a>
-                <a href="http://127.0.0.1:8069/blog/tag/charity-390" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">charity</a>
-                <a href="http://127.0.0.1:8069/blog/tag/covid19-332" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Covid19</a>
-                <a href="http://127.0.0.1:8069/blog/tag/customer-success-399" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Customer Success</a>
-                <a href="http://127.0.0.1:8069/blog/tag/delivery-partner-integration-398" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Delivery Partner Integration</a>
-                <a href="http://127.0.0.1:8069/blog/tag/e-commerce-430" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">E-commerce</a>
-                <a href="http://127.0.0.1:8069/blog/tag/end-of-financial-year-eofy-423" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">End Of Financial Year (EOFY)</a>
-                <a href="http://127.0.0.1:8069/blog/tag/food-delivery-397" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Food Delivery</a>
-                <a href="http://127.0.0.1:8069/blog/tag/handcraft-442" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">handcraft</a>
-                <a href="http://127.0.0.1:8069/blog/tag/healthcare-392" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Healthcare</a>
-                <a href="http://127.0.0.1:8069/blog/tag/implementation-387" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Implementation</a>
-                <a href="http://127.0.0.1:8069/blog/tag/india-441" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">India</a>
-                <a href="http://127.0.0.1:8069/blog/tag/invoicing-422" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Invoicing</a>
-                <a href="http://127.0.0.1:8069/blog/tag/jewelry-343" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">jewelry</a>
-                <a href="http://127.0.0.1:8069/blog/tag/malaysia-428" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Malaysia</a>
-                <a href="http://127.0.0.1:8069/blog/tag/marketplace-432" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Marketplace</a>
-                <a href="http://127.0.0.1:8069/blog/tag/medical-devices-389" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">medical devices</a>
-                <a href="http://127.0.0.1:8069/blog/tag/odoo-19-4-424" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Odoo 19.4</a>
-                <a href="http://127.0.0.1:8069/blog/tag/odoo-pos-396" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Odoo POS</a>
-                <a href="http://127.0.0.1:8069/blog/tag/odoobusinesschallenge2026-436" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">OdooBusinessChallenge2026</a>
-                <a href="http://127.0.0.1:8069/blog/tag/omnichannel-431" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Omnichannel</a>
-                <a href="http://127.0.0.1:8069/blog/tag/oxp26-438" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">OXP26</a>
-                <a href="http://127.0.0.1:8069/blog/tag/partner-341" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Partner</a>
-                <a href="http://127.0.0.1:8069/blog/tag/small-business-erp-443" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_10 post_link">Small Business ERP</a>
-                <a href="http://127.0.0.1:8069/blog/tag/succession-planning-433" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Succession Planning</a>
-                <a href="http://127.0.0.1:8069/blog/tag/thailand-429" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Thailand</a>
-                <a href="http://127.0.0.1:8069/blog/tag/tiktok-427" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">TikTok</a>
-                <a href="http://127.0.0.1:8069/blog/tag/trade-425" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">trade</a>
-                <a href="http://127.0.0.1:8069/blog/tag/vietnam-416" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Vietnam</a>
-                <a href="http://127.0.0.1:8069/blog/tag/web-design-services-393" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Web Design Services</a>
+                <a href="http://127.0.0.1:8090/blog/tag/accounting-394" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Accounting</a>
+                <a href="http://127.0.0.1:8090/blog/tag/admin-444" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">admin</a>
+                <a href="http://127.0.0.1:8090/blog/tag/ai-440" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">AI</a>
+                <a href="http://127.0.0.1:8090/blog/tag/australian-smb-426" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Australian SMB</a>
+                <a href="http://127.0.0.1:8090/blog/tag/award-420" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Award</a>
+                <a href="http://127.0.0.1:8090/blog/tag/business-management-437" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Business&amp;Management</a>
+                <a href="http://127.0.0.1:8090/blog/tag/careeropportunities-439" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">CareerOpportunities</a>
+                <a href="http://127.0.0.1:8090/blog/tag/central-america-404" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Central America</a>
+                <a href="http://127.0.0.1:8090/blog/tag/charity-390" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">charity</a>
+                <a href="http://127.0.0.1:8090/blog/tag/covid19-332" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Covid19</a>
+                <a href="http://127.0.0.1:8090/blog/tag/customer-success-399" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Customer Success</a>
+                <a href="http://127.0.0.1:8090/blog/tag/delivery-partner-integration-398" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Delivery Partner Integration</a>
+                <a href="http://127.0.0.1:8090/blog/tag/e-commerce-430" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">E-commerce</a>
+                <a href="http://127.0.0.1:8090/blog/tag/end-of-financial-year-eofy-423" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">End Of Financial Year (EOFY)</a>
+                <a href="http://127.0.0.1:8090/blog/tag/food-delivery-397" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Food Delivery</a>
+                <a href="http://127.0.0.1:8090/blog/tag/handcraft-442" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">handcraft</a>
+                <a href="http://127.0.0.1:8090/blog/tag/healthcare-392" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Healthcare</a>
+                <a href="http://127.0.0.1:8090/blog/tag/implementation-387" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Implementation</a>
+                <a href="http://127.0.0.1:8090/blog/tag/india-441" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">India</a>
+                <a href="http://127.0.0.1:8090/blog/tag/invoicing-422" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Invoicing</a>
+                <a href="http://127.0.0.1:8090/blog/tag/jewelry-343" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">jewelry</a>
+                <a href="http://127.0.0.1:8090/blog/tag/malaysia-428" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Malaysia</a>
+                <a href="http://127.0.0.1:8090/blog/tag/marketplace-432" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Marketplace</a>
+                <a href="http://127.0.0.1:8090/blog/tag/medical-devices-389" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">medical devices</a>
+                <a href="http://127.0.0.1:8090/blog/tag/odoo-19-4-424" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Odoo 19.4</a>
+                <a href="http://127.0.0.1:8090/blog/tag/odoo-pos-396" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Odoo POS</a>
+                <a href="http://127.0.0.1:8090/blog/tag/odoobusinesschallenge2026-436" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">OdooBusinessChallenge2026</a>
+                <a href="http://127.0.0.1:8090/blog/tag/omnichannel-431" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Omnichannel</a>
+                <a href="http://127.0.0.1:8090/blog/tag/oxp26-438" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">OXP26</a>
+                <a href="http://127.0.0.1:8090/blog/tag/partner-341" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Partner</a>
+                <a href="http://127.0.0.1:8090/blog/tag/small-business-erp-443" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_10 post_link">Small Business ERP</a>
+                <a href="http://127.0.0.1:8090/blog/tag/succession-planning-433" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Succession Planning</a>
+                <a href="http://127.0.0.1:8090/blog/tag/thailand-429" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Thailand</a>
+                <a href="http://127.0.0.1:8090/blog/tag/tiktok-427" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">TikTok</a>
+                <a href="http://127.0.0.1:8090/blog/tag/trade-425" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">trade</a>
+                <a href="http://127.0.0.1:8090/blog/tag/vietnam-416" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Vietnam</a>
+                <a href="http://127.0.0.1:8090/blog/tag/web-design-services-393" class="badge mb-2 mw-100 text-truncate text-decoration-none o_tag o_color_0 post_link">Web Design Services</a>
             </div>
         </div>
         <div class="oe_structure" id="oe_structure_blog_sidebar_index_5"></div>
@@ -1712,16 +1712,16 @@
                                     <div class="col-6 col-md-12">
                                         <span class="o_footer_title">Community</span>
                                         <ul class="o_footer_links list-unstyled">
-                                            <li><a href="http://127.0.0.1:8069/slides/all/tag/odoo-tutorials-9">Tutorials</a></li>
-                                            <li><a href="http://127.0.0.1:8069/page/docs">Documentation</a></li>
-                                            <li><a href="http://127.0.0.1:8069/forum/help-1">Forum</a></li>
+                                            <li><a href="http://127.0.0.1:8090/slides/all/tag/odoo-tutorials-9">Tutorials</a></li>
+                                            <li><a href="http://127.0.0.1:8090/page/docs">Documentation</a></li>
+                                            <li><a href="http://127.0.0.1:8090/forum/help-1">Forum</a></li>
                                             
                                         </ul>
                                     </div>
                                     <div class="col-6 col-md-12">
                                         <span class="o_footer_title">Open Source</span>
                                         <ul class="o_footer_links list-unstyled">
-                                            <li><a href="http://127.0.0.1:8069/page/download">Download</a></li>
+                                            <li><a href="http://127.0.0.1:8090/page/download">Download</a></li>
                                             <li class="divider"></li>
                                             <li><a href="https://github.com/odoo/odoo">Github</a></li>
                                             <li><a href="https://runbot.odoo.com/">Runbot</a></li>
@@ -1735,32 +1735,32 @@
                                 <ul class="o_footer_links list-unstyled">
                                     <li><a href="https://www.odoo.sh">Odoo.sh Hosting</a></li>
                                     <li class="divider"></li>
-                                    <li><a href="http://127.0.0.1:8069/help">Support</a></li>
+                                    <li><a href="http://127.0.0.1:8090/help">Support</a></li>
                                     <li><a href="https://upgrade.odoo.com">Upgrade</a></li>
-                                    <li><a href="http://127.0.0.1:8069/page/developers-on-demand">Custom Developments</a></li>
-                                    <li><a href="http://127.0.0.1:8069/education/program">Education</a></li>
+                                    <li><a href="http://127.0.0.1:8090/page/developers-on-demand">Custom Developments</a></li>
+                                    <li><a href="http://127.0.0.1:8090/education/program">Education</a></li>
                                     <li class="divider"></li>
-                                    <li><a href="http://127.0.0.1:8069/accounting-firms">Find an Accountant</a></li>
+                                    <li><a href="http://127.0.0.1:8090/accounting-firms">Find an Accountant</a></li>
                                     <li class="divider"></li>
-                                    <li><a href="http://127.0.0.1:8069/partners">Find a Partner</a></li>
-                                    <li><a href="http://127.0.0.1:8069/become-a-partner">Become a Partner</a></li>
+                                    <li><a href="http://127.0.0.1:8090/partners">Find a Partner</a></li>
+                                    <li><a href="http://127.0.0.1:8090/become-a-partner">Become a Partner</a></li>
                                 </ul>
                             </div>
                             <div class="col-6 col-md-4 mb-4">
                                 <span class="o_footer_title">About us</span>
                                 <ul class="o_footer_links list-unstyled">
-                                    <li><a href="http://127.0.0.1:8069/page/about-us">Our company</a></li>
-                                    <li><a href="http://127.0.0.1:8069/page/brand-assets">Brand Assets</a></li>
-                                    <li><a href="http://127.0.0.1:8069/contactus">Contact us</a></li>
-                                    <li><a href="http://127.0.0.1:8069/jobs">Jobs</a></li>
+                                    <li><a href="http://127.0.0.1:8090/page/about-us">Our company</a></li>
+                                    <li><a href="http://127.0.0.1:8090/page/brand-assets">Brand Assets</a></li>
+                                    <li><a href="http://127.0.0.1:8090/contactus">Contact us</a></li>
+                                    <li><a href="http://127.0.0.1:8090/jobs">Jobs</a></li>
                                     <li class="divider"></li>
-                                    <li><a href="http://127.0.0.1:8069/events">Events</a></li>
+                                    <li><a href="http://127.0.0.1:8090/events">Events</a></li>
                                     <li><a href="https://podcast.odoo.com">Podcast</a></li>
-                                    <li><a href="http://127.0.0.1:8069/blog">Blog</a></li>
-                                    <li><a href="http://127.0.0.1:8069/blog/6">Customers</a></li>
+                                    <li><a href="http://127.0.0.1:8090/blog">Blog</a></li>
+                                    <li><a href="http://127.0.0.1:8090/blog/6">Customers</a></li>
                                     <li class="divider"></li>
-                                    <li><a href="http://127.0.0.1:8069/legal">Legal</a> <span class="small text-muted">•</span> <a href="http://127.0.0.1:8069/privacy">Privacy</a></li>
-                                    <li><a href="http://127.0.0.1:8069/security">Security</a></li>
+                                    <li><a href="http://127.0.0.1:8090/legal">Legal</a> <span class="small text-muted">•</span> <a href="http://127.0.0.1:8090/privacy">Privacy</a></li>
+                                    <li><a href="http://127.0.0.1:8090/security">Security</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -1769,132 +1769,132 @@
                         <div class="d-flex align-items-center justify-content-between">
         <div class="js_language_selector o_language_selector dropdown d-print-none">
             <button type="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="true" class="border-0 dropdown-toggle btn btn-sm btn-outline-secondary">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fus.png%3Fheight%3D25" alt="" loading="lazy"/>
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fus.png%3Fheight%3D25" alt="" loading="lazy"/>
                 <span class="">English</span>
             </button>
             <div role="menu" class="dropdown-menu ">
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ar/blog" data-url_code="ar" title=" الْعَرَبيّة">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fres.lang%2F23%2Fflag_image%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ar/blog" data-url_code="ar" title=" الْعَرَبيّة">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fres.lang%2F23%2Fflag_image%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> الْعَرَبيّة</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ca_ES/blog" data-url_code="ca_ES" title=" Català">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fres.lang%2F30%2Fflag_image%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ca_ES/blog" data-url_code="ca_ES" title=" Català">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fweb%2Fimage%2Fres.lang%2F30%2Fflag_image%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Català</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/zh_CN/blog" data-url_code="zh_CN" title=" 简体中文">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fcn.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/zh_CN/blog" data-url_code="zh_CN" title=" 简体中文">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fcn.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> 简体中文</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/zh_TW/blog" data-url_code="zh_TW" title=" 繁體中文 (台灣)">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ftw.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/zh_TW/blog" data-url_code="zh_TW" title=" 繁體中文 (台灣)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ftw.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> 繁體中文 (台灣)</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/cs_CZ/blog" data-url_code="cs_CZ" title=" Čeština">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fcz.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/cs_CZ/blog" data-url_code="cs_CZ" title=" Čeština">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fcz.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Čeština</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/da_DK/blog" data-url_code="da_DK" title=" Dansk">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fdk.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/da_DK/blog" data-url_code="da_DK" title=" Dansk">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fdk.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Dansk</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/nl_NL/blog" data-url_code="nl_NL" title=" Nederlands">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fnl.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/nl_NL/blog" data-url_code="nl_NL" title=" Nederlands">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fnl.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Nederlands</span>
                     </a>
-                    <a class="dropdown-item js_change_lang active" role="menuitem" href="http://127.0.0.1:8069/blog" data-url_code="en_US" title="English">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fus.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang active" role="menuitem" href="http://127.0.0.1:8090/blog" data-url_code="en_US" title="English">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fus.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class="">English</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/fi_FI/blog" data-url_code="fi_FI" title=" Suomi">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ffi.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/fi_FI/blog" data-url_code="fi_FI" title=" Suomi">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ffi.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Suomi</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/fr_FR/blog" data-url_code="fr_FR" title=" Français">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ffr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/fr_FR/blog" data-url_code="fr_FR" title=" Français">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ffr.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Français</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/de_DE/blog" data-url_code="de_DE" title=" Deutsch">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fde.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/de_DE/blog" data-url_code="de_DE" title=" Deutsch">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fde.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Deutsch</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/hi_IN/blog" data-url_code="hi_IN" title=" हिंदी">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fin.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/hi_IN/blog" data-url_code="hi_IN" title=" हिंदी">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fin.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> हिंदी</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/id_ID/blog" data-url_code="id_ID" title=" Bahasa Indonesia">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fid.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/id_ID/blog" data-url_code="id_ID" title=" Bahasa Indonesia">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fid.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Bahasa Indonesia</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/it_IT/blog" data-url_code="it_IT" title=" Italiano">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fit.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/it_IT/blog" data-url_code="it_IT" title=" Italiano">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fit.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Italiano</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ja_JP/blog" data-url_code="ja_JP" title=" 日本語">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fjp.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ja_JP/blog" data-url_code="ja_JP" title=" 日本語">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fjp.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> 日本語</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ko_KR/blog" data-url_code="ko_KR" title=" 한국어 (KR)">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fkr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ko_KR/blog" data-url_code="ko_KR" title=" 한국어 (KR)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fkr.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> 한국어 (KR)</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/lt_LT/blog" data-url_code="lt_LT" title=" Lietuvių kalba">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Flt.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/lt_LT/blog" data-url_code="lt_LT" title=" Lietuvių kalba">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Flt.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Lietuvių kalba</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/pl_PL/blog" data-url_code="pl_PL" title=" Język polski">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fpl.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/pl_PL/blog" data-url_code="pl_PL" title=" Język polski">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fpl.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Język polski</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/pt_BR/blog" data-url_code="pt_BR" title=" Português (BR)">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fbr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/pt_BR/blog" data-url_code="pt_BR" title=" Português (BR)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fbr.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Português (BR)</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/pt_PT/blog" data-url_code="pt_PT" title=" Português">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fpt.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/pt_PT/blog" data-url_code="pt_PT" title=" Português">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fpt.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Português</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ro_RO/blog" data-url_code="ro_RO" title=" română">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fro.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ro_RO/blog" data-url_code="ro_RO" title=" română">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fro.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> română</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/ru_RU/blog" data-url_code="ru_RU" title=" русский язык">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fru.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/ru_RU/blog" data-url_code="ru_RU" title=" русский язык">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fru.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> русский язык</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/sk_SK/blog" data-url_code="sk_SK" title=" Slovenský jazyk">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fsk.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/sk_SK/blog" data-url_code="sk_SK" title=" Slovenský jazyk">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fsk.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Slovenský jazyk</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/sl_SI/blog" data-url_code="sl_SI" title=" Slovenščina">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fsi.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/sl_SI/blog" data-url_code="sl_SI" title=" Slovenščina">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fsi.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Slovenščina</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/es/blog" data-url_code="es" title=" Español (América Latina)">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2F419.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/es/blog" data-url_code="es" title=" Español (América Latina)">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2F419.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Español (América Latina)</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/es_ES/blog" data-url_code="es_ES" title=" Español">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fes.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/es_ES/blog" data-url_code="es_ES" title=" Español">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fes.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Español</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/sv_SE/blog" data-url_code="sv_SE" title=" Svenska">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fse.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/sv_SE/blog" data-url_code="sv_SE" title=" Svenska">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fse.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Svenska</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/th_TH/blog" data-url_code="th_TH" title=" ภาษาไทย">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fth.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/th_TH/blog" data-url_code="th_TH" title=" ภาษาไทย">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fth.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> ภาษาไทย</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/tr_TR/blog" data-url_code="tr_TR" title=" Türkçe">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ftr.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/tr_TR/blog" data-url_code="tr_TR" title=" Türkçe">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Ftr.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Türkçe</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/uk_UA/blog" data-url_code="uk_UA" title=" українська">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fua.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/uk_UA/blog" data-url_code="uk_UA" title=" українська">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fua.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> українська</span>
                     </a>
-                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8069/vi_VN/blog" data-url_code="vi_VN" title=" Tiếng Việt">
-    <img class="o_lang_flag " src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fvn.png%3Fheight%3D25" alt="" loading="lazy"/>
+                    <a class="dropdown-item js_change_lang " role="menuitem" href="http://127.0.0.1:8090/vi_VN/blog" data-url_code="vi_VN" title=" Tiếng Việt">
+    <img class="o_lang_flag " src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fbase%2Fstatic%2Fimg%2Fcountry_flags%2Fvn.png%3Fheight%3D25" alt="" loading="lazy"/>
                         <span class=""> Tiếng Việt</span>
                     </a>
             </div>
@@ -1917,7 +1917,7 @@
             </div>
         <div class="o_footer_copyright o_not_editable">
                 <div class="container py-3 text-center">
-                    <a class="small" href="http://127.0.0.1:8069/app/website">Website made with <span class="o_logo" data-wd-logo-variant="inverse" data-wd-logo-size="15"></span></a>
+                    <a class="small" href="http://127.0.0.1:8090/app/website">Website made with <span class="o_logo" data-wd-logo-variant="inverse" data-wd-logo-size="15"></span></a>
                 </div>
             </div>
     </footer>
@@ -1959,10 +1959,10 @@
                             </p>
                         </div>
                         <div class="modal-body bg-200">
-                            <img src="http://127.0.0.1:8069/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2F2016%2Flive-support%2Finfo.gif" class="img img-fluid" alt="Live support on Youtube" loading="lazy"/>
+                            <img src="http://127.0.0.1:8090/mirror-asset?u=https%3A%2F%2Fodoocdn.com%2Fopenerp_website%2Fstatic%2Fsrc%2Fimg%2F2016%2Flive-support%2Finfo.gif" class="img img-fluid" alt="Live support on Youtube" loading="lazy"/>
                         </div>
                         <div class="modal-footer">
-                            <a class="btn btn-primary btn-lg" target="_blank" href="http://127.0.0.1:8069/event/odoo-experience-2026-9099/track">Watch now<i class="fa fa-1x fa-long-arrow-right ms-1"></i></a>
+                            <a class="btn btn-primary btn-lg" target="_blank" href="http://127.0.0.1:8090/event/odoo-experience-2026-9099/track">Watch now<i class="fa fa-1x fa-long-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>

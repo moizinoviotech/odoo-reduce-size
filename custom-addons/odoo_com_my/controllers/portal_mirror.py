@@ -486,6 +486,11 @@ class OdooComPortalMirror(CustomerPortal):
         """odoo.com-style Connect: one click lands you inside the chosen
         database. Each database lives on its own server, so the browser is
         sent to that server, which signs the visitor in automatically."""
+        # This reduced copy hosts its own database on this same server (8090).
+        if dbname == "odoo_reduce":
+            if request.session.db == "odoo_reduce" and request.session.uid:
+                return request.redirect("/odoo")
+            return request.redirect("/web/login?db=odoo_reduce")
         trials = {}
         try:
             with open(
@@ -552,7 +557,12 @@ class OdooComPortalMirror(CustomerPortal):
                 {"odoo_login_url": f"{_ODOO_ORIGIN}/web/login"},
             )
 
-        ports = {"odoo": 8069, "odoo_demo": 8070, "odoopc": 8081}
+        ports = {
+            "odoo_reduce": 8090,
+            "odoo": 8069,
+            "odoo_demo": 8070,
+            "odoopc": 8081,
+        }
         # Show Odoo databases/sites only: hide PostgreSQL system DBs,
         # templates and the trial template used for cloning. Created trials
         # (registry) and standalone sites are included automatically.
@@ -626,6 +636,15 @@ class OdooComPortalMirror(CustomerPortal):
             else:
                 label = f"{dbname}.localhost:8070"
             connect = f"/my/databases/connect/{dbname}"
+            if dbname == "odoo_reduce":
+                delete_item = ""
+            else:
+                delete_item = (
+                    '<li class="dropdown-divider mb-1"></li>'
+                    f'<li><a class="dropdown-item oe_db_delete text-danger" '
+                    f'href="http://127.0.0.1:8070/demo/drop?domain={dbname}" '
+                    f'data-domain="{dbname}"><i class="fa fa-trash me-1"></i> Delete</a></li>'
+                )
             rows.append(f"""<tr class="filler-row" style="height: 0px"></tr>
 <tr class="oe_database_row oe_database_level0">
 <td class="o_database_col_sm pe-0"></td>
@@ -640,8 +659,7 @@ class OdooComPortalMirror(CustomerPortal):
 <li role="presentation"><div class="dropdown-header"><span class="ms-1 mb-1 badge bg-secondary">20.0</span><span class="ms-1 badge text-bg-warning">Trial</span></div></li>
 <li><a class="dropdown-item" href="#" onclick="this.closest('tr').style.display='none';return false"><i class="fa fa-eye-slash me-1"></i> Hide</a></li>
 <li><a class="dropdown-item" href="{connect}" target="_blank"><i class="fa fa-gears me-1"></i> Manage</a></li>
-<li class="dropdown-divider mb-1"></li>
-<li><a class="dropdown-item oe_db_delete text-danger" href="http://127.0.0.1:8070/demo/drop?domain={dbname}" data-domain="{dbname}"><i class="fa fa-trash me-1"></i> Delete</a></li>
+{delete_item}
 </ul>
 </div>
 <div style="padding-right: 0.855em" class="d-inline-block d-lg-none btn text-nowrap o_database_action o_database_toggle ps-0"><strong>{dbname}</strong> <i class="fa fa-fw"></i></div>

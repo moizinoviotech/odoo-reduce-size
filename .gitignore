@@ -1,22 +1,25 @@
-# Self-contained restore: data/ + databases + assets sab repo me hain.
-# Bas local-db/ (is machine ke PG experiments) nahi.
+# Deploy repo: everything needed to run is committed (vendor, .venv, pgdata,
+# python312, pgsql, filestore). Only runtime junk and secrets are ignored.
 
-# Ab PUSH hoga: vendor (Odoo source + themes), data/ (filestore + caches), .venv
-# Purani exclusions hata rahe hain - sirf local-db/ aur pycache excluded rahega.
-
+# Python caches (regenerate automatically)
 __pycache__/
 *.pyc
 *.pyo
-local-db/
-.DS_Store
-Thumbs.db
 
-# git histories of vendored clones (huge packs - not needed)
-vendor/*/.git/
+# Runtime logs
+data/*.log
+data/run-*.err.log
+pgdata/*.log
+
+# Browser sessions
+data/sessions/
+
+# PostgreSQL runtime lock/state files
+pgdata/postmaster.pid
+pgdata/postmaster.opts
+
+# Secrets - copy .env manually on the target machine if AI features are needed
 .env
 
-# local restored PostgreSQL cluster (machine-specific)
-pgdata/
-pgdata_salvage/
-odoo-reduce-size/
-.venv/ venv/ __pycache__/ *.pyc .env node_modules/
+.DS_Store
+Thumbs.db

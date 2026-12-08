@@ -155,7 +155,7 @@ class OdooComMirror(http.Controller):
                 ctype = type_file.read_text().strip() if type_file.is_file() else "application/octet-stream"
                 if "css" in ctype:
                     body = _rewrite_css_urls(body)
-                return request.make_response(body, headers=[("Content-Type", ctype)])
+                return request.make_response(body, headers=[("Content-Type", ctype), ("Access-Control-Allow-Origin", "*"), ("Cross-Origin-Resource-Policy", "cross-origin")])
         except OSError:
             pass
         try:
@@ -173,7 +173,7 @@ class OdooComMirror(http.Controller):
                 pass
             if "css" in ctype:
                 body = _rewrite_css_urls(body)
-            return request.make_response(body, headers=[("Content-Type", ctype)])
+            return request.make_response(body, headers=[("Content-Type", ctype), ("Access-Control-Allow-Origin", "*"), ("Cross-Origin-Resource-Policy", "cross-origin")])
         except Exception:
             # Offline (or upstream down): never leave a broken image on the
             # page - answer with a transparent 1x1 placeholder so the
@@ -185,7 +185,7 @@ class OdooComMirror(http.Controller):
                 b"\x00\x00\x00\x05\x00\x01\xa5\xf6E@\x00\x00\x00\x00IEND\xaeB`\x82"
             )
             return request.make_response(
-                placeholder, headers=[("Content-Type", "image/png")]
+                placeholder, headers=[("Content-Type", "image/png"), ("Access-Control-Allow-Origin", "*"), ("Cross-Origin-Resource-Policy", "cross-origin")]
             )
 
     @http.route(
@@ -223,7 +223,7 @@ class OdooComMirror(http.Controller):
         try:
             if body_file.is_file():
                 ctype = type_file.read_text().strip() if type_file.is_file() else "application/octet-stream"
-                return request.make_response(body_file.read_bytes(), headers=[("Content-Type", ctype)])
+                return request.make_response(body_file.read_bytes(), headers=[("Content-Type", ctype), ("Access-Control-Allow-Origin", "*"), ("Cross-Origin-Resource-Policy", "cross-origin")])
         except OSError:
             pass
         try:
@@ -237,7 +237,7 @@ class OdooComMirror(http.Controller):
                 type_file.write_text(ctype)
             except Exception:
                 pass
-            return request.make_response(body, headers=[("Content-Type", ctype)])
+            return request.make_response(body, headers=[("Content-Type", ctype), ("Access-Control-Allow-Origin", "*"), ("Cross-Origin-Resource-Policy", "cross-origin")])
         except Exception:
             return request.not_found()
 
